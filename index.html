@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+
+<title>Hello Denver — Community Hub</title>
+<meta name="description" content="Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros." />
+<link rel="canonical" href="/" />
+<meta property="og:title" content="Hello Denver — Community Hub" />
+<meta property="og:description" content="Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="/" />
+<meta property="og:image" content="/og-image.png" />
+<link rel="icon" type="image/png" href="/assets/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --cream:#faf6ee; --ink:#141210; --muted:#57503f; --line:#e8ddc4;
+  --orange:#f97316; --orange-deep:#c2410c; --teal:#0e6b5c; --blue:#245a73;
+  --sky:#2f7fa8; --pink:#c9406d; --peach:#ffd9c2; --mist:#dce9ee; --sage:#cfe0da;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:17.5px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--orange-deep);text-underline-offset:3px}
+a:hover{color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.poster{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;line-height:.94;letter-spacing:.005em;font-weight:400}
+
+.topbar{border-bottom:3px solid var(--ink)}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:26px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.logo .dot{color:var(--orange)}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:700;font-size:15.5px}
+.topnav a{color:var(--ink);text-decoration:none;padding:8px 2px}
+.topnav a:hover{color:var(--orange-deep);text-decoration:underline}
+.topnav{align-items:center}
+.topnav a.nav-cta{background:var(--orange);color:#fff;font-weight:800;padding:9px 18px;border:2.5px solid var(--ink);border-radius:999px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
+.topnav a.nav-cta:hover{background:var(--orange-deep);color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:16.5px;
+  padding:13px 24px;border-radius:999px;text-decoration:none;border:2.5px solid var(--ink);
+  box-shadow:4px 4px 0 var(--ink)}
+.btn:hover{background:var(--orange-deep);color:#fff}
+.btn.ghost{background:var(--cream);color:var(--ink)}
+.btn.ghost:hover{background:var(--peach)}
+
+.hero{padding-top:44px;padding-bottom:10px;overflow:hidden}
+.hero .kicker{font-family:"Archivo",sans-serif;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--orange-deep);margin:0 0 6px}
+.hero h1{margin:0;font-size:clamp(52px,11.8vw,168px)}
+.hero h1 span{white-space:nowrap}
+.hero h1 .hello{display:block;color:var(--ink)}
+.hero h1 .hello .dot{color:var(--orange)}
+.hero h1 .denver{display:block;color:var(--orange-deep)}
+.hero .sub{max-width:640px;font-size:20px;line-height:1.55;margin:22px 0 6px}
+.hero .sub strong{background:var(--peach);padding:0 5px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:24px 0 8px}
+.hero-cta .note{font-size:15px;color:var(--muted);font-weight:600}
+.wordmap{margin:34px 0 0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);
+  padding:14px 0;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
+.wordmap span{font-family:"Anton",sans-serif;text-transform:uppercase;line-height:1;max-width:100%}
+.wordmap .a{font-size:34px;color:var(--teal)} .wordmap .b{font-size:22px;color:var(--pink)}
+.wordmap .c{font-size:28px;color:var(--blue)} .wordmap .d{font-size:19px;color:var(--orange-deep)}
+.wordmap .e{font-size:26px;color:var(--ink)}
+
+section{padding:52px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+.sec-num{font-family:"Anton",sans-serif;font-size:20px;background:var(--ink);color:var(--cream);
+  padding:5px 12px 3px;border-radius:4px;transform:rotate(-2deg)}
+.sec-head h2{margin:0;font-size:clamp(38px,6.4vw,68px)}
+.sec-lede{max-width:680px;font-size:18.5px;margin:6px 0 22px;color:#2b2721}
+.rule{height:3px;background:var(--ink);margin:0 0 26px}
+
+.tldr{background:var(--ink);color:var(--cream);border-radius:14px;padding:26px 28px;margin-bottom:26px}
+.tldr-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 12px}
+.tldr h3{margin:0;font-family:"Anton",sans-serif;text-transform:uppercase;font-size:40px;line-height:1;color:var(--orange);letter-spacing:.03em}
+.tldr-note{background:var(--peach);color:var(--ink);font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.08em;padding:6px 12px 4px;border-radius:4px;transform:rotate(-2deg)}
+.tldr ul{margin:0;padding:0;list-style:none}
+.tldr li{padding:9px 0;border-top:1px solid #3d3423;font-size:17.5px}
+.tldr li:first-child{border-top:0}
+.feature{display:grid;grid-template-columns:1.5fr 1fr;gap:34px;align-items:start}
+.feature h3{font-size:clamp(30px,4.4vw,46px);margin:0 0 12px;font-family:"Archivo",sans-serif;font-weight:900;line-height:1.08;letter-spacing:-.015em}
+.feature p{margin:0 0 14px;max-width:62ch}
+.stats{display:grid;gap:14px}
+.stat{border:3px solid var(--ink);border-radius:12px;padding:16px 20px;background:#fff}
+.stat b{display:block;font-family:"Anton",sans-serif;font-weight:400;font-size:40px;line-height:1;color:var(--orange-deep)}
+.stat span{font-weight:700;font-size:15.5px}
+.stat:nth-child(2) b{color:var(--teal)} .stat:nth-child(3) b{color:var(--blue)}
+
+.weather{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:16px}
+.day{border:2.5px solid var(--ink);border-radius:12px;padding:14px 8px;text-align:center;background:#fff}
+.day .dow{font-family:"Archivo",sans-serif;font-weight:800;text-transform:uppercase;font-size:13.5px;letter-spacing:.08em}
+.day .hi{font-family:"Anton",sans-serif;font-size:34px;line-height:1.15}
+.day .lo{color:var(--muted);font-weight:700;font-size:14.5px}
+.day .cond{font-size:13.5px;line-height:1.35;color:var(--muted);margin-top:4px}
+.day.cold{background:var(--mist)} .day.warm{background:var(--peach)}
+.fineprint{font-size:14.5px;color:var(--muted)}
+
+.notes{list-style:none;margin:0;padding:0;max-width:820px}
+.notes li{padding:16px 0;border-top:2px solid var(--line)}
+.notes li:first-child{border-top:0;padding-top:2px}
+.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:30px}
+.pick{border:3px solid var(--ink);border-radius:14px;padding:22px;background:#fff}
+.pick .rank{font-family:"Anton",sans-serif;font-size:52px;line-height:1;color:var(--orange)}
+.pick:nth-child(2) .rank{color:var(--teal)} .pick:nth-child(3) .rank{color:var(--pink)}
+.pick h3{margin:10px 0 8px;font-size:20px;line-height:1.3;font-family:"Archivo",sans-serif;font-weight:800}
+.pick p{margin:0;font-size:16px}
+.daylist{display:grid;grid-template-columns:1fr 1fr;gap:14px 44px}
+.daylist h3{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:26px;margin:0 0 8px}
+.daylist ul{list-style:none;margin:0;padding:0}
+.daylist li{padding:11px 0;border-top:2px solid var(--line);font-size:16.5px}
+.daylist .when{font-weight:800}
+.free{display:inline-block;background:var(--sage);color:var(--teal);font-weight:800;font-size:12.5px;
+  padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em;vertical-align:2px;margin-left:6px}
+
+.cats{border-top:3px solid var(--ink)}
+.cat{display:flex;align-items:baseline;justify-content:space-between;gap:18px;
+  padding:15px 6px;border-bottom:2px solid var(--line);text-decoration:none;color:var(--ink)}
+.cat .name{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(26px,4.6vw,44px);line-height:1.05}
+.cat .go{font-family:"Archivo",sans-serif;font-weight:800;font-size:15px;color:var(--orange-deep);white-space:nowrap}
+.cat:hover{background:var(--peach)}
+.cat:hover .name{color:var(--orange-deep)}
+.cat:nth-child(4n+2) .name{color:var(--teal)} .cat:nth-child(4n+2):hover .name{color:var(--ink)}
+.cat:nth-child(4n+3) .name{color:var(--blue)} .cat:nth-child(4n+3):hover .name{color:var(--ink)}
+.cat:nth-child(4n) .name{color:var(--pink)} .cat:nth-child(4n):hover .name{color:var(--ink)}
+.dir-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.callout{border:3px solid var(--ink);border-radius:14px;padding:24px;background:#fff}
+.callout.dark{background:var(--teal);color:#fff}
+.callout h3{margin:0 0 10px;font-family:"Archivo",sans-serif;font-weight:900;font-size:23px;line-height:1.2}
+.callout p{margin:0 0 16px;font-size:16.5px}
+.how{max-width:820px;margin-top:26px}
+.how summary{font-weight:800;cursor:pointer;padding:10px 0;font-size:17px;min-height:2rem}
+.how p{margin:6px 0 12px}
+
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.guide{border:2.5px solid var(--ink);border-radius:14px;padding:22px;background:#fff;text-decoration:none;color:var(--ink);display:block}
+.guide:hover{background:var(--mist)}
+.guide h3{margin:0 0 8px;font-family:"Archivo",sans-serif;font-weight:900;font-size:21px;line-height:1.25}
+.guide p{margin:0 0 12px;font-size:15.5px;line-height:1.55;color:#2b2721}
+.guide .read{font-weight:800;color:var(--orange-deep);font-size:15px}
+.guide:nth-child(3n+2):hover{background:var(--sage)}
+.guide:nth-child(3n):hover{background:var(--peach)}
+
+.best{list-style:none;margin:0;padding:0;max-width:860px}
+.best li{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:2px solid var(--line)}
+.best li:first-child{border-top:0}
+.best .rank{font-family:"Anton",sans-serif;font-size:44px;line-height:1;color:var(--orange);min-width:52px}
+.best h3{margin:0;font-size:20px;font-family:"Archivo",sans-serif;font-weight:800}
+.best p{margin:3px 0 0;font-size:16px;color:#2b2721}
+.best .score{margin-left:auto;font-family:"Anton",sans-serif;font-size:30px;color:var(--teal);white-space:nowrap}
+
+.realty{background:var(--blue);color:#fff;border-radius:16px;padding:34px}
+.realty .price{font-family:"Anton",sans-serif;font-size:clamp(52px,9vw,96px);line-height:1;color:var(--peach)}
+.realty p{max-width:64ch;margin:14px 0}
+.realty a{color:#fff;font-weight:800}
+.close{padding:64px 0 20px}
+.close .big{font-size:clamp(44px,8.2vw,96px);margin:0;white-space:nowrap}
+.close .big .o{color:var(--orange-deep)} .close .big .t{color:var(--teal)}
+.close p{font-size:19px;max-width:600px;margin:18px 0 24px}
+footer{border-top:3px solid var(--ink);margin-top:44px;padding:26px 0 54px;font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer a{font-weight:700}
+
+@media (max-width:860px){
+  .feature,.daylist,.dir-cols{grid-template-columns:1fr}
+  .top3,.guides{grid-template-columns:1fr}
+  .weather{grid-template-columns:repeat(4,1fr)}
+  body{font-size:17px}
+  .best .score{font-size:24px}
+  .realty{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Organization","name":"Hello Denver","url":"/","logo":"/assets/hello-denver-logo.png","slogan":"Wake up to Denver","areaServed":{"@type":"City","name":"Denver","address":{"@type":"PostalAddress","addressLocality":"Denver","addressRegion":"CO","addressCountry":"US"}},"sameAs":["https://hellodenver.beehiiv.com"]}
+    </script>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Hello Denver",
+      "url": "/",
+      "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
+      "inLanguage": "en-US"
+    }
+    </script>
+<script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Hello Denver — Community Hub",
+      "url": "/",
+      "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Hello Denver",
+        "url": "/"
+      }
+    }
+    </script>
+<meta name="robots" content="noindex,nofollow"><!-- PREVIEW ONLY: Denver research pending, do not publish -->
+</head>
+<body><div style="background:#a63d2a;color:#fff;text-align:center;padding:8px 16px;font:700 14px Archivo,sans-serif">PREVIEW — Hello Denver research in progress. Listings and guides are placeholders until verified.</div>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="#top">hello<span class="dot">.</span> denver</a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#top-stories">Top stories</a>
+      <a href="#weekend">This weekend</a>
+      <a href="/directory/">Directory</a>
+      <a href="/guides/">Guides</a>
+      <a href="/real-estate/">Real estate</a>
+      <a class="nav-cta" href="/join/">Get the free newsletter</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero" id="top">
+  <h1 class="poster"><span class="hello">hello<span class="dot">.</span></span><span class="denver">Denver</span></h1>
+  <p class="sub">Denver news, happenings, events, and what&rsquo;s new around town, plus local guides, best-of lists, and a <strong>directory of trusted local services worth calling.</strong></p>
+  <div class="wordmap" aria-hidden="true">
+    <span class="a">Cherry Creek</span><span class="d">Green Mountain</span><span class="c">Bear Creek</span>
+    <span class="b">Applewood</span><span class="e">Casa Bonita</span><span class="d">Solterra</span>
+    <span class="c">40 West</span><span class="b">Morse Park</span><span class="a">Colfax</span>
+    <span class="d">Sun Valley</span><span class="c">Eiber</span><span class="b">Kendrick Lakes</span>
+    <span class="e">Bear Creek Estates</span><span class="a">The Glens</span><span class="d">Addenbrooke Park</span>
+    <span class="c">Coyote Gulch</span><span class="b">Denver Park</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+<section id="top-stories">
+  <div class="sec-head"><span class="sec-num">No. 01</span><h2 class="poster">Top stories</h2></div>
+  <div class="rule"></div>
+  <div class="tldr">
+    <div class="tldr-head"><h3>TL;DR</h3><span class="tldr-note">Too long; didn't read</span></div>
+    <ul>
+      <li>The 1up Arcade Bar is now open at Cherry Creek — doors opened Wednesday at 11 a.m.</li>
+      <li>TOKYO Japanese Lifestyle soft-opens Saturday, Dec 19 at Colorado Mills.</li>
+      <li>Warm weekend ahead: 55&deg; Saturday, 58&deg; Sunday — then snow Monday night into Tuesday.</li>
+      <li>Canadian Brass played the Denver Cultural Center Wednesday; the Holiday Pop Up Market runs through Dec 23.</li>
+    </ul>
+  </div>
+  <div class="feature">
+    <div>
+      <h3>The 1up Arcade Bar is open at Cherry Creek</h3>
+      <p>The 1up Arcade Bar opened Wednesday, December 16 at 11 a.m. at 415 S Teller St., in the former Lucky Strike space. At more than 13,000 square feet, it&rsquo;s the largest location the Colorado-born chain has built, joining its Colfax, Greenwood Village, and Westminster spots.</p>
+      <p>There&rsquo;s no cover charge. Classic arcade games and Skee-Ball run one 25-cent token, newer games two to four tokens, and pinball four tokens. Guests under 21 are welcome until 8 p.m. with a parent or guardian 25 or older; after 8 p.m. it&rsquo;s 21 and up. Closed Christmas Eve and Christmas Day — so opening weekend is the window.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>13,000+</b><span>square feet</span></div>
+      <div class="stat"><b>25&cent;</b><span>classic games, one token</span></div>
+      <div class="stat"><b>415 S Teller</b><span>Cherry Creek</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">No. 02</span><h2 class="poster">This week</h2></div>
+  <p class="sec-lede">Mon Dec 21 – Sun Dec 27, 2026. A warm, windy start, snow Monday night, then a cold snap before it warms back up for the weekend.</p>
+  <div class="weather">
+    <div class="day warm"><div class="dow">Mon</div><div class="hi">60&deg;</div><div class="lo">Low 24&deg;</div><div class="cond">Partly cloudy, windy</div></div>
+    <div class="day cold"><div class="dow">Tue</div><div class="hi">28&deg;</div><div class="lo">Low 12&deg;</div><div class="cond">AM snow</div></div>
+    <div class="day cold"><div class="dow">Wed</div><div class="hi">23&deg;</div><div class="lo">Low 14&deg;</div><div class="cond">Cloudy</div></div>
+    <div class="day"><div class="dow">Thu</div><div class="hi">42&deg;</div><div class="lo">Low 33&deg;</div><div class="cond">Sunny</div></div>
+    <div class="day warm"><div class="dow">Fri</div><div class="hi">50&deg;</div><div class="lo">Low 30&deg;</div><div class="cond">Mostly sunny</div></div>
+    <div class="day warm"><div class="dow">Sat</div><div class="hi">46&deg;</div><div class="lo">Low 29&deg;</div><div class="cond">Sunny</div></div>
+    <div class="day warm"><div class="dow">Sun</div><div class="hi">50&deg;</div><div class="lo">Low 26&deg;</div><div class="cond">Mostly sunny</div></div>
+  </div>
+  <p class="fineprint">Today&rsquo;s high: 60&deg;, partly cloudy and windy. Wind SW 21 mph; snow late tonight, low 24&deg;; sunset 4:39 PM. Coldest night: Tuesday, low 12&deg;. Forecast: weather.com.</p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">No. 03</span><h2 class="poster">Good to know</h2></div>
+  <div class="rule"></div>
+  <ul class="notes">
+    <li><strong>TOKYO Japanese Lifestyle soft-opens Saturday, December 19</strong> at Colorado Mills, 14500 W Colfax Ave., Suite 455, next to FYE.</li>
+    <li><strong>City Council met Monday night</strong> with the William F. Hayden Park master plan, the parkland dedication fee, and two rezonings — 7801 W. Duquesne Ave. and 2501 S. Kipling St. — on the agenda. Outcomes had not been posted as of Tuesday afternoon; we&rsquo;ll carry the results when they&rsquo;re published.</li>
+    <li><strong>Winter break at Cherry Creek Library:</strong> Cherry Creek Winter Break runs December 21–23 and 28–30, 1 to 3 p.m. each day — a different Nutcracker-themed activity for kids and tweens every afternoon. Jeffco Library branches are closed December 24–25.</li>
+  </ul>
+</section>
+
+<section id="weekend">
+  <div class="sec-head"><span class="sec-num">No. 04</span><h2 class="poster">This weekend</h2></div>
+  <p class="sec-lede">Saturday &amp; Sunday, Dec 26, 2026–Dec 27, 2026. A quieter post-Christmas weekend: tree recycling opens, storytimes, the Winter Salon, museums, skating, and improv — the weekend, sorted.</p>
+  <div class="top3">
+    <article class="pick"><div class="rank">1</div>
+      <h3>Winter Salon at Denver Cultural Center</h3>
+      <p>Saturday, Dec 26 &middot; 9:00 AM–1:00 PM &middot; North Gallery, 470 S Allison Pkwy — free admission, every work $500 or less, on view through Jan 2.</p></article>
+    <article class="pick"><div class="rank">2</div>
+      <h3>The RINK at Cherry Creek</h3>
+      <p>Saturday, Dec 26, 12:00–10:00 PM &amp; Sunday, Dec 27, 12:00–9:00 PM &middot; The Plaza at Cherry Creek, 7450 W Alaska Dr — $12 adults / $10 kids 12 &amp; under with skate rental, seniors 65+ free.</p></article>
+    <article class="pick"><div class="rank">3</div>
+      <h3>I&rsquo;m Home: Back at the Kids&rsquo; Table</h3>
+      <p>What If Theatre, Saturday, Dec 26, 8:00–9:15 PM (also Sunday, Dec 27, 2:00 PM) &middot; 9060 W 6th Ave — $15 standard / $12 discount; improvised holiday comedy where the audience helps invent the family.</p></article>
+  </div>
+  <div class="daylist">
+    <div>
+      <h3>Saturday, Dec 26</h3>
+      <ul>
+        <li><span class="when">7:00 AM</span> — Holiday tree recycling opens<span class="free">Free</span><br>City greenhouse, 9556 W Yale Ave &middot; daily through Jan 10 &middot; remove wire, ornaments, nails and tinsel</li>
+        <li><span class="when">9:15 AM</span> — Cherry Creek Library storytimes<span class="free">Free</span><br>555 S Allison Pkwy &middot; Baby Time 9:15, Family Time 10:15, Spanish Story Time 11:15</li>
+        <li><span class="when">10:00 AM</span> — Heritage Denver Cherry Creek Park exhibits<span class="free">Free</span><br>801 S Yarrow St &middot; 10:00 AM–4:00 PM</li>
+        <li><span class="when">10:00 AM</span> — Colorado in Miniature<br>Denver Museum of Miniatures, Dolls &amp; Toys, 830 Kipling St &middot; $7 adults, $5 seniors/children, under 4 free</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sunday, Dec 27</h3>
+      <ul>
+        <li><span class="when">12:00 PM</span> — The RINK at Cherry Creek<br>7450 W Alaska Dr &middot; 12:00–9:00 PM &middot; Adult $12, child $10, seniors 65+ free</li>
+        <li><span class="when">1:00 PM</span> — Colorado in Miniature<br>830 Kipling St &middot; 1:00–4:00 PM &middot; $7 adults, $5 seniors/children</li>
+        <li><span class="when">2:00 PM</span> — I&rsquo;m Home: Back at the Kids&rsquo; Table<br>9060 W 6th Ave &middot; 2:00–3:15 PM &middot; $15 standard / $12 discount</li>
+        <li><span class="when">6:00 PM</span> — Social Coloring Class with Jo Davis<br>Denver Arts Council, 6501 W Colfax Ave &middot; 6:00–8:00 PM &middot; $15</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="directory">
+  <div class="sec-head"><span class="sec-num">No. 05</span><h2 class="poster">Who to call</h2></div>
+  <p class="sec-lede">Here's our vetted list based on composite reviews. Make sure to do your own due diligence.</p>
+  <nav class="cats" aria-label="Directory categories">
+    <a class="cat" href="/plumbers/"><span class="name">Plumbers</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/electricians/"><span class="name">Electricians</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/hvac/"><span class="name">HVAC pros</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/handyman/"><span class="name">Handyman</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/general-contractors/"><span class="name">General contractors</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/painters/"><span class="name">Painters</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/appliance-repair/"><span class="name">Appliance repair</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/sewer-line-drain/"><span class="name">Sewer &amp; drain</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/landscaping-snow-removal/"><span class="name">Landscaping &amp; snow</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/pest-control/"><span class="name">Pest control</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/movers/"><span class="name">Movers</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/senior-move-managers/"><span class="name">Senior move managers</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/estate-sales/"><span class="name">Estate sales</span><span class="go">See the list &rarr;</span></a>
+    <a class="cat" href="/cleanout-hauling/"><span class="name">Cleanout &amp; hauling</span><span class="go">See the list &rarr;</span></a>
+  </nav>
+
+  <p style="margin-top:20px"><a class="btn ghost" href="/directory/">Go to Directory &rarr;</a></p>
+
+  <details class="how">
+    <summary>How this directory works</summary>
+    <p>We researched and checked every business listed — license where one applies, recent reviews, BBB record, and years in business — before it earned a spot. We haven&rsquo;t personally hired most of them, so we check them the way you&rsquo;d want to: the paperwork, the track record, and a real conversation.</p>
+    <p>Phone calls and insurance certificates are still in progress — a listing earns the Fully checked badge only when those finish, and keeps it only while readers keep recommending them. If you contact a pro through this directory, we may earn a referral fee. Featured referral partners are labeled. Had a bad experience with someone listed? Tell us — two credible complaints and the listing comes down.</p>
+  </details>
+
+  <div class="dir-cols">
+    <div class="callout">
+      <h3>Run a home-services business in Denver?</h3>
+      <p>We&rsquo;re building a short list — three or four trusted pros per trade, and that&rsquo;s it. Listings are free while we build the directory, and every pro on the list passes the same review check.</p>
+      <a class="btn ghost" href="/directory/join/">Sign up to be considered</a>
+    </div>
+    <div class="callout dark ai-snapshot-promo">
+      <h3>Own a local business? Does AI name you?</h3>
+      <p>When residents ask AI who to call, does your business show up? Get a free AI Snapshot: 9 buyer questions across 5 AI apps in your service area, plus who AI named instead. Emailed within 24 hours.</p>
+      <a class="btn" href="/ai-snapshot/">Get my free AI Snapshot</a>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="sec-head"><span class="sec-num">No. 06</span><h2 class="poster">Denver guides</h2></div>
+  <p class="sec-lede">The evergreen stuff — the pages you&rsquo;ll send a friend who just moved here, and the ones that answer &ldquo;where should we…?&rdquo; for good.</p>
+  <div class="guides">
+    <a class="guide" href="/moving-to-denver/"><h3>New to Denver</h3><p>Just landed? Start here — the neighborhoods, the parks, the shortcuts, and the local know-how that usually takes a year to pick up.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/best-pizza/"><h3>Best pizza in Denver</h3><p>Spice Hub &amp; Fox Point Pizzeria leads at about 4.77, with Ignazio&rsquo;s and Pizzeria Leopold close behind.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/best-restaurants/"><h3>Best restaurants</h3><p>The Top 10, ranked by the numbers — Taste of Denmark leads at ~4.80, Carmine Lonardo&rsquo;s close behind at ~4.77.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/parks-trails/"><h3>Parks &amp; trails</h3><p>From Bear Creek Lake Park to the top of Green Mountain — the trails, lakes, and picnic spots worth your Saturday.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/best-neighborhoods/"><h3>Best neighborhoods</h3><p>Six areas, six different lives — prices, schools, and who each one suits, from walkable Cherry Creek to Green Mountain.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/denver-for-seniors/"><h3>Denver for seniors</h3><p>Programs, discounts, rides, and help for older adults — from Clements to Medicare open enrollment.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/best-breakfast/"><h3>Best breakfast</h3><p>Danny Ray&rsquo;s leads at ~4.67 — the morning plates, the diners, and the weekend waits.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/best-coffee/"><h3>Best coffee</h3><p>Evermore Coffee leads at 4.811 — the pours, the rooms, and the roasts.</p><span class="read">Read the guide &rarr;</span></a>
+    <a class="guide" href="/things-to-do-in-denver/"><h3>Things to do</h3><p>Bear Creek Lake Park, Green Mountain, Cherry Creek, Heritage Denver, the Cultural Center, Casa Bonita, and the 40 West Arts District.</p><span class="read">Read the guide &rarr;</span></a>
+  </div>
+  <p style="margin-top:20px"><a class="btn ghost" href="/guides/">All Denver guides &rarr;</a></p>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">No. 07</span><h2 class="poster">New around town</h2></div>
+  <div class="rule"></div>
+  <ul class="notes">
+    <li><strong>Just opened: The 1up Arcade Bar at Cherry Creek.</strong> Opened Wednesday, December 16 at 11 a.m. at 415 S Teller St., in the former Lucky Strike space — classic arcade games, pinball, and no cover charge.</li>
+    <li><strong>Soft-opening Saturday: TOKYO Japanese Lifestyle</strong> at Colorado Mills, 14500 W Colfax Ave., Suite 455, next to FYE.</li>
+    <li>Spot something new going in near you? <a href="https://hellodenver.co/join/">Sign up</a> and send us a tip — openings only land here once they&rsquo;re verified.</li>
+  </ul>
+</section>
+
+<section id="best-of">
+  <div class="sec-head"><span class="sec-num">No. 08</span><h2 class="poster">Best places to eat</h2></div>
+  <p class="sec-lede">Ranked by the numbers, not by fame — Google, Yelp, and TripAdvisor ratings weighted by how many reviews sit behind each one. Restaurants, delis, and bakeries all count. Ratings checked late Nov 2026.</p>
+  <ol class="best">
+    <li><span class="rank">1</span><div><h3>Taste of Denmark</h3><p>1901 S Kipling St &middot; Danish bakery — earns #1 outright, both platforms agreeing at 4.8.</p></div><span class="score">~4.80</span></li>
+    <li><span class="rank">2</span><div><h3>Carmine Lonardo&rsquo;s Italian</h3><p>7585 W Florida Ave &middot; Italian deli &amp; butcher market.</p></div><span class="score">~4.77</span></li>
+    <li><span class="rank">3</span><div><h3>Ignazio&rsquo;s Kitchen</h3><p>13041 W Alameda Pkwy &middot; Restaurant and pizza.</p></div><span class="score">4.76</span></li>
+    <li><span class="rank">4</span><div><h3>African Grill and Bar</h3><p>955 S Kipling Pkwy &middot; The most consistent across all three platforms — 4.7 everywhere.</p></div><span class="score">4.70</span></li>
+    <li><span class="rank">5</span><div><h3>GQue BBQ</h3><p>7085 W Alaska Dr.</p></div><span class="score">4.68</span></li>
+  </ol>
+  <p style="margin-top:20px"><a class="btn ghost" href="/best-restaurants/">See the full Top 10 &rarr;</a></p>
+  <p class="fineprint">And the Casa Bonita question: it does not make the Top 10 — composite 3.87, last of the 21 places ranked. The most famous room in Denver, ranked on merit like everyone else.</p>
+</section>
+
+<section id="real-estate">
+  <div class="sec-head"><span class="sec-num">No. 09</span><h2 class="poster">Real estate</h2></div>
+  <p class="sec-lede">The median price, the tax bill, the neighborhoods, and the downsizing help — sourced and dated.</p>
+  <div class="realty">
+    <div class="price">$567,605</div>
+    <p><strong>Median sale price, Oct 2026</strong> — down 0.94% year over year (Redfin). Neighborhood medians vary widely, from $579,000 in Eiber to $950,000 in Solterra, so the citywide figure is a starting point, not a price for any one street.</p>
+    <p><a href="/real-estate/">All Denver real estate guides &rarr;</a> &middot; <a href="/denver-housing-market/">See the Denver market &rarr;</a></p>
+    <p><strong>Patrick Smith, Independent Broker &middot; CO Lic #033958 &middot; Denver Senior Property Solutions</strong><br>
+    Call or text <a href="tel:+13035641831">303-564-1831</a> — free, no-pressure conversation about the house and the options.</p>
+  </div>
+</section>
+
+<div class="close">
+  <p class="poster big">Know<br><span class="o">Lake</span><span class="t">wood.</span></p>
+  <p>Want all of this and more in your inbox three mornings a week? Join free and get Denver news, events, new openings, guides, and who to call, in five minutes. No spam.</p>
+  <a class="btn" href="https://hellodenver.co/join/">Get Hello Denver free</a>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><strong>hello. denver</strong> &middot; Denver, Colorado</span>
+    <span><a href="/">hellodenver.co</a> &middot; <a href="https://hellodenver.co/join/">Newsletter signup</a></span>
+    <span>Local news, guides, and who to call.</span>
+  </div>
+</footer>
+
+<script src="/assets/outbound-tracking.js?v=20261222" defer></script></body>
+</html>
