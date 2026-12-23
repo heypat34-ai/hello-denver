@@ -27,6 +27,7 @@ p{margin:0 0 14px}
 .topbar .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
 .logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:26px;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
 .logo .dot{color:var(--orange)}
+.logo .city{color:var(--orange-deep)}
 .topnav{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:700;font-size:15.5px}
 .topnav a{color:var(--ink);text-decoration:none;padding:8px 2px}
 .topnav a:hover{color:var(--orange-deep);text-decoration:underline}
