@@ -6,9 +6,9 @@
    pill buttons with hard offset shadow. */
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;700;800;900&family=Public+Sans:wght@400;500;600;700;800&display=swap');
 :root{color-scheme:light;
---cream:#faf3e7;--bg:#faf3e7;--paper:#fff;--surface:#fff;--ink:#141210;--ink-soft:#57503f;--muted:#57503f;--line:#e2cfb2;
+--cream:#f7ead6;--bg:#f7ead6;--paper:#fff;--surface:#fff;--ink:#211712;--ink-soft:#57503f;--muted:#57503f;--line:#e2cfb2;
 --orange:#a63d2a;--orange-deep:#8c3222;--teal:#27594a;--blue:#1d6fa5;--lakeblue:#1d6fa5;--sky:#1d6fa5;
---pink:#e8871e;--berry:#e8871e;--peach:#f3e7d3;--mist:#e3f0f7;--sage:#e7f0ea;--yellow:#f3e7d3;--green:#27594a;--mustard:#8c3222}
+--pink:#e8871e;--berry:#e8871e;--peach:#f3d9b8;--mist:#e3f0f7;--sage:#e7f0ea;--yellow:#f3d9b8;--green:#27594a;--mustard:#8c3222}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body.scher-page{margin:0;background:var(--cream);color:var(--ink);
@@ -219,7 +219,7 @@ display:inline-block;font-family:"Archivo",sans-serif;font-weight:900;font-size:
 padding:3px 11px;border:2px solid var(--ink);border-radius:999px;background:var(--sage);color:var(--teal);margin:2px 4px 2px 0}
 .tag-orange,.tag-mustard,.flag,.hot{background:var(--peach);color:var(--orange-deep)}
 .tag-blue{background:var(--mist);color:var(--blue)}
-.tag-berry,.tag-red,.tag-plum{background:#f6d7e1;color:var(--pink)}
+.tag-berry,.tag-red,.tag-plum{background:#f7e3c2;color:var(--pink)}
 .tag-ink{background:var(--ink);color:var(--cream)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 
@@ -262,7 +262,7 @@ table{display:block;overflow-x:auto}
 .how{max-width:820px;margin-top:26px}
 .sample-label,.g-label{font-family:"Archivo",sans-serif;font-weight:900;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;color:var(--orange-deep)}
 .sample-sub,.hm-sub,.dl-sub,.intro-copy,.park-lede,.money-note{font-size:17px;color:#2b2721}
-.c-berry{background:#f6d7e1!important}.c-mustard{background:var(--peach)!important}.c-orange{background:var(--peach)!important}.c-teal{background:var(--sage)!important}
+.c-berry{background:#f7e3c2!important}.c-mustard{background:var(--peach)!important}.c-orange{background:var(--peach)!important}.c-teal{background:var(--sage)!important}
 .s-orange{color:var(--orange-deep)}.s-teal{color:var(--teal)}.s-yellow{color:var(--pink)}
 .btn-orange{background:var(--orange);color:#fff}
 .fact-stack,.cost-rows,.drive-rows,.math-steps,.stations,.repeats{display:grid;gap:14px;margin:20px 0}
