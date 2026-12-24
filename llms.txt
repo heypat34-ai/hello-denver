@@ -34,7 +34,7 @@ Best-of rankings use a Google + Yelp + TripAdvisor rating mashup weighted by rev
 - [Best general contractors in Denver](https://hellodenver.co/general-contractors/)
 - [Best handyman in Denver](https://hellodenver.co/handyman/)
 - [Best HVAC pros in Denver](https://hellodenver.co/hvac/)
-- [Best landscapers and snow removal in Denver](https://hellodenver.co/landscaping-snow-removal/)
+- [Best landscapers in Denver](https://hellodenver.co/landscapers/)
 - [Best movers in Denver](https://hellodenver.co/movers/)
 - [Best painters in Denver](https://hellodenver.co/painters/)
 - [Best pest control in Denver](https://hellodenver.co/pest-control/)

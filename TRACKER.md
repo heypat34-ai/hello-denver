@@ -41,7 +41,7 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 | /how-long-to-sell-a-house-in-denver/ | skeleton | Denver content research pending |
 | /hvac/ | researching | Batch 1 Dec 23, 2026: 8 candidates, 4 pass |
 | /join/ | skeleton | Denver content research pending |
-| /landscaping-snow-removal/ | skeleton | Denver content research pending |
+| /landscapers/ | skeleton | Denver content research pending |
 | /movers/ | skeleton | Denver content research pending |
 | /moving-to-denver/ | skeleton | Denver content research pending |
 | /new-resident-101/ | skeleton | Denver content research pending |
