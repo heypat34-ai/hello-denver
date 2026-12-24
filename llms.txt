@@ -41,3 +41,6 @@ Best-of rankings use a Google + Yelp + TripAdvisor rating mashup weighted by rev
 - [Best plumbers in Denver](https://hellodenver.co/plumbers/)
 - [Best senior move managers in Denver](https://hellodenver.co/senior-move-managers/)
 - [Best sewer line and drain pros in Denver](https://hellodenver.co/sewer-line-drain/)
+
+- [Downsizing & Senior Living in Denver](https://hellodenver.co/senior-downsizing/): senior downsizing hub, estate sales, senior move managers.
+- [The First Christmas in the Smaller Place](https://hellodenver.co/senior-downsizing/first-christmas-in-a-smaller-place/): hosting holidays after downsizing.

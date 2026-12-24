@@ -70,3 +70,6 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 - Day 3 (Dec 25, 2026): food guides research + build (restaurants, pizza, coffee, breakfast, burgers, tacos, mexican-food) with composite scores in research/guides-sources.csv.
 
 - Dec 24, 2026 (Patrick decision): estate sales + senior move managers filled from the Hello Lakewood directory after Denver service verified on each company's own site. Estate sales 2 (Grasons of Southwest Denver; Colorado Estate Sales, based in Lakewood, Denver listed among cities served). Senior move managers 2 (A Move Handled With Care, based in Centennial, Denver listed first among service cities; Square One Move Organizers, based in Westminster, serves Denver/Front Range). Both senior firms NASMM A+ Accredited. Directory total now 42 pros; homepage/directory counts updated. No Featured/preferred-partner label for anyone; Patrick may reach out about preferred partnership separately. No business contacted.
+
+## DSPS hub — Dec 24, 2026
+- /senior-downsizing/ hub + first article /senior-downsizing/first-christmas-in-a-smaller-place/ built in preview (643-word expansion of Dec 24 DSPS post, FAQ/Article schema, broker block, links to estate-sales + senior-move-managers). Linked from /real-estate/, sitemap + llms.txt updated. Weekly rhythm in DSPS-CONTENT-PLAN.md. Preview only.
