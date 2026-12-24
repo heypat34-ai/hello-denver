@@ -26,7 +26,7 @@
 Best-of rankings use a Google + Yelp + TripAdvisor rating mashup weighted by review count, checked against each platform.
 
 ## Home service directory
-14 kinds of home help, 37 desk-checked local pros. Featured referral partners are labeled.
+14 kinds of home help, local pros picked from customer reviews. Featured referral partners are labeled.
 - [Best appliance repair in Denver](https://hellodenver.co/appliance-repair/)
 - [Best cleanout and hauling in Denver](https://hellodenver.co/cleanout-hauling/)
 - [Best electricians in Denver](https://hellodenver.co/electricians/)

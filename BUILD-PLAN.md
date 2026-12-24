@@ -16,7 +16,7 @@ path; same guide list, Denver versions. Accuracy over speed: 4–5 days.
 - Visible dates US style: Dec 22, 2026 / Dec 2026. ISO only in schema/URLs/sitemap.
 - Never overstate. No ranking/AI-placement guarantees. Featured spots labeled.
   Best-of lists review-based only.
-- Directory: desk-checked Denver pros, target 3–4 per category (~37 total to
+- Directory: top-rated Denver pros picked from customer reviews, target 3–4 per category (~37 total to
   mirror Lakewood), phone from the business's own website (not lead-gen tracking
   numbers), same short/professional structure everywhere. Intro verbatim:
   "Here's our vetted list based on composite reviews. Make sure to do your own
