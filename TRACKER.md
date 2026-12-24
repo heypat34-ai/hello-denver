@@ -4,7 +4,7 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 
 | Page | Status | Notes |
 |---|---|---|
-| (home) | researching | Directory counts updated Dec 24, 2026 to real numbers (38 pros); rest of homepage still placeholder research |
+| (home) | researching | Directory counts updated Dec 24, 2026 to real numbers (42 pros); rest of homepage still placeholder research |
 | /ai-snapshot/ | researching | Denver copy verified Dec 23, 2026: Hello Directories umbrella, free Snapshot, $2,500 Setup, $149/mo Care Plan, no guarantees, reply review; form key REPLACE_BEFORE_LAUNCH |
 | /ai-snapshot/thanks/ | skeleton | Denver content research pending |
 | /appliance-repair/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
@@ -28,12 +28,12 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 | /denver-for-seniors/ | skeleton | Denver content research pending |
 | /denver-housing-market/ | skeleton | Denver content research pending |
 | /denver-property-taxes/ | skeleton | Denver content research pending |
-| /directory/ | built | Day 2 Dec 24, 2026: 38 pros across 14 categories (2 checking), intro verbatim, no Featured section |
+| /directory/ | built | Day 2 Dec 24, 2026: 42 pros across 14 categories, intro verbatim, no Featured section |
 | /directory/join/ | researching | Denver copy verified Dec 23, 2026; form key REPLACE_BEFORE_LAUNCH; AI Snapshot cross-link added |
 | /directory/join/thanks/ | skeleton | Denver content research pending |
 | /downsizing-in-denver/ | skeleton | Denver content research pending |
 | /electricians/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /estate-sales/ | researching | Day 2 Dec 24, 2026: 0 pass under two-platform rule after second pass; page honestly lists no one yet, checking card + join CTA |
+| /estate-sales/ | built | Dec 24, 2026: 2 pros staged from Hello Lakewood list after Denver service verified on own sites (Grasons of Southwest Denver; Colorado Estate Sales, Lakewood-based serving Denver); no Featured/preferred label |
 | /farmers-markets/ | skeleton | Denver content research pending |
 | /general-contractors/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /guides/ | skeleton | Denver content research pending |
@@ -52,7 +52,7 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 | /real-estate/ | skeleton | Denver content research pending |
 | /sell-your-house-fast/ | skeleton | Denver content research pending |
 | /selling-your-home-in-denver/ | skeleton | Denver content research pending |
-| /senior-move-managers/ | researching | Day 2 Dec 24, 2026: 0 pass under two-platform rule after second pass; page honestly lists no one yet, checking card + join CTA |
+| /senior-move-managers/ | built | Dec 24, 2026: 2 pros staged from Hello Lakewood list after Denver service verified on own sites (A Move Handled With Care, Centennial-based; Square One, Westminster-based; both NASMM A+); no Featured/preferred label |
 | /sewer-line-drain/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /things-to-do-in-denver/ | skeleton | Denver content research pending |
 | /things-to-do-this-weekend/ | skeleton | Denver content research pending |
@@ -68,3 +68,5 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 - Estate sales and senior move managers: no candidate cleared Google >=4.6 + second numeric platform >=4.5 + own-site phone after two passes; pages list no one and say checking continues. Open question for Patrick: accept Google + BBB A+/NASMM accreditation for these two categories, or launch with them empty?
 - No Featured/referral partners anywhere in Denver directory (Lakewood partners not carried over; Handyman Connection excluded). /directory/ and homepage counts updated to real numbers. Preview banner + noindex intact; nothing published, no domain bought, no business contacted, newsletter/Facebook on hold.
 - Day 3 (Dec 25, 2026): food guides research + build (restaurants, pizza, coffee, breakfast, burgers, tacos, mexican-food) with composite scores in research/guides-sources.csv.
+
+- Dec 24, 2026 (Patrick decision): estate sales + senior move managers filled from the Hello Lakewood directory after Denver service verified on each company's own site. Estate sales 2 (Grasons of Southwest Denver; Colorado Estate Sales, based in Lakewood, Denver listed among cities served). Senior move managers 2 (A Move Handled With Care, based in Centennial, Denver listed first among service cities; Square One Move Organizers, based in Westminster, serves Denver/Front Range). Both senior firms NASMM A+ Accredited. Directory total now 42 pros; homepage/directory counts updated. No Featured/preferred-partner label for anyone; Patrick may reach out about preferred partnership separately. No business contacted.
