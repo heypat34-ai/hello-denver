@@ -4,24 +4,24 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 
 | Page | Status | Notes |
 |---|---|---|
-| (home) | researching | Directory counts updated Dec 24, 2026 to real numbers (42 pros); rest of homepage still placeholder research |
+| (home) | researching | Directory counts real (42 pros, Dec 24); food guide cards + Best places to eat top 5 updated to real Denver data Dec 25, 2026; rest of homepage still placeholder research (Day 4) |
 | /ai-snapshot/ | researching | Denver copy verified Dec 23, 2026: Hello Directories umbrella, free Snapshot, $2,500 Setup, $149/mo Care Plan, no guarantees, reply review; form key REPLACE_BEFORE_LAUNCH |
 | /ai-snapshot/thanks/ | skeleton | Denver content research pending |
 | /appliance-repair/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /best-breakfast/ | skeleton | Denver content research pending |
-| /best-burgers/ | skeleton | Denver content research pending |
-| /best-coffee/ | skeleton | Denver content research pending |
+| /best-breakfast/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Urban Egg 4.605; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
+| /best-burgers/ | built | Day 3 Dec 25, 2026: 8 entries (honest count, no padded Top 10), #1 Gaia Masala & Burger 4.893 — whole-menu score, flagged; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
+| /best-coffee/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Queen City Collective Coffee 4.700; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-day-trips/ | skeleton | Denver content research pending |
 | /best-dog-parks/ | skeleton | Denver content research pending |
 | /best-gyms/ | skeleton | Denver content research pending |
 | /best-hikes/ | skeleton | Denver content research pending |
 | /best-med-spa/ | skeleton | Denver content research pending |
-| /best-mexican-food/ | skeleton | Denver content research pending |
+| /best-mexican-food/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Mezcaleria Alma 4.881 (sister restaurant to #2 Alma Fonda Fina, same LoHi block); composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-neighborhoods/ | skeleton | Denver content research pending |
-| /best-pizza/ | skeleton | Denver content research pending |
-| /best-restaurants/ | skeleton | Denver content research pending |
+| /best-pizza/ | built | Day 3 Dec 25, 2026: 9 entries, #1 Blue Pan Pizza 4.696, photo finish with Cart-Driver; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
+| /best-restaurants/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Alma Fonda Fina 4.780; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-schools/ | skeleton | Denver content research pending |
-| /best-tacos/ | skeleton | Denver content research pending |
+| /best-tacos/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Adelitas Cocina y Cantina 4.592; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /cherry-creek/ | skeleton | Denver content research pending |
 | /cleanout-hauling/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /cost-to-sell-a-house-in-denver/ | skeleton | Denver content research pending |
@@ -73,3 +73,11 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 
 ## DSPS hub — Dec 24, 2026
 - /senior-downsizing/ hub + first article /senior-downsizing/first-christmas-in-a-smaller-place/ built in preview (643-word expansion of Dec 24 DSPS post, FAQ/Article schema, broker block, links to estate-sales + senior-move-managers). Linked from /real-estate/, sitemap + llms.txt updated. Weekly rhythm in DSPS-CONTENT-PLAN.md. Preview only.
+
+## Day 3 log — Dec 25, 2026
+- Food guides built in preview, unified coffee-header + pizza-body numbered rank cards: restaurants 10 (#1 Alma Fonda Fina 4.780), pizza 9 (#1 Blue Pan Pizza 4.696, near-tie Cart-Driver), coffee 10 (#1 Queen City Collective Coffee 4.700), breakfast 10 (#1 Urban Egg 4.605), burgers 8 (#1 Gaia Masala & Burger 4.893), tacos 10 (#1 Adelitas Cocina y Cantina 4.592), mexican-food 10 (#1 Mezcaleria Alma 4.881). 67 entries total, every one logged in research/guides-sources.csv (per-guide fragments + build script in research/day3/); composites recomputed and verified, min 2 platforms each, Denver city-proper, one location per business, honest counts (burgers 8, pizza 9 — no invented Top 10).
+- Sourcing honesty: most Google figures come from aggregator pages explicitly labeling them Google (Dave Loves Denver etc.), disclosed on every guide's method note and per entry; Yelp/TripAdvisor mostly direct platform pages, exceptions flagged per entry. Platforms without verified rating+count excluded and noted on the card — so the same business can score slightly differently across guides (e.g. Tacos Tequila Whiskey tacos vs mexican-food).
+- Judgment calls flagged for Patrick: Gaia Masala & Burger #1 burgers on a whole-menu Indian-fusion score; Mezcaleria Alma + Alma Fonda Fina sister restaurants at #1/#2 mexican-food; Uchi excluded from restaurants as multi-city chain; Olivia + Sap Sua excluded (only 1 verifiable platform) despite top-tier Google scores; Xiquita + Dandy Lion Coffee likewise 1-platform exclusions; Pizzeria Locale + Fruition permanently closed.
+- Homepage food cards + Best places to eat top 5 swapped from Lakewood placeholders to real Denver leaders. No photos on guide pages (text rank cards, like Lakewood); photo needs if Patrick wants imagery: real exteriors of each guide's top 3 (Alma Fonda Fina, Blue Pan Pizza, Queen City Collective, Urban Egg, Gaia Masala & Burger, Adelitas, Mezcaleria Alma first) — no AI/stock substitutes used.
+- Preview banner + noindex intact on all pages; nothing published, no domain bought, no business contacted, newsletter/Facebook on hold.
+- Day 4 (Dec 26, 2026): remaining guides (neighborhoods, schools, gyms, med-spa, dog-parks, hikes, day-trips, parks-trails, farmers-markets, things-to-do, weekend, cherry-creek, moving, new-resident, seniors) + real-estate section with sourced, dated Denver market data; homepage non-food placeholders replaced.
