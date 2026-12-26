@@ -4,58 +4,58 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 
 | Page | Status | Notes |
 |---|---|---|
-| (home) | researching | Directory counts real (42 pros, Dec 24); food guide cards + Best places to eat top 5 updated to real Denver data Dec 25, 2026; rest of homepage still placeholder research (Day 4) |
+| (home) | built | Day 4 Dec 26, 2026: Denver word map, TL;DR/top story (weekend lights), Dec 26–Jan 1 weather (weather.com), good-to-know, weekend top picks, guide cards, start-here, real-estate median $560K metro Nov 2026, monthly-email close; Lakewood placeholders gone |
 | /ai-snapshot/ | researching | Denver copy verified Dec 23, 2026: Hello Directories umbrella, free Snapshot, $2,500 Setup, $149/mo Care Plan, no guarantees, reply review; form key REPLACE_BEFORE_LAUNCH |
-| /ai-snapshot/thanks/ | skeleton | Denver content research pending |
+| /ai-snapshot/thanks/ | built | Verified Dec 26, 2026: Denver copy, 24-hour email promise, hello@hellodenver.co |
 | /appliance-repair/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /best-breakfast/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Urban Egg 4.605; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-burgers/ | built | Day 3 Dec 25, 2026: 8 entries (honest count, no padded Top 10), #1 Gaia Masala & Burger 4.893 — whole-menu score, flagged; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-coffee/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Queen City Collective Coffee 4.700; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
-| /best-day-trips/ | skeleton | Denver content research pending |
-| /best-dog-parks/ | skeleton | Denver content research pending |
-| /best-gyms/ | skeleton | Denver content research pending |
-| /best-hikes/ | skeleton | Denver content research pending |
-| /best-med-spa/ | skeleton | Denver content research pending |
+| /best-day-trips/ | built | Day 4 Dec 26, 2026: 10 day trips, drive times/caveats sourced; RMNP timed entry labeled 2026 pattern |
+| /best-dog-parks/ | built | Day 4 Dec 26, 2026: honest top 3 composite (Greenway 4.427); Berkeley/Lowry/Fuller unranked Google-only near-misses |
+| /best-gyms/ | built | Day 4 Dec 26, 2026: 10 entries, #1 Rocky Mountain Flex Fitness 4.890; climbing-first entries flagged; #1/#2 aggregator-sensitive |
+| /best-hikes/ | built | Day 4 Dec 26, 2026: 10 hikes; St. Mary's snowfield melted Sep 2026 stated, no glacier promise |
+| /best-med-spa/ | built | Day 4 Dec 26, 2026: 10 entries, #1 Eleven11 5.000; TripAdvisor verified for none, absent high-Google spas disclosed |
 | /best-mexican-food/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Mezcaleria Alma 4.881 (sister restaurant to #2 Alma Fonda Fina, same LoHi block); composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
-| /best-neighborhoods/ | skeleton | Denver content research pending |
+| /best-neighborhoods/ | built | Day 4 Dec 26, 2026: 10 neighborhoods, unranked shortlist, medians source/window/scope-labeled |
 | /best-pizza/ | built | Day 3 Dec 25, 2026: 9 entries, #1 Blue Pan Pizza 4.696, photo finish with Cart-Driver; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
 | /best-restaurants/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Alma Fonda Fina 4.780; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
-| /best-schools/ | skeleton | Denver content research pending |
+| /best-schools/ | built | Day 4 Dec 26, 2026: 6+6+6 DPS schools; unverified ratings omitted/labeled; SchoolChoice Round 1 to Jan 19, 2027 |
 | /best-tacos/ | built | Day 3 Dec 25, 2026: 10 entries, #1 Adelitas Cocina y Cantina 4.592; composite Google+Yelp+TripAdvisor, min 2 platforms, sources in research/guides-sources.csv |
-| /cherry-creek/ | skeleton | Denver content research pending |
+| /cherry-creek/ | built | Day 4 Dec 26, 2026: confirmed spotlight built; North vs mall, two-market prices, neighborhood/park/district distinction |
 | /cleanout-hauling/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /cost-to-sell-a-house-in-denver/ | skeleton | Denver content research pending |
-| /denver-for-seniors/ | skeleton | Denver content research pending |
-| /denver-housing-market/ | skeleton | Denver content research pending |
-| /denver-property-taxes/ | skeleton | Denver content research pending |
+| /cost-to-sell-a-house-in-denver/ | built | Day 4 Dec 26, 2026: worked example on $560K median, commissions labeled survey/negotiable; broker block |
+| /denver-for-seniors/ | built | Day 4 Dec 26, 2026: Office on Aging vs HOST vs DRCOG, RTD, homestead exemption; broker block |
+| /denver-housing-market/ | built | Day 4 Dec 26, 2026: Nov 2026 — DMAR metro $560K −3.45% YoY, Redfin city $575K, ZHVI labeled; broker block |
+| /denver-property-taxes/ | built | Day 4 Dec 26, 2026: 79.602 mills (2025), worked example ~$3,020/yr on $560K; broker block; Jeffco clone figures removed |
 | /directory/ | built | Day 2 Dec 24, 2026: 42 pros across 14 categories, intro verbatim, no Featured section |
 | /directory/join/ | researching | Denver copy verified Dec 23, 2026; form key REPLACE_BEFORE_LAUNCH; AI Snapshot cross-link added |
-| /directory/join/thanks/ | skeleton | Denver content research pending |
-| /downsizing-in-denver/ | skeleton | Denver content research pending |
+| /directory/join/thanks/ | built | Verified Dec 26, 2026: Denver copy |
+| /downsizing-in-denver/ | built | Day 4 Dec 26, 2026: options/sequencing, senior-move links no partner label; broker block |
 | /electricians/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /estate-sales/ | built | Dec 24, 2026: 2 pros staged from Hello Lakewood list after Denver service verified on own sites (Grasons of Southwest Denver; Colorado Estate Sales, Lakewood-based serving Denver); no Featured/preferred label |
-| /farmers-markets/ | skeleton | Denver content research pending |
+| /farmers-markets/ | built | Day 4 Dec 26, 2026: 5 seasonal markets, all 2026 seasons ended; Union Station no market in 2026 |
 | /general-contractors/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /guides/ | skeleton | Denver content research pending |
+| /guides/ | built | Day 4 Dec 26, 2026: hub cards corrected to real Denver guides, monthly-email CTA |
 | /handyman/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /how-long-to-sell-a-house-in-denver/ | skeleton | Denver content research pending |
+| /how-long-to-sell-a-house-in-denver/ | built | Day 4 Dec 26, 2026: 36 metro days (secondary-attributed) + close timelines; broker block |
 | /hvac/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /join/ | skeleton | Denver content research pending |
+| /join/ | built | Day 4 Dec 26, 2026: monthly email + free guide model, REPLACE_BEFORE_LAUNCH form, no beehiiv/Mon-Wed-Fri claim |
 | /landscapers/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /movers/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /moving-to-denver/ | skeleton | Denver content research pending |
-| /new-resident-101/ | skeleton | Denver content research pending |
+| /moving-to-denver/ | built | Day 4 Dec 26, 2026: census/climate/housing sourced+dated; embedded Lakewood photo removed |
+| /new-resident-101/ | built | Day 4 Dec 26, 2026: utilities/trash/DMV/voting/library official sources; 2023 trash fees labeled stale |
 | /painters/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /parks-trails/ | skeleton | Denver content research pending |
+| /parks-trails/ | built | Day 4 Dec 26, 2026: 7 parks + 4 trails, acreage/length conflicts as ranges |
 | /pest-control/ | built | Day 2 Dec 24, 2026: 2 pros listed, real Denver listings, counts live on page/directory/homepage |
 | /plumbers/ | built | Day 2 Dec 24, 2026: 4 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /real-estate/ | skeleton | Denver content research pending |
-| /sell-your-house-fast/ | skeleton | Denver content research pending |
-| /selling-your-home-in-denver/ | skeleton | Denver content research pending |
+| /real-estate/ | built | Day 4 Dec 26, 2026: hub links all guides + neighborhoods/Cherry Creek/downsizing; broker block |
+| /sell-your-house-fast/ | built | Day 4 Dec 26, 2026: three routes, cash-buyer/wholesaler caveats, no guarantees; broker block |
+| /selling-your-home-in-denver/ | built | Day 4 Dec 26, 2026: CO process/contract norms, no transfer tax; broker block |
 | /senior-move-managers/ | built | Dec 24, 2026: 2 pros staged from Hello Lakewood list after Denver service verified on own sites (A Move Handled With Care, Centennial-based; Square One, Westminster-based; both NASMM A+); no Featured/preferred label |
 | /sewer-line-drain/ | built | Day 2 Dec 24, 2026: 3 pros listed, real Denver listings, counts live on page/directory/homepage |
-| /things-to-do-in-denver/ | skeleton | Denver content research pending |
-| /things-to-do-this-weekend/ | skeleton | Denver content research pending |
+| /things-to-do-in-denver/ | built | Day 4 Dec 26, 2026: 15 attractions, Red Rocks labeled nearby/Morrison, secondary prices labeled |
+| /things-to-do-this-weekend/ | built | Day 4 Dec 26, 2026: 11 verified listings Dec 26–27, 2026; stale after Dec 27 — refresh weekly |
 
 ## Day 1 log — Dec 23, 2026
 - Directory batch 1: 40 candidates logged in research/directory-candidates.csv (8 per category x 5). Passes: general contractors 2, HVAC 4, plumbers 1, sewer-line-drain 1, electricians 4 (12 total). Held/fail reasons logged per row; no listing ships without a row.
@@ -81,3 +81,12 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 - Homepage food cards + Best places to eat top 5 swapped from Lakewood placeholders to real Denver leaders. No photos on guide pages (text rank cards, like Lakewood); photo needs if Patrick wants imagery: real exteriors of each guide's top 3 (Alma Fonda Fina, Blue Pan Pizza, Queen City Collective, Urban Egg, Gaia Masala & Burger, Adelitas, Mezcaleria Alma first) — no AI/stock substitutes used.
 - Preview banner + noindex intact on all pages; nothing published, no domain bought, no business contacted, newsletter/Facebook on hold.
 - Day 4 (Dec 26, 2026): remaining guides (neighborhoods, schools, gyms, med-spa, dog-parks, hikes, day-trips, parks-trails, farmers-markets, things-to-do, weekend, cherry-creek, moving, new-resident, seniors) + real-estate section with sourced, dated Denver market data; homepage non-food placeholders replaced.
+
+## Day 4 log — Dec 26, 2026
+- Remaining guides + real estate built in preview; every Lakewood-renamed skeleton page replaced with sourced Denver content. Composite guides: gyms 10 (#1 Rocky Mountain Flex Fitness 4.890), med-spa 10 (#1 Eleven11 Laser + Skincare 5.000, TripAdvisor verified for none — disclosed), dog-parks honest top 3 (#1 Greenway 4.427; Berkeley/Lowry/Fuller unranked Google-only near-misses). research/guides-sources.csv now 90 rows.
+- Neighborhoods 10 (unranked shortlist, labeled medians), schools 6+6+6 DPS (unverified ratings omitted/labeled), Cherry Creek spotlight built as confirmed Dec 24 (neighborhood vs State Park vs school district distinguished). Hikes 10 (St. Mary's snowfield melted Sep 2026), day trips 10 (RMNP timed entry = 2026 pattern), parks/trails 11, farmers markets 5 seasonal (all 2026 seasons ended; Union Station had no 2026 market).
+- Things to do 15; weekend Dec 26–27, 2026: 11 verified listings (stale after Dec 27, refresh weekly); moving/new-resident/seniors from official sources. Real estate 8 pages: Nov 2026 DMAR metro median $560,000 −3.45% YoY, Redfin city $575,000, ZHVI labeled value index; broker block on all 8; no transfer tax; estimates labeled.
+- Homepage placeholders replaced (Denver word map/stories/weather/weekend/median/monthly-email close); guides hub corrected; /join/ rebuilt to locked monthly model (REPLACE_BEFORE_LAUNCH form); llms.txt email/Featured lines corrected; directory CTA monthly. PHOTO-NEEDS.md produced — no AI/stock photos anywhere, pages text-card style like Lakewood.
+- QA sweep Dec 26: 54 pages, preview banner + noindex on all, zero Belmar/Casa Bonita/$568,588/desk-checked/beehiiv/Mon-Wed-Fri claims, zero broken internal links, zero visible ISO dates, JSON-LD parses (remaining Lakewood mentions are legit: Lakewood-based pros, Green Mountain hike). Sitemap 52 URLs (thanks pages excluded).
+- Preview only: nothing published, no domain bought, no business contacted, newsletter/Facebook on hold.
+- Day 5 (Dec 27, 2026): QA/launch packet — page-by-page check vs Lakewood counterparts, schema/meta/canonical/sitemap/llms regeneration for hellodenver.co, outbound-click tracking check, forms/GA/Resend placeholder list, weekend-page refresh decision, Patrick review; domain purchase is Patrick's.
