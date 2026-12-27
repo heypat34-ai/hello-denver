@@ -120,10 +120,7 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
 
         <div class="full-method" id="method">
           <h3>How this ranking was built</h3>
-          <span class="formula">Composite = Σ(rating × review count) ÷ Σ(review count)</span>
-          <p>The composite is a review-count-weighted average across the platforms with verified data — a rating backed by 3,000 reviews counts for far more than one backed by 30. A place needed verified ratings (both the rating <em>and</em> the review count) on at least 2 of the 3 platforms (Google, Yelp, TripAdvisor) to rank. Where a platform figure could not be verified, it is excluded from that place's composite and noted on its entry, which is why some entries run on two platforms instead of three — and why the same business can score slightly differently on another guide where a different platform set verified.</p>
-          <p>Honest sourcing note: most Google figures here come from aggregator pages that explicitly label them as Google ratings and review counts, checked {CHECKED}; Yelp and TripAdvisor figures are from those platforms' own pages where available, with any exception flagged on the entry. Every entry, rating, count, composite, and source is logged in our research file before it ships.</p>
-          <p>Review counts drift daily. This page is a snapshot of <strong>{CHECKED}</strong> — not a permanent verdict. Places open, close, and gain or lose reviews, and the order here will move with them. Scores reflect each whole business, not one dish. Tell us who your favorite is in the comments when we post this guide.</p>
+          <p>Ranked by a weighted average of Google, Yelp, and TripAdvisor reviews, checked {CHECKED}. More reviews count more. A place needed verified ratings on at least two of the three to rank. Counts drift daily, so this is a snapshot. These things change, ya know.</p>
         </div>
       </section>
 
