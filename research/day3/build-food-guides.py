@@ -74,6 +74,8 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
         m = re.sub(r"\s+(Ste|Suite|#).*$", "", m)
         if m not in streets: streets.append(m)
     ticker = '<span class="dot">★</span>'.join(f"<span>{esc(s)}</span>" for s in streets[:6])
+    # No aggregate-rating schema: the composite is our own calculation, not a
+    # platform rating (matches Lakewood/Arvada). Visible scores stay on-page.
     itemlist = {"@context": "https://schema.org", "@type": "ItemList",
         "name": f"{title} in Denver", "description": desc.replace(CHECKED, "2026-12-25"),
         "itemListElement": [
@@ -82,10 +84,7 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
                       "address": {"@type": "PostalAddress",
                                   "streetAddress": r["address"].split(",")[0],
                                   "addressLocality": "Denver", "addressRegion": "CO",
-                                  "addressCountry": "US"},
-                      "aggregateRating": {"@type": "AggregateRating",
-                                          "ratingValue": f"{float(r['composite']):.3f}",
-                                          "reviewCount": str(total(r)), "bestRating": "5"}}}
+                                  "addressCountry": "US"}}}
             for r in rows]}
     main = f"""    <main>
       <div class="hero" id="top">

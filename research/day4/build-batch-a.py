@@ -193,6 +193,8 @@ for slug, cfg in GUIDES.items():
         if m not in streets:
             streets.append(m)
 
+    # No aggregate-rating schema: the composite is our own calculation, not a
+    # platform rating (matches Lakewood/Arvada). Visible scores stay on-page.
     itemlist = {"@context": "https://schema.org", "@type": "ItemList",
                 "name": f"{cfg['title']} in Denver", "description": cfg["desc"],
                 "itemListElement": [
@@ -201,10 +203,7 @@ for slug, cfg in GUIDES.items():
                               "address": {"@type": "PostalAddress",
                                           "streetAddress": r["address"].split(",")[0],
                                           "addressLocality": "Denver", "addressRegion": "CO",
-                                          "addressCountry": "US"},
-                              "aggregateRating": {"@type": "AggregateRating",
-                                                  "ratingValue": f"{float(r['composite']):.3f}",
-                                                  "reviewCount": str(total(r)), "bestRating": "5"}}}
+                                          "addressCountry": "US"}}}
                     for r in rows]}
 
     main = pagekit.hero("Guides · Best Of", [cfg["title"], "in Denver"], cfg["hero_sub"],
