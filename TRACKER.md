@@ -97,3 +97,6 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 - Outbound-click tracking already wired all 54 pages (Denver default city); fires once real GA ID replaces G-XXXXXXXXXX.
 - LAUNCH-PACKET.md written: exact placeholders (GA ID, 3 form keys, noindex/banner/robots, hello@ email), GitHub + Cloudflare Pages + DNS sequence, Resend one-list/monthly wiring with source tags, weekend-page stale-after-Dec-27 decision, Search Console steps. Guide PDF not yet built — flagged in packet.
 - Still preview only: nothing published, no domain bought, no business contacted, newsletter/Facebook on hold. Next: Patrick buys hellodenver.co (Porkbun $15.76/$31.20 checked Dec 24), then Duke drives GitHub/Cloudflare setup per packet; noindex/banner come off only at go-live on Patrick's word.
+
+## Oldest restaurants guide — Dec 26, 2026
+- /oldest-restaurants-in-denver/ built in preview: 20 entries chronological 1873-1974, all verified still open Dec 26, 2026, logged in research/oldest-restaurants.csv. Corrections: Chubby's was duplicated in source lists (19 unique), Blue Bonnet (1930s, Mexican since 1968) added as 20th; Mexico City early 1960s not 1958; Charlie Brown's 1947/name 1964; Bull & Bush labeled Glendale; Nob Hill labeled dive bar, reopened Nov 21, 2026. Added to guides hub, sitemap, llms.txt. Preview only, nothing live.
