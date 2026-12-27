@@ -122,3 +122,16 @@ plus three small-base candidates. Recommended order if Patrick approves:
 verify Spice Room first, then add ones-to-watch sections to coffee, tacos,
 breakfast, Mexican, and burgers using the same unranked/caveat format as pizza,
 after a direct ratings verification pass on each name.
+
+## Outcome, Dec 26, 2026 (Patrick approved whole pass)
+
+Spice Room Colfax verified Google 4.9 about 5,100, Yelp 4.4 about 250, no
+TripAdvisor listing for Colfax; composite 4.877, inserted ranked #1
+restaurants (now 11 ranked), homepage top 5 updated. Ones-to-watch sections
+added: restaurants 2 (Mama Africa, Margot), coffee 5, breakfast 3, burgers 1
+(Twansburger), tacos 6, Mexican 5; pizza section relabeled with Patrick
+framing. Dropped after verification: Port Side (permanently closed Jul 5,
+2026), Lunchboxx (audit Google 4.9 was wrong, verified 4.3), Tacos y Tortas
+El Pluche (open-status conflict, permanently-closed listing vs Jan 2026
+permit reporting, needs call/drive-by), JLR Burritos (burrito-first, borderline
+taco fit).
