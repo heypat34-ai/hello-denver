@@ -46,7 +46,7 @@ page=f'''<!doctype html>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" /><meta name="color-scheme" content="light" />
 <meta name="description" content="The 20 oldest Denver restaurants still open, in chronological order from 1873 to 1974, every one verified still open on Dec 26, 2026." />
 <meta property="og:title" content="20 Oldest Restaurants in Denver — Hello Denver" /><meta property="og:description" content="Denver restaurants open since before 1975, in chronological order, verified still open Dec 26, 2026." /><meta property="og:type" content="article" /><meta property="og:url" content="https://hellodenver.co/oldest-restaurants-in-denver/" /><meta property="og:image" content="https://hellodenver.co/og-image.png" />
-<link rel="icon" type="image/png" href="/assets/favicon.png" /><title>20 Oldest Restaurants in Denver — Hello Denver</title><link rel="canonical" href="https://hellodenver.co/oldest-restaurants-in-denver/" />
+<link rel="icon" type="image/png" href="/assets/favicon.png?v=2" /><title>20 Oldest Restaurants in Denver — Hello Denver</title><link rel="canonical" href="https://hellodenver.co/oldest-restaurants-in-denver/" />
 <script type="application/ld+json">{json.dumps(schema)}</script>
 <script type="application/ld+json">{json.dumps(faq)}</script>
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Home","item":"https://hellodenver.co/"}},{{"@type":"ListItem","position":2,"name":"20 Oldest Restaurants in Denver","item":"https://hellodenver.co/oldest-restaurants-in-denver/"}}]}}</script>
