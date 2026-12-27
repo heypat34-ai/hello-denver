@@ -188,7 +188,7 @@ story += [t, Spacer(1, 8),
           Spacer(1, 0.2*inch),
           Paragraph('One email a month', h2),
           Paragraph('That is the deal: this guide, plus one free email a month with Denver events, new spots, '
-                    'best-of lists, and directory updates. No daily newsletter, no spam, unsubscribe anytime. '
+                    'best-of lists, and directory updates. No spam, unsubscribe anytime. '
                     'You are on the list because you signed up at hellodenver.co/join/.', body),
           Paragraph('Run a Denver business? The free AI Snapshot shows whether ChatGPT and Google AI name your '
                     'business when residents ask who to call, and who they name instead: hellodenver.co/ai-snapshot/.', body),
