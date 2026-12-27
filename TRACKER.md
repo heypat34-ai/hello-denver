@@ -107,3 +107,10 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 - Free guide PDF built at guide/hello-denver-guide.pdf (8 pages, editable source guide/build_guide.py): restaurants/pizza/coffee/breakfast/tacos/Mexican/burgers top picks, neighborhoods, things to do, oldest legends highlights, directory categories. Compiled from verified repo guides; food ratings checked Dec 25, 2026, other details Dec 26, 2026.
 - /join/ form wired to Web3Forms (same access key as Snapshot/directory join), subject "Hello Denver Monthly Signup", source=join-page, redirect to /join/thanks/ which links the guide PDF download immediately. Preview placeholder notice removed; copy says guide download on thanks page + one email a month. Banner/noindex stay on.
 - MANUAL STEP: Resend contacts cannot be added from a static form without exposing an API key, so each "Hello Denver Monthly Signup" email must be added by Duke/Patrick to the Resend hello-denver segment (ID 12a25e20-e614-4d04-885d-b63f26118a69) until volume justifies an automation (e.g. a Cloudflare Worker holding the key). Check signup emails regularly so nobody waits for the monthly email.
+
+
+## Launch Dec 26, 2026
+- Patrick bought hellodenver.co (Porkbun), approved go-live evening Dec 26, 2026.
+- Banner/noindex removed sitewide (3 thanks pages keep noindex), robots swapped to Lakewood launch version, sitemap lastmod 2026-12-26.
+- GA4 G-3R2XPW7KP6 + 4 custom dimensions; Web3Forms forms tested; Resend domain verifying + hello-denver segment; guide PDF at /guide/hello-denver-guide.pdf; weekend Jan 2-3, 2027 refreshed.
+- Auto-deploy github:push verified Dec 26, 2026.

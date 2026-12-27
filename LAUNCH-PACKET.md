@@ -1,8 +1,6 @@
 # Hello Denver — Launch Packet (Day 5, Dec 26, 2026)
 
-Status: **launch-ready preview, NOT live.** 54 pages, noindex + preview banner +
-robots Disallow still on every page, on purpose. Nothing below happens until
-Patrick buys the domain and says go live. No business contacted, no newsletter,
+Status: **LIVE Dec 26, 2026** on Patrick explicit go. 56 pages, banner/noindex removed (thanks pages keep noindex), launch robots with AI crawlers allowed, GA4 G-3R2XPW7KP6, forms wired/tested, Resend segment hello-denver, guide PDF live. Search Console/Bing submission pending browser step. No business contacted, no newsletter,
 no Facebook (Denver = directory + monthly email list only, locked Dec 24, 2026).
 
 ## What Patrick does first (only Patrick)
