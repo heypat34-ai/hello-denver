@@ -100,3 +100,5 @@ Status key: skeleton = cloned, placeholder content | researching | built | verif
 
 ## Oldest restaurants guide — Dec 26, 2026
 - /oldest-restaurants-in-denver/ built in preview: 20 entries chronological 1873-1974, all verified still open Dec 26, 2026, logged in research/oldest-restaurants.csv. Corrections: Chubby's was duplicated in source lists (19 unique), Blue Bonnet (1930s, Mexican since 1968) added as 20th; Mexico City early 1960s not 1958; Charlie Brown's 1947/name 1964; Bull & Bush labeled Glendale; Nob Hill labeled dive bar, reopened Nov 21, 2026. Added to guides hub, sitemap, llms.txt. Preview only, nothing live.
+
+- Oldest guide expanded Dec 26, 2026 to 26 entries: added Campus Lounge (1946 roots/name 1949), Grandpa's Burger Haven (1953 stand/name 1980), Davies' Chuck Wagon Diner (1957, Lakewood), Jim's Burger Haven (1961, Thornton), The Fort (1963, Morrison), Casa Bonita (1974, Lakewood). Rejected in CSV: White Fence Farm closed 2018, El Rancho closed 2024, Benny's closed 2020, D'Corazon 2004, Rosie's Aurora 2000. Suburbs labeled per card. Preview only.
