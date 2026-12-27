@@ -11,8 +11,14 @@
 <meta property="og:title" content="Hello Denver — Community Hub" />
 <meta property="og:description" content="Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros." />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="/" />
-<meta property="og:image" content="/og-image.png" />
+<meta property="og:url" content="https://hellodenver.co/" />
+<meta property="og:image" content="https://hellodenver.co/og-image.png" />
+<meta property="og:site_name" content="Hello Denver" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Hello Denver — Community Hub" />
+<meta name="twitter:description" content="Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros." />
+<meta name="twitter:image" content="https://hellodenver.co/og-image.png" />
 <link rel="icon" type="image/png" href="/assets/favicon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -187,33 +193,76 @@ footer a{font-weight:700}
   gtag('js', new Date());
   gtag('config', 'G-3R2XPW7KP6');
 </script>
-<script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Organization","name":"Hello Denver","url":"/","logo":"/assets/hello-denver-logo.png","areaServed":{"@type":"City","name":"Denver","address":{"@type":"PostalAddress","addressLocality":"Denver","addressRegion":"CO","addressCountry":"US"}}}
-    </script>
-<script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Hello Denver",
-      "url": "/",
-      "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
-      "inLanguage": "en-US"
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Hello Denver",
+  "url": "https://hellodenver.co/",
+  "logo": "https://hellodenver.co/og-image.png",
+  "areaServed": {
+    "@type": "City",
+    "name": "Denver",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Denver",
+      "addressRegion": "CO",
+      "addressCountry": "US"
     }
-    </script>
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "Hello Directories"
+  }
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Hello Denver",
+  "url": "https://hellodenver.co/",
+  "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
+  "inLanguage": "en-US"
+}</script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Hello Denver — Community Hub",
+  "url": "https://hellodenver.co/",
+  "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Hello Denver",
+    "url": "https://hellodenver.co/"
+  }
+}</script>
 <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Hello Denver — Community Hub",
-      "url": "/",
+      "@type": "Organization",
+      "@id": "https://hellodenver.co/#organization",
+      "name": "Hello Denver",
+      "url": "https://hellodenver.co/",
+      "logo": "https://hellodenver.co/og-image.png",
       "description": "Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.",
-      "isPartOf": {
-        "@type": "WebSite",
-        "name": "Hello Denver",
-        "url": "/"
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Hello Directories"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Denver",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Denver",
+          "addressRegion": "CO",
+          "addressCountry": "US"
+        }
       }
     }
-    </script>
+  ]
+}
+</script>
 </head>
 <body>
 

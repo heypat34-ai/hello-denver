@@ -1,47 +1,70 @@
 # Hello Denver
 
-> Local hub for Denver, Colorado: local news, weekend events, best-of guides, neighborhood and real-estate guides, and a short directory of local home-service pros. Companion to the free Hello Denver monthly email and local guide.
+> Hello Denver (hellodenver.co) is a local hub for Denver, Colorado, and part of Hello Directories. It publishes best-of guides ranked by composite customer reviews, things-to-do and neighborhood guides, real-estate and downsizing guides with sourced and dated figures, and a short directory of top-rated local home-service pros. A free local guide and one short monthly email are offered at /join/.
 
-## Key pages
-- [Home](https://hellodenver.co/)
-- [Things to do this weekend](https://hellodenver.co/things-to-do-this-weekend/)
-- [Best restaurants in Denver](https://hellodenver.co/best-restaurants/)
-- [Best pizza in Denver](https://hellodenver.co/best-pizza/)
-- [Best coffee in Denver](https://hellodenver.co/best-coffee/)
-- [26 oldest Denver-area restaurant legends](https://hellodenver.co/oldest-restaurants-in-denver/)
-- [Best neighborhoods in Denver](https://hellodenver.co/best-neighborhoods/)
-- [Cherry Creek, Denver](https://hellodenver.co/cherry-creek/)
-- [Things to do / parks and trails](https://hellodenver.co/parks-trails/)
-- [Denver for seniors](https://hellodenver.co/denver-for-seniors/)
-- [Real estate in Denver](https://hellodenver.co/real-estate/)
-- [Denver guides: best-of, things to do, living here](https://hellodenver.co/guides/)
-- [Denver directory, who to call](https://hellodenver.co/directory/)
-- [Cost to sell a house in Denver](https://hellodenver.co/cost-to-sell-a-house-in-denver/)
-- [How long to sell a house in Denver](https://hellodenver.co/how-long-to-sell-a-house-in-denver/)
-- [Selling your home in Denver](https://hellodenver.co/selling-your-home-in-denver/)
-- [New resident 101](https://hellodenver.co/new-resident-101/)
-- [Join the free email](https://hellodenver.co/join/)
-- [Directory signup for local businesses](https://hellodenver.co/directory/join/)
-- [Free AI visibility snapshot for Denver businesses](https://hellodenver.co/ai-snapshot/)
+How rankings work: best-of lists use a review-count-weighted composite of verified Google, Yelp, and TripAdvisor ratings (a place needs verified ratings on at least two platforms to rank; med spas use Google and Yelp). Unranked "ones to watch" are labeled as such. Directory pros are picked from customer reviews; no featured or referral partners in Denver at launch, and any future featured spots will be labeled. Nothing on this site guarantees a ranking or an AI mention.
 
-Best-of rankings use a Google + Yelp + TripAdvisor rating mashup weighted by review count, checked against each platform.
+Updated Dec 26, 2026. Figures are checked and dated on each page; review counts and prices change, so check the page date before relying on a number.
 
-## Home service directory
-14 kinds of home help, 42 local pros picked from customer reviews. No featured or referral partners in Denver at launch; any future featured spots will be labeled.
-- [Best appliance repair in Denver](https://hellodenver.co/appliance-repair/)
-- [Best cleanout and hauling in Denver](https://hellodenver.co/cleanout-hauling/)
-- [Best electricians in Denver](https://hellodenver.co/electricians/)
-- [Best estate sales in Denver](https://hellodenver.co/estate-sales/)
-- [Best general contractors in Denver](https://hellodenver.co/general-contractors/)
-- [Best handyman in Denver](https://hellodenver.co/handyman/)
-- [Best HVAC pros in Denver](https://hellodenver.co/hvac/)
-- [Best landscapers in Denver](https://hellodenver.co/landscapers/)
-- [Best movers in Denver](https://hellodenver.co/movers/)
-- [Best painters in Denver](https://hellodenver.co/painters/)
-- [Best pest control in Denver](https://hellodenver.co/pest-control/)
-- [Best plumbers in Denver](https://hellodenver.co/plumbers/)
-- [Best senior move managers in Denver](https://hellodenver.co/senior-move-managers/)
-- [Best sewer line and drain pros in Denver](https://hellodenver.co/sewer-line-drain/)
+## Start here
+- [Hello Denver — Community Hub](https://hellodenver.co/): Hello Denver — Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.
+- [Join Hello Denver — Free Guide + Monthly Email](https://hellodenver.co/join/): Join Hello Denver free: the local guide plus one monthly email with Denver events, new spots, best-of lists, and who to call.
+- [Denver Guides](https://hellodenver.co/guides/): All Hello Denver guides in one place: best-of lists, things to do, parks, neighborhoods, schools, moving, and living in Denver, Colorado.
+- [Find Local Pros Serving Denver](https://hellodenver.co/directory/): The Hello Denver directory: local pros across 14 categories, from plumbers and electricians to movers and senior move managers. Short lists and composite reviews; checked Dec 2026.
+- [Things to Do in Denver This Weekend — Jan 2, 2027–Jan 3, 2027](https://hellodenver.co/things-to-do-this-weekend/): Things to do in Denver this weekend, Jan 2, 2027–Jan 3, 2027: 9 verified listings — Zoo Lights and Trail of Lights closing weekend, Blossoms of Light, Nuggets both days, McGregor Skate.
+- [When Denver Asks AI Who to Call, Are You One of the Names?](https://hellodenver.co/ai-snapshot/): Free AI visibility snapshot for Denver businesses. See whether ChatGPT, Gemini, Perplexity, Claude, and Google AI Mode name your business when residents ask who to call, and who they name instead.
+- [Directory Signup — Get Listed](https://hellodenver.co/directory/join/): Sign up to be considered for the Hello Denver directory of local home-service pros. Free while we build it, same review check for every business.
 
-- [Downsizing & Senior Living in Denver](https://hellodenver.co/senior-downsizing/): senior downsizing hub, estate sales, senior move managers.
-- [The First Christmas in the Smaller Place](https://hellodenver.co/senior-downsizing/first-christmas-in-a-smaller-place/): hosting holidays after downsizing.
+## Best-of guides (ranked by composite reviews)
+- [Best Restaurants in Denver, CO](https://hellodenver.co/best-restaurants/): The 11 best-rated restaurants in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 2 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Pizza in Denver](https://hellodenver.co/best-pizza/): The 9 best-rated pizzerias in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 3 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Breakfast in Denver](https://hellodenver.co/best-breakfast/): The 10 best-rated breakfast spots in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 3 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Coffee in Denver](https://hellodenver.co/best-coffee/): The 10 best-rated coffee shops in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 5 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Burgers in Denver](https://hellodenver.co/best-burgers/): The 8 best-rated burger spots in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 1 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Tacos in Denver](https://hellodenver.co/best-tacos/): The 10 best-rated taco spots in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 6 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Mexican Food in Denver](https://hellodenver.co/best-mexican-food/): The 10 best-rated Mexican restaurants in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus 5 ones to watch. Snapshot: Dec 25, 2026, ones to watch added Dec 26, 2026.
+- [Best Gyms in Denver](https://hellodenver.co/best-gyms/): The 10 best-rated gyms in Denver, Colorado — full-service gyms and athletic clubs, plus flagged climbing-plus-fitness gyms — ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings. Snapshot: Dec 26, 2026.
+- [Best Med Spas in Denver](https://hellodenver.co/best-med-spa/): The 10 best-rated med spas in Denver, Colorado, ranked by a review-count-weighted composite of Google and Yelp ratings (no TripAdvisor figure could be verified for any of the 10). Snapshot: Dec 26, 2026.
+- [Best Dog Parks in Denver](https://hellodenver.co/best-dog-parks/): The 3 best-rated off-leash dog parks in Denver, Colorado, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor ratings, plus unranked near-misses. Dec 26, 2026.
+- [26 Oldest Denver-Area Restaurant Legends](https://hellodenver.co/oldest-restaurants-in-denver/): The 26 oldest Denver-area restaurant legends still open, in chronological order from 1873 to 1974, suburbs labeled, every one verified still open on Dec 26, 2026.
+
+## Things to do and living in Denver
+- [Things to Do in Denver, CO — Museums, Zoo & Free Downtown](https://hellodenver.co/things-to-do-in-denver/): 15 evergreen things to do in Denver, CO, checked Dec 26, 2026: Denver Art Museum, Museum of Nature & Science, Botanic Gardens, zoo, Union Station, RiNo murals, and Red Rocks nearby.
+- [Best Day Trips from Denver, CO — Red Rocks, Golden & Boulder](https://hellodenver.co/best-day-trips/): Best day trips from Denver: Golden, Red Rocks, Idaho Springs, Evergreen, Boulder, Georgetown, Garden of the Gods, Fort Collins, Rocky Mountain National Park and Breckenridge — drive times and caveats, checked Dec 26, 2026.
+- [Best Hikes Near Denver, CO — 10 Trails Within an Hour](https://hellodenver.co/best-hikes/): Best hikes near Denver: Matthews/Winters, Mount Falcon, Apex, North Table Mountain, Green Mountain, Royal Arch, St. Mary's Lake and more — distances, passes, closures. Checked Dec 26, 2026.
+- [Denver Parks & Trails — City Park, Sloan's Lake & More](https://hellodenver.co/parks-trails/): Denver parks and trails: City Park, Sloan's Lake, Washington Park, Cheesman, Central Park, Ruby Hill and Confluence Park, plus the Cherry Creek, South Platte, High Line Canal and Sand Creek trails — checked Dec 26, 2026.
+- [Denver Farmers Markets — Seasons, Days & 2027 Status](https://hellodenver.co/farmers-markets/): Denver farmers markets, honestly seasonal: Cherry Creek, City Park, South Pearl Street, Highlands and Central Park — usual seasons, 2026 dates, and 2027 status checked Dec 26, 2026. All 2026 seasons have ended.
+- [Best Neighborhoods in Denver, CO — Prices & Who They Suit](https://hellodenver.co/best-neighborhoods/): Ten Denver neighborhoods as an unranked shortlist — Cherry Creek, Washington Park, Highlands/LoHi, RiNo, Capitol Hill, Park Hill, Central Park and more — sourced prices and caveats. Dec 26, 2026.
+- [Cherry Creek, Denver, CO — Homes, Prices & Guide](https://hellodenver.co/cherry-creek/): Cherry Creek, Denver: Cherry Creek North vs. the mall, sourced home prices, the Cherry Creek Trail, Bromwell Elementary, and how it differs from Cherry Creek State Park. Checked Dec 26, 2026.
+- [Best Schools in Denver, CO — Elementary, Middle & High](https://hellodenver.co/best-schools/): Top-rated Denver Public Schools: six elementary, six middle, and six high schools with source-labeled Niche and GreatSchools ratings, plus DPS SchoolChoice explained. Checked Dec 26, 2026.
+- [Moving to Denver, CO — Climate, Housing, RTD & Altitude](https://hellodenver.co/moving-to-denver/): Moving to Denver, CO, checked Dec 26, 2026: Census population 740,613, NOAA climate normals, Nov 2026 metro median $560,000, average listed rent $1,788, RTD fares, and altitude tips.
+- [New Resident 101 Denver — Utilities, Trash, DMV & Snow](https://hellodenver.co/new-resident-101/): New Resident 101 Denver, checked Dec 26, 2026: utilities, trash and compost, Colorado driver license in 30 days, vehicle in 90, voting, free library card, parking, and snow rules.
+
+## Real estate and downsizing
+- [Denver Real Estate — Market, Selling Costs & Taxes](https://hellodenver.co/real-estate/): Denver real estate plainly explained: Nov 2026 metro median $560,000 (DMAR) and City of Denver median $575,000 (Redfin), selling costs, timelines, property taxes, and downsizing.
+- [Denver Housing Market — November 2026](https://hellodenver.co/denver-housing-market/): Denver housing market, Nov 2026: 11-county metro median $560,000, down 3.45% year over year (DMAR); City of Denver median $575,000 (Redfin); Zillow city value index $509,559, labeled.
+- [Cost to Sell a House in Denver — Worked Example](https://hellodenver.co/cost-to-sell-a-house-in-denver/): Cost to sell a house in Denver, with estimates labeled: negotiable compensation (5.46% survey average), title, $56 documentary fee, proration, prep, concessions, and a $560,000 worked example.
+- [How Long to Sell a House in Denver — Two Clocks](https://hellodenver.co/how-long-to-sell-a-house-in-denver/): How long to sell a house in Denver: metro median about 36 days to contract in Nov 2026, 30–45 days to close financed, roughly 2–4 months total as a planning estimate.
+- [Selling Your Home in Denver — Process & Colorado Norms](https://hellodenver.co/selling-your-home-in-denver/): Selling a home in Denver: price from closed sales, negotiable compensation, the Colorado CBS1 contract, earnest-money custom, no transfer tax, and spring-vs-winter timing.
+- [Sell Your House Fast in Denver — Routes & Caveats](https://hellodenver.co/sell-your-house-fast/): Sell your house fast in Denver: price to sell, sell as-is, or a cash buyer — with plain caveats on fees, proof of funds, assignment clauses, and wholesaling.
+- [Denver Property Taxes — Levy, Rates, Senior Exemption](https://hellodenver.co/denver-property-taxes/): Denver property taxes explained: 79.602-mill levy (tax year 2025), assessment rates, a $560,000 worked example at about $3,020 a year, and the senior homestead exemption.
+- [Downsizing in Denver — Options, Exemption & Help](https://hellodenver.co/downsizing-in-denver/): Downsizing in Denver: buy smaller (metro attached median $350,000, Nov 2026), rent, or age in place — plus the senior homestead exemption consequence of moving.
+- [Denver for Seniors — Benefits, RTD Discounts & Free Rec](https://hellodenver.co/denver-for-seniors/): Denver for seniors, checked Dec 26, 2026: Office on Aging vs HOST vs DRCOG, RTD senior fares, Access-a-Ride, free MY Denver PRIME rec centers at 60+, and the senior homestead exemption.
+- [Downsizing & Senior Living in Denver](https://hellodenver.co/senior-downsizing/): Denver senior downsizing guides: estate sales, senior move managers, aging in place, and selling the family home, with local help and honest next steps.
+- [The First Christmas in the Smaller Place](https://hellodenver.co/senior-downsizing/first-christmas-in-a-smaller-place/): The first Christmas after downsizing in Denver: smaller tree, closer table, same people. Which traditions fit a smaller home, and who can help with the move.
+
+## Home service directory (42 pros, 14 trades)
+- [Best Plumbers in Denver](https://hellodenver.co/plumbers/): Best plumbers in Denver, Colorado: 4 top-rated pros picked from customer reviews — Hyper Flow, Spartan Plumbing, A Better Plumber, High 5 Plumbing. Ratings and phone numbers inside.
+- [Best Electricians in Denver](https://hellodenver.co/electricians/): Best electricians in Denver, Colorado: 4 top-rated pros picked from customer reviews — Allstar Electrical, All Electric, JD Electrical, CT Electrical. Ratings and phone numbers inside.
+- [Best HVAC Pros in Denver](https://hellodenver.co/hvac/): Best HVAC pros in Denver, Colorado: 4 top-rated pros picked from customer reviews — Heart Heating & Cooling, The Weather Changers, Right Away Heating, Controlling Systems.
+- [Best Handyman in Denver](https://hellodenver.co/handyman/): Best handyman in Denver, Colorado: 3 top-rated pros picked from customer reviews — Cransten, Mr. Handyman, TruBlue of Denver West. Ratings and phone numbers inside.
+- [Best General Contractors & Remodelers in Denver](https://hellodenver.co/general-contractors/): Best general contractors and remodelers in Denver, Colorado | a short list of top-rated pros: Altitude Contractors and VL Builders, with ratings, phone numbers, and what to ask before you hire.
+- [Best Landscapers in Denver](https://hellodenver.co/landscapers/): Best landscapers in Denver, Colorado: 4 top-rated pros picked from customer reviews — System Pavers, C&H Landscaping, Four Elements, Landscape Connection. Ratings and phones inside.
+- [Best Painters in Denver](https://hellodenver.co/painters/): Best Painters in Denver, Colorado: 4 top-rated pros picked from customer reviews (Kind Home Painting Company, Paint Denver, Harmony Painting, Vivax Pros), with ratings, phone numbers, and what to ask before you hire.
+- [Best Movers in Denver](https://hellodenver.co/movers/): Best Movers in Denver, Colorado: 3 top-rated pros picked from customer reviews (The Other Side Movers, Local Moving LLC, Moving Brothers), with ratings, phone numbers, and what to ask before you hire.
+- [Best Pest Control in Denver](https://hellodenver.co/pest-control/): Best Pest Control in Denver, Colorado: 2 top-rated pros picked from customer reviews (A.P. Pest Control, Berrett Pest Control), with ratings, phone numbers, and what to ask before you hire.
+- [Best Appliance Repair in Denver](https://hellodenver.co/appliance-repair/): Best Appliance Repair in Denver, Colorado: 2 top-rated pros picked from customer reviews (Denver Rapid Appliance Repair, Best Service Company Appliance Repair), with ratings, phone numbers, and what to ask before you hire.
+- [Best Cleanout & Hauling in Denver](https://hellodenver.co/cleanout-hauling/): Best Cleanout & Hauling in Denver, Colorado: 3 top-rated pros picked from customer reviews (Junk King Denver, The Junk Trunk, Junkman Enterprises, Inc.), with ratings, phone numbers, and what to ask before you hire.
+- [Best Estate Sale Companies in Denver](https://hellodenver.co/estate-sales/): 2 top-rated estate sale companies serving Denver, picked from customer reviews. Compare ratings and services, then call or request help.
+- [Best Senior Move Managers in Denver](https://hellodenver.co/senior-move-managers/): 2 top-rated senior move managers serving Denver, picked from customer reviews. Compare ratings and services, then call or request help.
+- [Best Sewer Line & Drain Pros in Denver](https://hellodenver.co/sewer-line-drain/): Best Sewer Line & Drain Pros in Denver, Colorado: 3 top-rated pros picked from customer reviews (Zoom Drain of Denver South, Hyper Flow Service Company, Sewer Lines Only), with ratings, phone numbers, and what to ask before you hire.
