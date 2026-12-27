@@ -129,9 +129,9 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
 
       <div class="wrap">
         <div class="news-cta">
-          <h2>Get Denver in your inbox — <span class="hl">free</span></h2>
-          <p>Hello Denver: local news, weekend plans, new spots, and more best-of lists like this one — in about five minutes.</p>
-          <a class="btn" href="/join/">Sign up for the free newsletter</a>
+          <h2>The Denver guide I wish <span class="hl">somebody had handed me</span></h2>
+          <p>We ranked the best restaurants the boring way, by actual reviews. Tracked down 26 restaurant legends still standing since 1873. Found the local pros worth calling. Free when you join. Then once a month, one short email: new spots opening, best things to do, stuff worth your time. No spam.</p>
+          <a class="btn" href="/join/">Get the free guide</a>
           <div class="fine">Free · No spam · Unsubscribe anytime</div>
         </div>
         <div class="hub-back">
