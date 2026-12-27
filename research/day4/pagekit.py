@@ -74,9 +74,9 @@ def faq(pairs):
 
 def sources_note(text):
     return f"""<div class="full-method" id="sources">
-          <h3>Sources &amp; honesty note</h3>
+          <h3>Sources</h3>
           <p>{text}</p>
-          <p>Checked {CHECKED}. Prices, hours, ratings, and seasons change — confirm on the source before you go or sign anything. Spotted something out of date? Tell us and we will fix it.</p>
+          <p>Checked {CHECKED}. These things change, ya know.</p>
         </div>"""
 
 def build(slug, main_html, description, title=None, jsonld=None):

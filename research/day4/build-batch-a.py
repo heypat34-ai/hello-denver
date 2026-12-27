@@ -15,6 +15,12 @@ from pagekit import esc, CHECKED
 ROOT = pagekit.ROOT
 PLAT = [("google", "Google"), ("yelp", "Yelp"), ("tripadvisor", "TripAdvisor")]
 
+SHORT_METHOD = {
+    "best-gyms": "Ranked by a weighted average of Google, Yelp, and TripAdvisor reviews, checked {CHECKED}. More reviews count more. A gym needed verified ratings on at least two of the three to rank. Yoga and Pilates studios, boutique classes, and rec centers are not ranked here. Counts drift daily, so this is a snapshot. These things change, ya know.",
+    "best-med-spa": "Ranked by a weighted average of Google and Yelp reviews, checked {CHECKED}. More reviews count more. A spa needed verified ratings on both to rank, and no TripAdvisor rating could be verified for any of the 10. Some high-rated Google spas are missing because their Yelp rating could not be verified, not because they are worse. Counts drift daily, so this is a snapshot. These things change, ya know.",
+    "best-dog-parks": "Only three official Denver off-leash dog parks had verified ratings on at least two of Google, Yelp, and TripAdvisor, checked {CHECKED}, so only three rank. Ranked by a weighted average, and more reviews count more. Popular Google-only parks are listed below, unranked. Counts drift daily, so this is a snapshot. These things change, ya know.",
+}
+
 GUIDES = {
     "best-gyms": {
         "title": "Best Gyms", "noun": "gyms", "schema": "ExerciseGym",
@@ -173,11 +179,7 @@ for slug, cfg in GUIDES.items():
 
     method = f"""<div class="full-method" id="method">
           <h3>How this ranking was built</h3>
-          <span class="formula">Composite = Σ(rating × review count) ÷ Σ(review count)</span>
-          <p>The composite is a review-count-weighted average across the platforms with verified data — a rating backed by 3,000 reviews counts for far more than one backed by 30. A place needed verified ratings (both the rating <em>and</em> the exact review count) on at least 2 of the 3 platforms (Google, Yelp, TripAdvisor) to rank. Where a platform figure could not be verified, it is excluded from that place's composite and noted on its entry, which is why some entries run on two platforms instead of three. Rounded counts were never used, one location per business, Denver city-proper only, and permanently closed places are excluded.</p>
-          <p>Honest sourcing note: Google figures here come from aggregator pages that explicitly label them as Google or Google Maps ratings and review counts, checked {CHECKED}; aggregator crawl dates vary, so counts drift between sources and material conflicts are flagged on the entry. {cfg['yelp_note']} TripAdvisor figures are from TripAdvisor's own pages where verified. Every entry, rating, count, composite, and source is logged in our research file before it ships.</p>
-          {cfg['method_extra']}
-          <p>Review counts drift daily. This page is a snapshot of <strong>{CHECKED}</strong> — not a permanent verdict. Places open, close, and gain or lose reviews, and the order here will move with them. Scores reflect each whole business, not one visit. Tell us who your favorite is in the comments when we post this guide.</p>
+          <p>{SHORT_METHOD[slug].format(CHECKED=CHECKED)}</p>
         </div>"""
 
     body = (f'<div class="race-box">{race}</div>\n\n'
