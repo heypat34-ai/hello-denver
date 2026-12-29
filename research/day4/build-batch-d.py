@@ -82,7 +82,7 @@ def things():
          "See <a href=\"/things-to-do-this-weekend/\">things to do in Denver this weekend</a> for dated listings; this page is the evergreen list."),
     ]
     main = "\n".join([
-        hero("Guide · Things to do", ["Things to do", "in Denver"],
+        hero("Guide · Things to do", ["Things to do", "in Denver, Colorado"],
              "Fifteen evergreen Denver attractions, museums, the zoo and gardens, free downtown strolls, and one famous neighbor in Morrison, labeled as nearby. Hours and prices; secondary prices are labeled as secondary.",
              ["Denver Art Museum", "Botanic Gardens", "Union Station", "16th Street FreeRide", "RiNo murals", "Red Rocks (nearby)", "Cherry Creek"]),
         section("01", "Museums and indoor days", "Five indoor picks, from the Golden Triangle to Convergence Station.", museums),
@@ -101,8 +101,8 @@ def things():
     preclean("things-to-do-in-denver")
     build("things-to-do-in-denver", main,
           "15 evergreen things to do in Denver, CO: Denver Art Museum, Museum of Nature & Science, Botanic Gardens, zoo, Union Station, 16th Street FreeRide, RiNo murals, Capitol tours, Cherry Creek, and Red Rocks nearby in Morrison. Secondary prices labeled.",
-          title="Things to Do in Denver, CO, Museums, Zoo, Gardens & Free Downtown | Hello Denver",
-          jsonld=itemlist("Things to do in Denver", "15 evergreen Denver attractions.", names))
+          title="Things to Do in Denver, Colorado: Museums, Zoo and Free Downtown | Hello Denver",
+          jsonld=itemlist("Things to Do in Denver, Colorado: Museums, Zoo and Free Downtown", "15 evergreen Denver attractions.", names))
 
 # ---------------------------------------------------------------- weekend
 def weekend():
@@ -147,7 +147,7 @@ def weekend():
          "Because the official page did not confirm them. Zoo Lights peak pricing and the Magical Winter Nights and A Christmas Carol figures come from secondary sources, and McGregor Skate's own page disagrees with itself on admission-only ($7 pricing section vs $6 FAQ). Each card says so plainly."),
     ]
     main = "\n".join([
-        hero("Weekend of Dec 26, 2026–Dec 27, 2026", ["Things to do", "this weekend"],
+        hero("Weekend of Dec 26, 2026–Dec 27, 2026", ["Things to do", "in Denver, Colorado this weekend"],
              "For the weekend of <strong>Sat Dec 26, 2026–Sun Dec 27, 2026</strong> only: 11 verified listings, holiday lights both nights, three closing-weekend stage shows, Sunday Nuggets, and LoDo skating. This page goes stale after Dec 27, 2026.",
              ["Zoo Lights", "Blossoms of Light", "Mile High Tree", "The Nutcracker", "ELF The Musical", "Nuggets Sun 6 p.m.", "McGregor Skate"]),
         section("01", "Both days: lights, skating, and the museum at night",
@@ -229,7 +229,7 @@ def moving():
          "The paperwork page: <a href=\"/new-resident-101/\">New Resident 101</a> covers utilities, trash, driver license and vehicle deadlines, voting, library card, parking permits, and snow rules. Families should also read <a href=\"/best-schools/\">best schools</a>."),
     ]
     main = "\n".join([
-        hero("Guide · Moving to Denver", ["Moving to", "Denver"],
+        hero("Guide · Moving to Denver, Colorado", ["Moving to", "Denver, Colorado"],
              "The honest newcomer briefing: Census population, NOAA climate normals, Nov 2026 metro housing numbers with their geography labeled, RTD fares, and altitude advice from Colorado health officials.",
              ["740,613 people (Jul 1, 2025)", "Metro median $560,000 (Nov 2026)", "RTD Day Pass $5.50", "Altitude: ease in 48 hours"]),
         section("01", "Denver at a glance", "City population, elevation with its caveat, and where to read next.", glance),
@@ -249,7 +249,7 @@ def moving():
     preclean("moving-to-denver")
     build("moving-to-denver", main,
           "Moving to Denver, CO: Census population 740,613 (Jul 1, 2025), NOAA climate normals, Nov 2026 metro median close price $560,000, Q3 2026 average listed rent $1,788, RTD fares, and altitude tips. No unqualified sunshine slogan.",
-          title="Moving to Denver, CO, Climate, Housing, RTD Fares & Altitude | Hello Denver",
+          title="Moving to Denver, Colorado: Climate, Housing, RTD and Altitude | Hello Denver",
           jsonld=faq_jsonld(faqs))
 
 # ---------------------------------------------------------------- new resident
@@ -291,7 +291,7 @@ def new_resident():
          "Read <a href=\"/moving-to-denver/\">Moving to Denver</a> for climate, housing, and altitude, then <a href=\"/best-neighborhoods/\">best neighborhoods</a> and <a href=\"/best-schools/\">best schools</a>."),
     ]
     main = "\n".join([
-        hero("Guide · New Resident 101", ["New resident", "101 Denver"],
+        hero("Guide · New Resident Guide", ["New to Denver?", "A New Resident Guide"],
              "First weeks in Denver, sorted: utilities (with an honesty flag), trash and compost, driver license and vehicle deadlines, voting, a free library card, parking permits, and the snow rules that can cost you $150.",
              ["License in 30 days", "Vehicle in 90 days", "Free library card", "Shovel within 24 hours", "311 for city services"]),
         section("01", "Utilities, trash, recycling, compost",
@@ -312,7 +312,7 @@ def new_resident():
     preclean("new-resident-101")
     build("new-resident-101", main,
           "New Resident 101 Denver: Xcel and Denver Water setup (flagged for official verification), trash/recycling/compost with stale 2023 fees labeled, Colorado driver license in 30 days and vehicle in 90, voting, free DPL card, parking permits, and snow rules.",
-          title="New Resident 101 Denver, Utilities, Trash, DMV, Voting, Parking & Snow | Hello Denver",
+          title="Moving to Denver, Colorado: New Resident Guide | Hello Denver",
           jsonld=faq_jsonld(faqs))
 
 # ---------------------------------------------------------------- seniors
@@ -354,7 +354,7 @@ def seniors():
          "Start with <a href=\"/senior-downsizing/\">senior downsizing in Denver</a>, then <a href=\"/senior-move-managers/\">senior move managers</a> and <a href=\"/estate-sales/\">estate sales</a>. For benefits and housing help along the way, DRCOG, HOST, and the Office on Aging above are the public doors."),
     ]
     main = "\n".join([
-        hero("Guide · Denver for seniors", ["Denver for", "seniors"],
+        hero("Guide · Denver, Colorado for seniors", ["Denver, Colorado", "for seniors"],
              "The right doors, named correctly: Denver Office on Aging vs HOST vs DRCOG, RTD senior and Access-a-Ride fares, free rec centers at 60+ through MY Denver PRIME, and the senior property-tax exemption with its fine print.",
              ["DRCOG 303-480-6700", "RTD Day Pass $2.70 at 65+", "Free rec centers 60+", "Homestead exemption by Jul 15"]),
         section("01", "Who does what, three different doors",
@@ -375,7 +375,7 @@ def seniors():
     preclean("denver-for-seniors")
     build("denver-for-seniors", main,
           "Denver for seniors: Denver Office on Aging vs HOST vs DRCOG Area Agency on Aging (303-480-6700), RTD senior fares, Access-a-Ride, LiVE, free MY Denver PRIME rec centers at 60+, and the Colorado senior homestead exemption.",
-          title="Denver for Seniors, Office on Aging, DRCOG, RTD Discounts & Free Rec Centers | Hello Denver",
+          title="Denver, Colorado for Seniors: Benefits, RTD Discounts and Free Rec Centers | Hello Denver",
           jsonld=faq_jsonld(faqs))
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@ SHORT_METHOD = {
 GUIDES = {
     "best-gyms": {
         "title": "Best Gyms", "noun": "gyms", "schema": "ExerciseGym",
-        "page_title": "Best Gyms in Denver | Hello Denver",
+        "page_title": "Best Gyms in Denver, Colorado | Hello Denver",
         "desc": ("The 10 best-rated gyms in Denver, Colorado, full-service gyms and athletic clubs, "
                  "plus flagged climbing-plus-fitness gyms, ranked by a review-count-weighted composite "
                  f"of Google, Yelp, and TripAdvisor ratings. Snapshot: {CHECKED}."),
@@ -55,7 +55,7 @@ GUIDES = {
     },
     "best-med-spa": {
         "title": "Best Med Spas", "noun": "med spas", "schema": "HealthAndBeautyBusiness",
-        "page_title": "Best Med Spas in Denver | Hello Denver",
+        "page_title": "Best Med Spas in Denver, Colorado | Hello Denver",
         "desc": ("The 10 best-rated med spas in Denver, Colorado, ranked by a review-count-weighted "
                  "composite of Google and Yelp ratings (no TripAdvisor figure could be verified for any "
                  f"of the 10). Snapshot: {CHECKED}."),
@@ -90,7 +90,7 @@ GUIDES = {
     },
     "best-dog-parks": {
         "title": "Best Dog Parks", "noun": "off-leash dog parks", "schema": "Park",
-        "page_title": "Best Dog Parks in Denver | Hello Denver",
+        "page_title": "Best Dog Parks in Denver, Colorado | Hello Denver",
         "desc": ("The 3 best-rated off-leash dog parks in Denver, Colorado that cleared our two-platform "
                  "bar, ranked by a review-count-weighted composite of Google, Yelp, and TripAdvisor "
                  f"ratings, plus unranked Google-only near-misses. Snapshot: {CHECKED}."),
@@ -196,7 +196,7 @@ for slug, cfg in GUIDES.items():
     # No aggregate-rating schema: the composite is our own calculation, not a
     # platform rating (matches Lakewood/Arvada). Visible scores stay on-page.
     itemlist = {"@context": "https://schema.org", "@type": "ItemList",
-                "name": f"{cfg['title']} in Denver", "description": cfg["desc"],
+                "name": f"{cfg['title']} in Denver, Colorado", "description": cfg["desc"],
                 "itemListElement": [
                     {"@type": "ListItem", "position": int(r["rank"]),
                      "item": {"@type": cfg["schema"], "name": r["business"],
@@ -206,12 +206,12 @@ for slug, cfg in GUIDES.items():
                                           "addressCountry": "US"}}}
                     for r in rows]}
 
-    main = pagekit.hero("Guides · Best Of", [cfg["title"], "in Denver"], cfg["hero_sub"],
+    main = pagekit.hero("Guides · Best Of", [cfg["title"], "in Denver, Colorado"], cfg["hero_sub"],
                         streets[:6],
                         actions=(("See the ranking", "#ranking"),
                                  ("How the scores work", "#method")))
     main += "\n\n      " + pagekit.section(
-        "No. 01", f"{cfg['title']} in Denver: the ranking", cfg["sec_sub"], body, sid="ranking")
+        "No. 01", f"{cfg['title']} in Denver, Colorado: the ranking", cfg["sec_sub"], body, sid="ranking")
     if slug == "best-dog-parks":
         main += "\n\n      " + pagekit.section(
             "No. 02", "Near-misses: popular, but unranked",

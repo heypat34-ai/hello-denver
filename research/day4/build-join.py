@@ -40,4 +40,4 @@ main += """<div class="wrap"><div class="hub-back">
   <a href="/guides/">← All Denver guides</a> · <a href="/">Back to the Hello Denver hub</a></div></div>"""
 build("join", main,
       "Join Hello Denver free: the local guide plus one monthly email with Denver events, new spots, best-of lists, and who to call.",
-      title="Join Hello Denver, Free Guide + Monthly Email")
+      title="Join Hello Denver: Free Denver, Colorado Guide and Monthly Email")

@@ -88,7 +88,7 @@ NB_FAQ = [
 
 nb_main = (
     hero("Best neighborhoods",
-         ["Best neighborhoods", "in Denver"],
+         ["Best neighborhoods", "in Denver, Colorado"],
          "Ten Denver neighborhoods worth a serious look, presented as an <strong>unranked, guided shortlist</strong>, not a league table. Each one lists who it suits, a sourced price with its window and home-type scope, and the caveat that matters most.",
          ["Cherry Creek", "Washington Park", "Highlands / LoHi", "RiNo", "Capitol Hill",
           "Park Hill", "Central Park"])
@@ -103,12 +103,12 @@ nb_main = (
 nb_desc = ("Ten Denver neighborhoods as an unranked guided shortlist: Cherry Creek, Washington Park, "
            "Highlands/LoHi, RiNo, Capitol Hill, Park Hill, University Park, Central Park, Baker, and "
            "Platt Park, with sourced prices, who each suits, and honest caveats.")
-nb_list = itemlist("Best neighborhoods in Denver: guided shortlist", nb_desc,
+nb_list = itemlist("Best Neighborhoods in Denver, Colorado: Prices and Who They Suit", nb_desc,
                    [n for n, _, _ in NEIGHBORHOODS], schema_type="Place")
 build("best-neighborhoods", nb_main, nb_desc,
-      title="Best Neighborhoods in Denver, CO, Prices & Who Each One Suits | Hello Denver",
+      title="Best Neighborhoods in Denver, Colorado: Prices and Who They Suit | Hello Denver",
       jsonld=nb_list)
-clean_jsonld("best-neighborhoods", nb_list, NB_FAQ, "Best Neighborhoods in Denver")
+clean_jsonld("best-neighborhoods", nb_list, NB_FAQ, "Best Neighborhoods in Denver, Colorado: Prices and Who They Suit")
 
 # ---------------------------------------------------------------- schools
 ELEMENTARY = [
@@ -169,7 +169,7 @@ SCHOOL_FAQ = [
 
 schools_main = (
     hero("Best schools",
-         ["Best schools", "in Denver"],
+         ["Best schools", "in Denver, Colorado"],
          "Top-rated <strong>Denver Public Schools</strong> at each level, six elementary, six middle, and six high schools, with Niche grades and GreatSchools ratings labeled by source, and omitted where they could not be verified.",
          ["Polaris Elementary", "Park Hill Elementary", "Morey Middle School",
           "McAuliffe International", "East High School", "Northfield High School"])
@@ -193,12 +193,12 @@ sc_desc = ("Top-rated Denver Public Schools: six elementary, six middle, and six
            "source-labeled Niche grades and GreatSchools ratings, plus how DPS boundary, enrollment-zone, "
            "and SchoolChoice enrollment works.")
 sc_names = [n for n, _, _ in ELEMENTARY + MIDDLE + HIGH]
-sc_list = itemlist("Best schools in Denver (Denver Public Schools)", sc_desc, sc_names,
+sc_list = itemlist("Best Schools in Denver, Colorado: Elementary, Middle and High", sc_desc, sc_names,
                    schema_type="School")
 build("best-schools", schools_main, sc_desc,
-      title="Best Schools in Denver, CO, Elementary, Middle & High School Ratings | Hello Denver",
+      title="Best Schools in Denver, Colorado: Elementary, Middle and High | Hello Denver",
       jsonld=sc_list)
-clean_jsonld("best-schools", sc_list, SCHOOL_FAQ, "Best Schools in Denver")
+clean_jsonld("best-schools", sc_list, SCHOOL_FAQ, "Best Schools in Denver, Colorado: Elementary, Middle and High")
 
 # ---------------------------------------------------------------- cherry creek
 CC_CARDS = [
@@ -257,11 +257,11 @@ cc_desc = ("Cherry Creek, Denver: Cherry Creek North vs. the Cherry Creek Shoppi
            "prices and housing types, the Cherry Creek Trail, Denver Public Schools (Bromwell Elementary), "
            "and how the neighborhood differs from Cherry Creek State Park and Cherry Creek School District. "
            "")
-cc_list = itemlist("Cherry Creek, Denver: neighborhood spotlight", cc_desc,
+cc_list = itemlist("Cherry Creek, Denver, Colorado: Homes, Prices and Neighborhood Guide", cc_desc,
                    ["Cherry Creek North", "Cherry Creek Shopping Center", "Cherry Creek Trail",
                     "Bromwell Elementary"], schema_type="Place")
 build("cherry-creek", cc_main, cc_desc,
-      title="Cherry Creek, Denver, CO, Homes, Prices & Neighborhood Guide | Hello Denver",
+      title="Cherry Creek, Denver, Colorado: Homes, Prices and Neighborhood Guide | Hello Denver",
       jsonld=cc_list)
 clean_jsonld("cherry-creek", cc_list, CC_FAQ, "Cherry Creek, Denver")
 

@@ -47,9 +47,9 @@ def page(slug, kicker, rows, sub, ticker, body_sections, faqs, sources, desc, ti
 # ---------- 1. Real estate hub ----------
 page(
  "real-estate", "Real estate · Denver",
- ["Denver", "real estate", "plainly explained"],
+ ["Denver, Colorado", "real estate", "plainly explained"],
  "The November 2026 numbers, what selling actually costs, how long it takes, property taxes, and downsizing, every figure labeled by whether it covers the City of Denver or the wider metro, and dated.",
- ["Metro median $560,000 · Nov 2026", "City median $575,000 · Redfin, Nov 2026", "No Denver transfer tax", "Checked Dec 26, 2026"],
+ ["Metro median $560,000 · Nov 2026", "City median $575,000 · Redfin, Nov 2026", "No Denver transfer tax", "Sourced and dated figures"],
  [section("01", "Start with the numbers", "Latest complete month: November 2026. “Denver” means different geographies in different reports, so each figure on these pages says which one it is.",
    cards([
      ("Denver housing market", "Nov 2026 · DMAR metro + City of Denver figures",
@@ -84,14 +84,14 @@ page(
    "No. Colorado has no state transfer tax and Denver has no local transfer tax. There is a small state documentary fee, $0.01 per $100 of price over $500, which is $56 on a $560,000 sale, plus a $43 Denver recording fee per document.")],
  "Market figures: DMAR Market Trends Report, Nov 2026 (released Dec 3, 2026), 11-county Denver metro; Redfin City of Denver median, Nov 2026; Zillow ZHVI typical home value, City of Denver, Nov 2026 (a value index, not a sale price). Documentary fee and recording fee as detailed on the cost-to-sell page. Full source log: research/day4/batch-e-sources.csv in our working files.",
  "Denver real estate plainly explained: Nov 2026 metro median $560,000 (DMAR) and City of Denver median $575,000 (Redfin), selling costs, timelines, property taxes, and downsizing.",
- "Denver Real Estate: Market, Selling Costs, Taxes & Downsizing | Hello Denver")
+ "Denver, Colorado Real Estate: Market, Selling Costs and Taxes | Hello Denver")
 
 # ---------- 2. Housing market ----------
 page(
  "denver-housing-market", "Housing market · Nov 2026",
- ["Denver housing", "market", "November 2026"],
+ ["Denver, Colorado housing", "market", "Nov 2026"],
  "November 2026 was the slowest November for Denver metro closings since 2008: 2,063 sales and a metro median of $560,000, down 3.45% from a year earlier (DMAR). City-only figures are labeled separately below; they are not the same measurement.",
- ["Metro median $560,000 · Nov 2026", "2,063 metro closings", "City median $575,000 · Redfin", "Checked Dec 26, 2026"],
+ ["Metro median $560,000 · Nov 2026", "2,063 metro closings", "City median $575,000 · Redfin", "Sourced and dated figures"],
  [section("01", "Read this first: which “Denver”?", "“Denver” figures differ by geography and by what is measured, and blending them produces a number that matches nothing. DMAR covers the 11-county Denver metro and reports closed sales. Redfin and Zillow city figures cover the City of Denver only. Realtor.com covers the Denver-Aurora-Centennial metro and reports asking (list) prices, not closed prices. Zillow’s ZHVI is a typical home <em>value</em> index for all homes, not a median sale price.",
    cards([
      ("DMAR metro median close price", "11-county metro · closed sales · Nov 2026",
@@ -138,14 +138,14 @@ page(
    "When DMAR publishes its next monthly Market Trends Report. November 2026, released Dec 3, 2026, was the latest complete month as of Dec 26, 2026.")],
  "DMAR Market Trends Report, Nov 2026 (released Dec 3, 2026) for 11-county metro closed sales; DMAR Oct 2026 report (released Nov 4, 2026) for concessions; Redfin City of Denver median and days to pending, Nov 2026; Zillow ZHVI City of Denver (updated Nov 30, 2026) and metro ZHVI, Nov 2026; Realtor.com Denver-Aurora-Centennial metro list-price data, Nov 2026 (published Dec 4, 2026); REcolorado and Colorado Association of REALTORS cross-checks as noted. Median days, months of inventory, and close-to-list are secondary reporting of DMAR’s full report and are labeled as such. Conflicting secondary City of Denver closed-sale medians were found and are not published here because neither could be verified against a primary source.",
  "Denver housing market, Nov 2026: 11-county metro median $560,000, down 3.45% year over year (DMAR); City of Denver median $575,000 (Redfin); Zillow city value index $509,559, labeled.",
- "Denver Housing Market: November 2026 | Hello Denver")
+ "Denver, Colorado Housing Market: Nov 2026 | Hello Denver")
 
 # ---------- 3. Selling your home ----------
 page(
  "selling-your-home-in-denver", "Selling · Denver",
- ["Selling your", "home in", "Denver"],
+ ["Selling your", "home in", "Denver, Colorado"],
  "The Colorado process in plain order: price from closed sales, prep, agree compensation in writing, list, judge offers on more than price, then inspection, appraisal, and closing at a title company.",
- ["Price from closed sales", "Compensation is negotiable", "No Denver transfer tax", "Checked Dec 26, 2026"],
+ ["Price from closed sales", "Compensation is negotiable", "No Denver transfer tax", "Sourced and dated figures"],
  [section("01", "The steps, in order", "Colorado norms below are customs, not mandates, the signed contract controls, and most money terms are negotiable.",
    cards([
      ("1. Price from closed sales", "Recent comparable sales, not asking prices",
@@ -191,14 +191,14 @@ page(
    "No, Colorado and Denver have no transfer tax. Expect a state documentary fee of $0.01 per $100 of price over $500 ($56 on $560,000) and a $43-per-document Denver recording fee.")],
  "Market context: DMAR Nov 2026 and Oct 2026 reports (11-county metro), with close-to-list as secondary reporting of DMAR’s full report, labeled as such. Seasonality: REcolorado Denver Metro monthly reports, Dec 2025–Nov 2026, as compiled in secondary reporting. Contract form, title-company closing, earnest-money custom, title/closing custom, documentary fee, and post-closing occupancy as sourced in our Dec 26, 2026 research log (batch-e-sources.csv).",
  "Selling a home in Denver: price from closed sales, negotiable compensation, the Colorado CBS1 contract, earnest-money custom, no transfer tax, and spring-vs-winter timing.",
- "Selling Your Home in Denver: Process & Colorado Norms | Hello Denver")
+ "Selling Your Home in Denver, Colorado: Process and Colorado Norms | Hello Denver")
 
 # ---------- 4. Cost to sell ----------
 page(
  "cost-to-sell-a-house-in-denver", "Selling costs · estimates",
- ["What it costs", "to sell in", "Denver"],
+ ["What it costs", "to sell a house in", "Denver, Colorado"],
  "Every figure here is an estimate or a survey average, not a quote. Compensation is negotiable and there is no fixed rate, the worked example at $560,000 shows the math so you can re-run it at your own negotiated numbers.",
- ["Estimates, labeled", "Each 1% of $560,000 is $5,600", "No transfer tax", "Checked Dec 26, 2026"],
+ ["Estimates, labeled", "Each 1% of $560,000 is $5,600", "No transfer tax", "Sourced and dated figures"],
  [section("01", "The cost pieces", "Survey averages and ranges, each labeled. Your signed agreements set your actual costs.",
    cards([
      ("Brokerage compensation", "Negotiable · survey averages, not a Denver rate card",
@@ -241,14 +241,14 @@ page(
    "No. There is no fixed or legally required rate, and no official Denver average. Survey averages (for example 5.46% total in Clever’s Aug 2026 survey of 434 agents) describe what others reported, not what you must pay.")],
  "Compensation: Clever Real Estate survey, Aug 2026 (published Oct 1, 2026); Paperless Pipeline closed-sale sample, Oct 2026; Redfin buyer-side average, Q3 2025, all survey/sample figures, labeled, none Denver-specific closed data. Title/closing: Colorado Division of Insurance range. Documentary fee C.R.S. 39-13-102 and Denver recording fee. Concessions: DMAR Oct 2026 (11-county metro), latest published as of Dec 26, 2026. Prep, staging, HOA, and all-in ranges: secondary Denver guides, 2026, presented as estimates.",
  "Cost to sell a house in Denver, with estimates labeled: negotiable compensation (5.46% survey average), title, $56 documentary fee, proration, prep, concessions, and a $560,000 worked example.",
- "Cost to Sell a House in Denver: Estimates & Worked Example | Hello Denver")
+ "Cost to Sell a House in Denver, Colorado: Worked Example | Hello Denver")
 
 # ---------- 5. How long to sell ----------
 page(
  "how-long-to-sell-a-house-in-denver", "Selling timeline",
- ["How long to", "sell a house", "in Denver"],
+ ["How long to", "sell a house", "in Denver, Colorado"],
  "Two clocks, not one: list to under contract, then under contract to closing. At the Nov 2026 metro pace, plan on roughly 2–4 months start to finish for a typical financed sale, a planning estimate, not a promise.",
- ["Two clocks", "Metro median 36 days to contract · Nov 2026", "30–45 days to close, financed", "Checked Dec 26, 2026"],
+ ["Two clocks", "Metro median 36 days to contract · Nov 2026", "30–45 days to close, financed", "Sourced and dated figures"],
  [section("01", "Clock 1: list to under contract", "How long until a buyer is under contract. Scope and source on every figure, these clocks measure different things.",
    cards([
      ("Denver metro median", "11-county metro · Nov 2026 · secondary reporting of DMAR’s full report",
@@ -280,14 +280,14 @@ page(
    "About 2–3 weeks is typical for cash, versus 30–45 days for a financed sale. Compare the net proceeds of a cash offer against a realistic listing plan before choosing speed.")],
  "Clock 1: DMAR Nov 2026 (11-county metro; median/average days as secondary reporting of the full report, labeled); Redfin and Zillow City of Denver days to pending, Nov 2026; Realtor.com metro active-listing days on market, Nov 2026; REcolorado metro monthly series, Dec 2025–Nov 2026. Clock 2: Colorado closing timelines as sourced Dec 26, 2026. The 2–4 month total is a planning estimate assembled from those pieces, not a guarantee for any home.",
  "How long to sell a house in Denver: metro median about 36 days to contract in Nov 2026, 30–45 days to close financed, roughly 2–4 months total as a planning estimate.",
- "How Long to Sell a House in Denver: Two Clocks | Hello Denver")
+ "How Long to Sell a House in Denver, Colorado: Two Clocks | Hello Denver")
 
 # ---------- 6. Downsizing ----------
 page(
  "downsizing-in-denver", "Downsizing · Denver",
- ["Downsizing", "in Denver", "without the rush"],
+ ["Downsizing", "in Denver, Colorado", "without the rush"],
  "Sell and buy smaller, sell and rent, or age in place with help, presented neutrally, with the tax-exemption consequence of moving stated up front and no partner labels on anyone.",
- ["Attached median $350,000 · metro, Nov 2026", "Moving can reset the senior exemption", "Sorting is the long pole", "Checked Dec 26, 2026"],
+ ["Attached median $350,000 · metro, Nov 2026", "Moving can reset the senior exemption", "Sorting is the long pole", "Sourced and dated figures"],
  [section("01", "The real options", "None of these is the “right” answer in general. The right one depends on health, stairs, maintenance appetite, family geography, and the math below.",
    cards([
      ("Sell, then buy smaller", "Condo, townhome, or ranch-style",
@@ -320,14 +320,14 @@ page(
    "With the destination and a floor plan, then sorting against it, months ahead if you can. The sale itself follows the normal Denver timeline; sorting is usually what takes longest.")],
  "Price gap: DMAR Nov 2026, 11-county metro medians (released Dec 3, 2026). Senior homestead exemption and Qualified Senior Primary Residence classification: Colorado Division of Property Taxation; dollar worth is an estimate at tax year 2025 Denver rates/levy. Senior move managers: NASMM. No Denver rent figure is used on this page because none was sourced with a date in this research batch. No firm named or linked here is a Hello Denver partner.",
  "Downsizing in Denver: buy smaller (metro attached median $350,000, Nov 2026), rent, or age in place, plus the senior homestead exemption consequence of moving.",
- "Downsizing in Denver: Options, Exemption & Move Help | Hello Denver")
+ "Downsizing in Denver, Colorado: Options, Exemption and Help | Hello Denver")
 
 # ---------- 7. Property taxes ----------
 page(
  "denver-property-taxes", "Property taxes · Denver",
- ["Denver", "property taxes", "explained"],
+ ["Denver, Colorado", "property taxes", "explained"],
  "Actual value times assessment rate times mill levy. At the tax year 2025 baseline levy, a $560,000 Denver home owes roughly $3,020 a year, here is the arithmetic, the senior exemption, and where to look up your own bill.",
- ["79.602 mills · tax year 2025", "About 0.54% of value, baseline", "Senior exemption: 50% of first $200,000", "Checked Dec 26, 2026"],
+ ["79.602 mills · tax year 2025", "About 0.54% of value, baseline", "Senior exemption: 50% of first $200,000", "Sourced and dated figures"],
  [section("01", "How the bill is built", "City and County of Denver. Extra metro or special district levies can add on top for some addresses.",
    cards([
      ("The formula", "Three numbers, multiplied",
@@ -366,14 +366,14 @@ page(
    "By Jul 15 with the county assessor (late through Aug 15 without appeal rights), once you are 65 or older on Jan 1 and have owned and occupied the home as your primary residence for 10 consecutive years. Once approved, you do not reapply each year.")],
  "Denver Treasury and Assessor (denvergov.org) and Colorado Division of Property Taxation (dpt.colorado.gov): formula, tax year 2025 levy of 79.602 mills from the sample tax statement, assessment rates for tax years 2025–2026, reappraisal cycle, senior homestead exemption, and the temporary Qualified Senior Primary Residence classification. Worked examples are estimates on the stated inputs. The tax year 2026 Denver mill levy was not finalized in sources checked, and no figure for it is published here.",
  "Denver property taxes explained: 79.602-mill levy (tax year 2025), assessment rates, a $560,000 worked example at about $3,020 a year, and the senior homestead exemption.",
- "Denver Property Taxes: Levy, Rates, Senior Exemption | Hello Denver")
+ "Denver, Colorado Property Taxes: Levy, Rates and Senior Exemption | Hello Denver")
 
 # ---------- 8. Sell fast ----------
 page(
  "sell-your-house-fast", "Selling fast · caveats in plain terms",
- ["Sell your house", "fast in Denver", "eyes open"],
+ ["Sell your house", "fast in Denver, Colorado", "eyes open"],
  "Three realistic fast routes, price to sell, sell as-is, or a cash buyer, and the checks that keep a fast sale from becoming an expensive one. No guaranteed price, no guaranteed timeline, from us or anyone.",
- ["Metro median 36 days to contract · Nov 2026", "Cash can close in about 2–3 weeks", "Get every offer in writing", "Checked Dec 26, 2026"],
+ ["Metro median 36 days to contract · Nov 2026", "Cash can close in about 2–3 weeks", "Get every offer in writing", "Sourced and dated figures"],
  [section("01", "The fastest realistic routes", "Speed has a price. The question is whether the price is one you chose with full information.",
    cards([
      ("Price at or below recent closed sales, and list", "Open market · usually the most money",
@@ -407,6 +407,6 @@ page(
    "No. Never pay an upfront fee to sell your own home, and treat expiring-offer pressure as a red flag.")],
  "Pace figures: DMAR Nov 2026 metro (median days as secondary reporting of the full report, labeled) and REcolorado metro series for Apr 2026. Cash closing range and caveats as sourced Dec 26, 2026, including the Colorado Division of Real Estate Dec 2018 wholesaling/assigning consumer advisory as summarized in secondary reporting. Percentage-of-value claims for cash offers are marketing claims from interested parties and are omitted as fact. No price or timeline is guaranteed on this page.",
  "Sell your house fast in Denver: price to sell, sell as-is, or a cash buyer, with plain caveats on fees, proof of funds, assignment clauses, and wholesaling.",
- "Sell Your House Fast in Denver: Routes & Cash-Buyer Caveats | Hello Denver")
+ "Sell Your House Fast in Denver, Colorado: Routes and Caveats | Hello Denver")
 
 print("batch E done: 8 pages")

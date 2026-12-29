@@ -77,7 +77,7 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
     # No aggregate-rating schema: the composite is our own calculation, not a
     # platform rating (matches Lakewood/Arvada). Visible scores stay on-page.
     itemlist = {"@context": "https://schema.org", "@type": "ItemList",
-        "name": f"{title} in Denver", "description": desc.replace(CHECKED, "2026-12-25"),
+        "name": f"{title} in Denver, Colorado", "description": desc.replace(CHECKED, "2026-12-25"),
         "itemListElement": [
             {"@type": "ListItem", "position": int(r["rank"]),
              "item": {"@type": schema_type, "name": r["business"],
@@ -92,11 +92,11 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
           <div class="hero-meta">
             <span class="dateline">Denver, Colorado</span>
             <span class="edition">Guides · Best Of</span>
-            <span class="edition">Ratings checked {CHECKED}</span>
+            <span class="edition">Ranked by composite reviews</span>
           </div>
           <h1>
             <span class="row">{title}</span>
-            <span class="row row-cream">in Denver</span>
+            <span class="row row-cream">in Denver, Colorado</span>
           </h1>
           <p class="hero-sub">{hero_sub}</p>
           <div class="hero-actions">
@@ -108,7 +108,7 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
       </div>
 
       <section class="block wrap" id="ranking">
-        <div class="sec-head"><span class="no">No. 01</span><h2>{title} in Denver: the ranking</h2></div>
+        <div class="sec-head"><span class="no">No. 01</span><h2>{title} in Denver, Colorado: the ranking</h2></div>
         <p class="sec-sub">{n} {noun}, Denver city-proper locations only, one location per business. Composite = review-count-weighted average across the platforms with verified data. A place needed verified ratings on <strong>at least 2 platforms</strong> to rank, no invented Top 10.</p>
 
         <div class="race-box">{race}</div>

@@ -42,7 +42,7 @@ hikes = [
   "30-plus mi of trails · easy to difficult · park open daily 5am–10pm · state park pass required",
   "Big trail menu 6 mi west of Conifer: Davis Ponds is 2.3 mi and easy, Staunton Ranch 3.1 mi moderate, and the Elk Falls Trail is 12 mi moderate, averaging 4–5 hours for the average hiker. Mason Creek (4.5 mi) is rated difficult. Daily vehicle pass $10–$15, individual $4; no day-use reservation requirement was mentioned in our sources. We did not verify a Denver drive time, so map it before you go."),
 ]
-main = hero("Best hikes near Denver", ["Best hikes", "near Denver"],
+main = hero("Best hikes near Denver, Colorado", ["Best hikes", "near Denver, Colorado"],
   "Ten real hikes within about an hour of Denver: hogbacks, mesas, a waterfall, and one famous 'glacier' we need to be honest about. Distances and gains are ranges where sources disagree, and foothills trails close for mud, so check conditions before you drive.",
   ["Matthews/Winters", "Mount Falcon", "Apex Park", "North Table Mountain", "Royal Arch", "Maxwell Falls", "Staunton State Park"])
 main += section("01", "The hikes", "Best season for the exposed foothills hikes is editorial guidance, not an official season: spring and fall, summer mornings, winter only when dry and with traction. Drive times are approximate, no-traffic estimates; check traffic before you leave.",
@@ -61,8 +61,8 @@ main += sources_note("Distances, gains, fees, and closures come from the sources
 main += CTA
 build("best-hikes", main,
   "Best hikes near Denver: Matthews/Winters, Mount Falcon, Apex, North Table Mountain, Green Mountain, Royal Arch, St. Mary's Lake, Maxwell Falls, Castlewood Canyon and Staunton, distances, gains, passes and closures.",
-  title="Best Hikes Near Denver, CO, 10 Trails Within About an Hour | Hello Denver",
-  jsonld=itemlist("Best hikes near Denver", "Ten hikes within about an hour of Denver.", [h[0] for h in hikes]))
+  title="Best Hikes Near Denver, Colorado: 10 Trails Within an Hour | Hello Denver",
+  jsonld=itemlist("Best Hikes Near Denver, Colorado: 10 Trails Within an Hour", "Ten hikes within about an hour of Denver.", [h[0] for h in hikes]))
 
 # ---------------- best-day-trips ----------------
 trips = [
@@ -87,7 +87,7 @@ trips = [
  ("Breckenridge", "About 1.5–2 hrs · about 80 mi via I-70 and CO-9, much longer in ski traffic",
   "Historic Main Street, the BreckConnect gondola, hiking and biking in summer, skiing in winter. The caveat is the drive: I-70 ski-weekend congestion can make it 3-plus hours each way, and the traction law runs Sep 1–May 31 from Morrison to Dotsero. On winter weekends, leave before 7am and return after 6pm."),
 ]
-main = hero("Best day trips from Denver", ["Best day trips", "from Denver"],
+main = hero("Best day trips from Denver, Colorado", ["Best day trips", "from Denver, Colorado"],
   "Ten day trips from 25 minutes to two hours out, Golden and Red Rocks close in, Boulder and Georgetown in the middle, Rocky Mountain National Park and Breckenridge when you have the whole day. Drive times are approximate and traffic-dependent; I-70 and I-25 can rewrite any of them.",
   ["Golden", "Red Rocks", "Boulder", "Georgetown", "Garden of the Gods", "Rocky Mountain National Park", "Breckenridge"])
 main += section("01", "The day trips", "Ordered roughly by drive time. All drive times are no-traffic estimates from our sources; check traffic and COtrip before you leave, especially on I-70 weekends.",
@@ -106,8 +106,8 @@ main += sources_note("Drive times, hours, and caveats come from the sources logg
 main += CTA
 build("best-day-trips", main,
   "Best day trips from Denver: Golden, Red Rocks, Idaho Springs, Evergreen, Boulder, Georgetown, Garden of the Gods, Fort Collins, Rocky Mountain National Park and Breckenridge, drive times and caveats.",
-  title="Best Day Trips from Denver, CO, Red Rocks, Golden, Boulder & More | Hello Denver",
-  jsonld=itemlist("Best day trips from Denver", "Ten day trips from Denver.", [t[0] for t in trips]))
+  title="Best Day Trips from Denver, Colorado: Red Rocks, Golden and Boulder | Hello Denver",
+  jsonld=itemlist("Best Day Trips from Denver, Colorado: Red Rocks, Golden and Boulder", "Ten day trips from Denver.", [t[0] for t in trips]))
 
 # ---------------- parks-trails ----------------
 parks = [
@@ -136,7 +136,7 @@ trails = [
  ("Sand Creek Regional Greenway", "Nearly 13 mi · open sunup to sundown",
   "From Aurora (Triple Creek) through northeast Denver and Central Park to the South Platte confluence in Commerce City. Paved in Denver and Commerce City, mixed surface in Aurora. Denver trailheads include Bluff Lake Nature Center and Smith Road. Older listings put it at 13.5–14 mi; the partnership's own site says nearly 13."),
 ]
-main = hero("Denver parks & trails", ["Denver parks", "& trails"],
+main = hero("Denver, Colorado parks and trails", ["Denver, Colorado parks", "and trails"],
   "Denver's big parks and the four regional trails that tie them together. Acreage gets an honest 'about' where the city's parcel figures and commonly published figures differ, and trail lengths are ranges where sources disagree.",
   ["City Park", "Sloan's Lake", "Washington Park", "Cheesman Park", "Cherry Creek Trail", "High Line Canal", "Sand Creek Greenway"])
 main += section("01", "The parks", "Seven parks, largest first. Published acreage and Denver GIS/parcel acreage differ for several of these, both figures are in the cards where that happens.", cards(parks))
@@ -155,8 +155,8 @@ main += sources_note("Acreages and features come from Denver Parks and Recreatio
 main += CTA
 build("parks-trails", main,
   "Denver parks and trails: City Park, Sloan's Lake, Washington Park, Cheesman, Central Park, Ruby Hill and Confluence Park, plus the Cherry Creek, South Platte, High Line Canal and Sand Creek trails.",
-  title="Denver Parks & Trails, City Park, Sloan's Lake, Cherry Creek Trail & More | Hello Denver",
-  jsonld=itemlist("Denver parks and trails", "Seven Denver parks and four regional trails.", [p[0] for p in parks + trails]))
+  title="Denver, Colorado Parks and Trails: City Park, Sloan's Lake and More | Hello Denver",
+  jsonld=itemlist("Denver, Colorado Parks and Trails: City Park, Sloan's Lake and More", "Seven Denver parks and four regional trails.", [p[0] for p in parks + trails]))
 
 # ---------------- farmers-markets ----------------
 markets = [
@@ -173,7 +173,7 @@ markets = [
  ("Union Station · no farmers market in 2026", "Status note, not a market listing",
   "Older listings still show a Saturday farmers market at Union Station, but Denver's 2026 market guide is clear: Union Station did not host a farmers market in 2026. Instead, an Urban Market (arts, crafts, and more) ran Saturdays and Sundays May 30–Aug 16, 2026, 12–6pm at Union Station Plaza. Whether a farmers market returns in 2027 is unknown; check denverunionstation.com."),
 ]
-main = hero("Denver farmers markets", ["Denver farmers", "markets"],
+main = hero("Denver, Colorado farmers markets", ["Denver, Colorado farmers", "markets"],
   "Straight answer first: it is late December, and every outdoor market on this page has ended its 2026 season, none of them is open right now. What follows is each market's usual season and day, its 2026 dates, and what is (and is not) known about 2027, so you can plan for spring. Check the organizer before you go.",
   ["Cherry Creek", "City Park", "South Pearl Street", "Highlands", "Central Park", "Seasonal; check before you go"])
 main += section("01", "The markets (seasonal)", "All of these are seasonal outdoor markets. 2026 dates below are the evidence for the usual season; 2027 dates were mostly unpublished when we checked on Dec 26, 2026. The one exception: Cherry Creek's reported May 1, 2027 opening, labeled as secondary reporting with its location still to be confirmed.",
@@ -192,6 +192,6 @@ main += sources_note("Seasons, days, and locations come from Visit Denver's farm
 main += CTA
 build("farmers-markets", main,
   "Denver farmers markets, honestly seasonal: Cherry Creek, City Park, South Pearl Street, Highlands and Central Park, usual seasons, 2026 dates, and 2027 status. All 2026 seasons have ended.",
-  title="Denver Farmers Markets, Seasons, Days & 2027 Status | Hello Denver",
-  jsonld=itemlist("Denver farmers markets", "Seasonal Denver farmers markets and 2027 status.", [m[0] for m in markets[:5]]))
+  title="Denver, Colorado Farmers Markets: Seasons, Days and 2027 Status | Hello Denver",
+  jsonld=itemlist("Denver, Colorado Farmers Markets: Seasons, Days and 2027 Status", "Seasonal Denver farmers markets and 2027 status.", [m[0] for m in markets[:5]]))
 print("done: hikes 10, day-trips 10, parks/trails 11, markets 5 + Union Station status")
