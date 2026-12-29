@@ -1,10 +1,10 @@
-# Hello Denver — Launch Packet (Day 5, Dec 26, 2026)
+# Hello Denver: Launch Packet (Day 5, Dec 26, 2026)
 
 Status: **LIVE Dec 26, 2026** on Patrick explicit go. 56 pages, banner/noindex removed (thanks pages keep noindex), launch robots with AI crawlers allowed, GA4 G-3R2XPW7KP6, forms wired/tested, Resend segment hello-denver, guide PDF live. Search Console/Bing submission pending browser step. No business contacted, no newsletter,
 no Facebook (Denver = directory + monthly email list only, locked Dec 24, 2026).
 
 ## What Patrick does first (only Patrick)
-1. Buy **hellodenver.co** at Porkbun — checked Dec 24, 2026 at **$15.76 first
+1. Buy **hellodenver.co** at Porkbun, checked Dec 24, 2026 at **$15.76 first
    year / $31.20 renewal** (Namecheap was $19.98 / $45.48). Re-check price at
    checkout; do not buy hellodenver.com (premium, $8,500 at Namecheap Dec 24).
    Optional defensive buys at same Porkbun pricing, only if Patrick wants them:
@@ -25,7 +25,7 @@ no Facebook (Denver = directory + monthly email list only, locked Dec 24, 2026).
 | Preview banner (all 54 pages) | every page body | Remove only at go-live |
 | robots.txt `Disallow: /` | /robots.txt | Replace with Lakewood launch robots (AI crawlers allowed) + Sitemap line |
 | hello@hellodenver.co (referenced, not yet real) | /ai-snapshot/, /directory/join/, thanks pages | Cloudflare Email Routing to Patrick's Gmail + send-as, or Resend domain; test both directions |
-| og-image.png | referenced by all pages | Created Dec 26, 2026 (branded text card, no fake place photo) — replace with real skyline photo when Patrick supplies one (PHOTO-NEEDS.md Priority 1) |
+| og-image.png | referenced by all pages | Created Dec 26, 2026 (branded text card, no fake place photo), replace with real skyline photo when Patrick supplies one (PHOTO-NEEDS.md Priority 1) |
 
 Already wired, no launch work needed: outbound-click tracking
 (/assets/outbound-tracking.js on all 54 pages, DEFAULT_CITY Denver, fires GA4
@@ -74,15 +74,15 @@ llms.txt, _redirects (/landscaping-snow-removal/ -> /landscapers/ 301).
 One list per town, one monthly email, multiple doors in. Beehiiv stays
 Lakewood-only; Denver list lives in **Resend** (marketing: contacts, segments,
 broadcasts, automations; free tier reported Dec 24, 2026 as 1,000 contacts /
-3 segments — re-verify at setup).
+3 segments, re-verify at setup).
 - Segment: `hello-denver` (one segment for the whole town list).
 - Source tags on every signup (same list, never separate lists):
   `join-page`, `market-update`, `downsizing-kit`, `new-resident-checklist`,
-  `directory` — section boxes on /denver-housing-market/, /senior-downsizing/,
+  `directory`, section boxes on /denver-housing-market/, /senior-downsizing/,
   /new-resident-101/ feed the same segment with their tag. (Section boxes are
   launch-pass additions; /join/ form already carries hidden source=join-page.)
 - Offer: free Denver local guide PDF delivered on signup + one monthly
-  best-things-to-do email. Guide PDF does not exist yet — build from existing
+  best-things-to-do email. Guide PDF does not exist yet, build from existing
   Denver guides (best-of top picks, neighborhoods, who to call) before the
   form promises it, or launch form copy must not promise a guide that is not
   ready. Flagged, not built Dec 26, 2026.
@@ -90,7 +90,7 @@ broadcasts, automations; free tier reported Dec 24, 2026 as 1,000 contacts /
   broadcast to the segment; unsubscribe handled by Resend.
 - Sending domain: verify hellodenver.co in Resend (DKIM/SPF DNS records in
   Cloudflare) before first broadcast; test deliverability to Patrick first
-  (Issue #20 landed in his spam Dec 25, 2026 — check spam folder on test).
+  (Issue #20 landed in his spam Dec 25, 2026; check spam folder on test).
 
 ## Verified Dec 26, 2026 (Day 5 QA)
 - 54 pages, all preview banner + noindex, footer "Hello Denver is part of
@@ -109,13 +109,12 @@ broadcasts, automations; free tier reported Dec 24, 2026 as 1,000 contacts /
 
 ## Defects found and fixed Dec 26, 2026
 1. Mon/Wed/Fri newsletter claims left on /join/ schema and both
-   /senior-downsizing/ CTAs — rewritten to monthly model.
-2. Homepage canonical was relative "/" — now https://hellodenver.co/.
-3. /best-day-trips/ missing Hello Directories footer line + stale Dec 6 date
-   — fixed, restamped Dec 26, 2026.
-4. JSON-LD missing on /ai-snapshot/, /directory/join/, both thanks pages — added.
-5. og-image.png referenced by all pages but file missing — created branded card.
-6. Sitemap lastmod stale — restamped 2026-12-26.
+   /senior-downsizing/ CTAs, rewritten to monthly model.
+2. Homepage canonical was relative "/", now https://hellodenver.co/.
+3. /best-day-trips/ missing Hello Directories footer line + stale Dec 6 date; fixed, restamped Dec 26, 2026.
+4. JSON-LD missing on /ai-snapshot/, /directory/join/, both thanks pages, added.
+5. og-image.png referenced by all pages but file missing, created branded card.
+6. Sitemap lastmod stale, restamped 2026-12-26.
 
 ## Known unverified / flagged (disclosed on-page, not launch blockers)
 - Gyms #1/#2 order aggregator-sensitive; med-spa TripAdvisor verified for none

@@ -1,4 +1,4 @@
-/* Hello Denver — Paula Scher (Denver-native palette) design system v5 (pure).
+/* Hello Denver: Paula Scher (Denver-native palette) design system v5 (pure).
    Single source of truth for ALL 47 inner pages. No page carries its own
    <style> block anymore; every component below is built from the homepage
    primitives: cream ground, ink rules, Anton poster type, Archivo labels,
@@ -152,7 +152,7 @@ font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:42px;line-height
 /* Base band backgrounds FIRST, color variants after: .band and .band-teal
    have equal specificity, so when the white .band rule sat below the dark
    variants it repainted every "band band-teal/berry/blue/lake" white while
-   the white heading/intro text stayed — invisible section heads (v8 fix).
+   the white heading/intro text stayed, invisible section heads (v8 fix).
    Same for .park-band (sage) vs its band-* color variant. */
 .band{background:#fff}
 .park-band{background:var(--sage)}
@@ -297,11 +297,11 @@ table{display:block;overflow-x:auto}
    4. .dsps-ad sponsor block pieces (chips, CTA, straight-talk line) had no
       rules: bullets ran together, phone line low-contrast on blue (7 pages).
    5. <b>label</b><span>text</span> pairs with no block/flex rule ran together
-      ("LittletonGolden", "eras1950s") — .fact, .pnr, .mres, .elig.
+      ("LittletonGolden", "eras1950s"), .fact, .pnr, .mres, .elig.
    6. Several structural classes had no rules at all (.tip .n, .school-list,
       .wline, .casa, .dl, .rate, .mini, .steps .st, .note, .mr-bar fill). */
 
-/* 1 — inline stat/formula are emphasis, not cards */
+/* 1: inline stat/formula are emphasis, not cards */
 span.stat{display:inline;background:var(--peach);border:0;border-radius:4px;
 padding:0 5px;margin:0;font-weight:800;color:var(--ink)}
 .formula{display:block;background:var(--cream);border:3px solid var(--ink);
@@ -311,7 +311,7 @@ font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;line-height:1.45
 .note-list .note-card{margin-bottom:0}
 .note-card p:last-child{margin-bottom:0}
 
-/* 2 — rank cards: everything except the number lives in column 2 */
+/* 2: rank cards: everything except the number lives in column 2 */
 .rank-card>.rank-head,.rank-card>.addr,.rank-card>.rank-body,
 .leader-card>.rank-body{grid-column:2;min-width:0}
 .rank-card>div:last-child{grid-column:2;min-width:0}
@@ -319,7 +319,7 @@ font-family:"Archivo",sans-serif;font-weight:800;font-size:17px;line-height:1.45
 .rank-body{min-width:0}
 .rank-note p:last-child{margin-bottom:0}
 
-/* 3 — newsletter CTA block (div.cta is a section, not a button) */
+/* 3: newsletter CTA block (div.cta is a section, not a button) */
 div.cta{display:block;background:transparent;color:inherit;border:0;
 border-radius:0;box-shadow:none;padding:0;margin:44px 0;font-weight:400}
 .cta-box{background:var(--blue);color:#fff;border:3px solid var(--ink);
@@ -330,7 +330,7 @@ border-radius:16px;padding:36px;margin:0}
 .signup p,.news-cta p{max-width:680px;font-size:18.5px;line-height:1.55}
 .signup .fine,.news-cta .fine{color:#e3f0f7;margin-top:14px}
 
-/* 4 — DSPS sponsor block */
+/* 4: DSPS sponsor block */
 .dsps-ad{max-width:1180px;margin:44px auto;padding:36px;border-radius:16px}
 .wrap .dsps-ad{margin-left:0;margin-right:0}
 .dsps-ad h3{font-family:"Anton",Impact,sans-serif;font-weight:400;
@@ -349,7 +349,7 @@ border:2.5px solid var(--ink);border-radius:999px;box-shadow:4px 4px 0 var(--ink
 .dsps-cta small{display:block;font-weight:600;font-size:14.5px;color:#fff;margin-top:2px}
 .dsps-foot{color:#e3f0f7;font-size:14.5px;margin:0}
 
-/* 5 — label/text pairs never run together */
+/* 5: label/text pairs never run together */
 .fact>b{display:block;font-family:"Archivo",sans-serif;font-weight:900;
 font-size:20px;line-height:1.25;margin-bottom:5px}
 .fact>span{display:block}
@@ -374,7 +374,7 @@ color:#fff;font-weight:900;text-align:center;line-height:28px;margin-top:2px}
 .mr-bar i{display:block;height:100%;border-radius:999px}
 .mr-share{font-weight:700;color:var(--muted)}
 
-/* 6 — structural classes that had no rules */
+/* 6: structural classes that had no rules */
 .note{font-size:15.5px;color:var(--muted)}
 .school-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
 gap:16px;margin:22px 0;align-items:start}
@@ -435,15 +435,15 @@ padding:22px;font-size:16px;color:var(--ink)}
    Root cause of the invisible card copy: dark bands (.band-teal/-berry/
    -blue/-lake) set color:#fff for their headings/intro, and the only
    reset was `.band-teal .card{color:ink}`. Every other white card placed
-   inside a dark band — .leader-card, .hm-card, .resto-card, .pick,
+   inside a dark band, .leader-card, .hm-card, .resto-card, .pick,
    .method-card, .prov-card, .band-card, .rate, .fact-card/.spec-card/
-   .park, .event, FAQ <details> — inherited white text onto its white
+   .park, .event, FAQ <details>, inherited white text onto its white
    background. Names/notes/platform labels vanished; only elements with
    their own explicit color (scores, .rank-break, addresses) showed.
    Fix at the root: light cards always carry ink text, wherever they sit,
    and band heading/link rules no longer reach inside them. */
 
-/* 1 — every light card is dark-on-light, in any band */
+/* 1: every light card is dark-on-light, in any band */
 .card,.rank-card,.leader-card,.what-card,.note-card,.sample-item,.sample-card,.pick,.hood,.stat,.fact,.fact-card,.bench-card,
 .info-card,.method-note,.box,.cost,.ask,.price-box,.caveat,.tip,.school,.park,.drive-row,.cost-row,.hm-card,
 .method-card,.sources-card,.glance-card,.don-card,.spec-card,.prov-card,.path-card,.band-card,.steps-card,.money-card,
@@ -472,16 +472,16 @@ color:var(--orange-deep)}
 .score small{color:var(--muted)}
 details summary{color:var(--ink)}
 
-/* 2 — category pill never abuts the shop/place name */
+/* 2: category pill never abuts the shop/place name */
 .rank-name .type-tag,.rbody .type-tag,.rank-head .type-tag{
 margin-left:12px;vertical-align:middle}
 
-/* 3 — neighborhood grid fills the content width (6 cards: 3 + 3) */
+/* 3: neighborhood grid fills the content width (6 cards: 3 + 3) */
 .hood-grid{grid-template-columns:repeat(3,1fr);width:100%}
 @media(max-width:900px){.hood-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.hood-grid{grid-template-columns:1fr}}
 
-/* 4 — ai-snapshot hints sit inside their own field, under its input;
+/* 4: ai-snapshot hints sit inside their own field, under its input;
    phone + submit share the last row instead of leaving an empty half */
 .snapshot-form .field .hint{margin:6px 0 0}
 .snapshot-form button{grid-column:auto;align-self:end;justify-self:start}
@@ -492,8 +492,8 @@ margin-left:12px;vertical-align:middle}
    the Bands block above. ".band-cream,...,.band{background:#fff}" sat
    AFTER ".band-teal,.band-berry,.band-blue,.band-lake{background:blue;
    color:#fff}" at equal specificity (one class each), so every element
-   carrying both classes — class="band band-teal" etc., 29 bands on 26
-   pages — rendered white-background with white h2/.sec-sub text. The two
+   carrying both classes, class="band band-teal" etc., 29 bands on 26
+   pages, rendered white-background with white h2/.sec-sub text. The two
    parks-trails dark bands (class="park-band band-blue/berry") were
    repainted sage by the later .park-band rule, white text on pale sage.
    best-coffee passed because its band is class="band-teal" alone (no
@@ -504,12 +504,12 @@ margin-left:12px;vertical-align:middle}
    keep dark text on their light ground; white text now only ever sits
    on the genuinely dark blue band ground. */
 
-/* 1 — dark bands are dark, whatever else the element carries */
+/* 1: dark bands are dark, whatever else the element carries */
 .band.band-teal,.band.band-berry,.band.band-blue,.band.band-lake,
 .park-band.band-teal,.park-band.band-berry,.park-band.band-blue,.park-band.band-lake{
 background:var(--blue);color:#fff}
 /* non-card copy inside a dark band is light-on-dark. (.sec-lede was
-   missing from the white list — dark #2b2721 on blue on
+   missing from the white list, dark #2b2721 on blue on
    denver-property-taxes; below-cut, park-addr, park-lede, fine-note
    and mr-share carried muted/dark colors meant for light grounds.
    None of these classes ever sit inside a light card, audited across
@@ -529,13 +529,13 @@ color:var(--cream);padding:5px 12px 3px;border-radius:4px;transform:rotate(-2deg
 text-transform:uppercase;white-space:nowrap}
 .park-head h2{margin:0}
 
-/* 2 — dark pill variant: inline background:var(--lakeblue) on .closed-tag
+/* 2: dark pill variant: inline background:var(--lakeblue) on .closed-tag
    (11 pills, 4 pages: best-pizza Beau Jo's, best-burgers x4, best-gyms
-   x2, best-tacos x4) kept the light-pill teal text — dark teal on dark
+   x2, best-tacos x4) kept the light-pill teal text, dark teal on dark
    blue, barely readable. Cream text on the dark pill. */
 .closed-tag[style*="lakeblue"]{color:var(--cream)}
 
-/* 3 — "On this page" jump row (moving-to-denver, denver-property-
+/* 3: "On this page" jump row (moving-to-denver, denver-property-
    taxes as bare body children; parks-trails as .wrap.jump) had no
    container rule and sat flush against the left viewport edge. Align
    it to the content column and style the links as Scher pills. */
@@ -551,10 +551,10 @@ font-weight:800;font-size:15.5px;text-decoration:none;margin:0 8px 10px 0}
 .jump-list li{margin:0}
 @media(max-width:860px){.jump{padding:0 16px}}
 
-/* 4 — sponsor block matches the newsletter block's width. The newsletter
+/* 4: sponsor block matches the newsletter block's width. The newsletter
    sits inside .wrap (1180 max, 22px side padding = 1136 content), while
    a bare .dsps-ad (direct child of main/body on 5 pages) ran the full
-   1180 flush to the viewport edges — visibly wider. Cap it at the wrap
+   1180 flush to the viewport edges, visibly wider. Cap it at the wrap
    content width and inset it by the wrap padding; inside-.wrap
    instances already match and are untouched. */
 .dsps-ad{max-width:1136px}
@@ -571,7 +571,7 @@ main>.dsps-ad,body>.dsps-ad{margin-left:16px;margin-right:16px}}
    early. The leftover comment text merged into the next rule's
    selector, making that one rule invalid, so browsers dropped the
    whole white-text rule for sec-sub, sec-lede, below-cut, park-addr,
-   park-lede, fine-note and mr-share inside dark bands — while the
+   park-lede, fine-note and mr-share inside dark bands, while the
    following rules (park-acres peach, glance) parsed normally, which
    is why headings and acreage looked right and only address/lede
    stayed dark. Fixed by rewording the comment; no selector change
@@ -580,23 +580,23 @@ main>.dsps-ad,body>.dsps-ad{margin-left:16px;margin-right:16px}}
    more of the same family, fixed below:
    1. .band-note (downsizing-in-denver, nested in band-lake) is a
       peach light surface that inherited the dark band's white text,
-      headings included — white on peach.
+      headings included, white on peach.
    2. FAQ details inside a dark band (real-estate) kept the band's
-      white link color on the details' white ground — 7 invisible
+      white link color on the details' white ground, 7 invisible
       links. The v7 card-link reset list did not include details.
    3. Repeat-list names (things-to-do-this-weekend, band-blue) use
       .rn, the orange Anton name style; orange on dark blue is the
       weakest pairing on a dark ground, so dark bands lift it to
       peach like park-acres and mr-amt. Size and face unchanged. */
 
-/* 1 — band-note is a light note card wherever it sits */
+/* 1: band-note is a light note card wherever it sits */
 .band-note{color:var(--ink);padding:26px 28px;margin:28px 0}
-/* 1+2 — band white-heading / white-link rules stop at these edges too */
+/* 1+2: band white-heading / white-link rules stop at these edges too */
 :is(.band-teal,.band-berry,.band-blue,.band-lake)
 :is(.band-note,details) :is(h2,h3,h4){color:var(--ink)}
 :is(.band-teal,.band-berry,.band-blue,.band-lake)
 :is(.band-note,details) a:not(.btn){color:var(--orange-deep)}
-/* 3 — repeat-list names on a dark ground */
+/* 3: repeat-list names on a dark ground */
 :is(.band-teal,.band-berry,.band-blue,.band-lake) .repeat-list .rn{color:var(--peach)}
 
 /* ===== Food guides unified (Dec 22, 2026): coffee header, pizza body =====

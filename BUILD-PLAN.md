@@ -1,4 +1,4 @@
-# Hello Denver — Build Plan (started Dec 22, 2026)
+# Hello Denver: Build Plan (started Dec 22, 2026)
 
 Patrick's decisions (Dec 22, 2026): preview repo first, buy hellodenver.co when done;
 same 14 directory categories, Denver-based; same real-estate broker block
@@ -22,7 +22,7 @@ path; same guide list, Denver versions. Accuracy over speed: 4–5 days.
   "Here's our vetted list based on composite reviews. Make sure to do your own
   due diligence." Heading: Featured / Our Referral Partners (only if a real
   referral partner exists for Denver; otherwise Featured section stays empty/
-  omitted — do not carry Lakewood partners over as Denver partners).
+  omitted; do not carry Lakewood partners over as Denver partners).
 - Best-of methodology: Google + Yelp + TripAdvisor mashup, composite =
   review-count-weighted average, minimum 2 platforms, highest-rated only.
   Honest counts (no invented Top 10 if only 5 qualify). Food guides use the
@@ -34,7 +34,7 @@ path; same guide list, Denver versions. Accuracy over speed: 4–5 days.
   until launch. Placeholder Lakewood-derived content must be fully replaced
   and verified before the banner/noindex come off. Forms carry
   REPLACE_BEFORE_LAUNCH keys; GA ID is a placeholder. Newsletter/FB links
-  point to /join/ hold page only — no beehiiv/Facebook until Patrick says go.
+  point to /join/ hold page only, no beehiiv/Facebook until Patrick says go.
 
 ## Page map (52 pages cloned Day 1)
 Home, /directory/ + /directory/join/ (+thanks), 14 category pages
@@ -43,7 +43,7 @@ general-contractors, handyman, hvac, landscaping-snow-removal, movers,
 painters, pest-control, plumbers, senior-move-managers, sewer-line-drain),
 /guides/ hub, 12 best-of (breakfast, burgers, coffee, day-trips, dog-parks,
 gyms, hikes, med-spa, mexican-food, neighborhoods, pizza, restaurants,
-schools, tacos — count per Lakewood), things-to-do-in-denver,
+schools, tacos, count per Lakewood), things-to-do-in-denver,
 things-to-do-this-weekend, parks-trails, farmers-markets, cherry-creek
 (neighborhood spotlight, ex-Belmar slot), moving-to-denver, new-resident-101,
 denver-for-seniors, /real-estate/ + denver-housing-market,
@@ -54,8 +54,7 @@ denver-property-taxes, sell-your-house-fast, /ai-snapshot/ (+thanks), /join/.
 ## 4–5 day schedule
 - Day 1 (Dec 23, 2026): skeleton clone DONE Dec 22 evening (this repo).
   Directory research batch 1: high-ticket categories first (roofing-adjacent
-  general contractors, HVAC, plumbers, sewer-line-drain, electricians) —
-  these double as AI Snapshot Setup targets (page 2/3 companies).
+  general contractors, HVAC, plumbers, sewer-line-drain, electricians), these double as AI Snapshot Setup targets (page 2/3 companies).
   Verify /ai-snapshot/ + /directory/join/ copy for Denver.
 - Day 2 (Dec 24, 2026): directory research batch 2 (remaining 9 categories),
   build all 14 category pages + /directory/ landing with real Denver pros.
@@ -67,7 +66,7 @@ denver-property-taxes, sell-your-house-fast, /ai-snapshot/ (+thanks), /join/.
   med-spa, dog-parks, hikes, day-trips, parks-trails, farmers-markets,
   things-to-do, weekend, cherry-creek, moving, new-resident, seniors) +
   real-estate section with current Denver market data (sourced, dated).
-- Day 5 (Dec 27–28, 2026): QA pass — every page checked against Lakewood
+- Day 5 (Dec 27–28, 2026): QA pass, every page checked against Lakewood
   counterpart (structure, counts, links), internal-link audit, schema/meta/
   canonical/sitemap/llms.txt regenerated for hellodenver.co, outbound-click
   tracking wired, forms/GA placeholders listed for launch. Patrick review.
@@ -75,9 +74,9 @@ denver-property-taxes, sell-your-house-fast, /ai-snapshot/ (+thanks), /join/.
   if an aged alternative is considered), DNS/Cloudflare, remove noindex/banner.
 
 ## Research logging
-- research/directory-candidates.csv — every candidate pro, source URLs,
+- research/directory-candidates.csv, every candidate pro, source URLs,
   ratings/counts per platform, phone source, pass/fail + reason.
-- research/guides-sources.csv — every guide entry, platform ratings/counts,
+- research/guides-sources.csv, every guide entry, platform ratings/counts,
   composite math, address source, checked date.
 - No listing/guide entry ships without a row in the relevant CSV.
 

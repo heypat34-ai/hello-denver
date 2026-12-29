@@ -7,10 +7,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 CHECKED = "Dec 26, 2026"
 BROKER = """<div class="race-box"><strong>Patrick Smith, Independent Broker | CO Lic #033958</strong> · Denver Senior Property Solutions<br>
-Call or text <a href="tel:+13035641831">303-564-1831</a> — a free, no-pressure conversation about the house and the options.</div>"""
+Call or text <a href="tel:+13035641831">303-564-1831</a>, a free, no-pressure conversation about the house and the options.</div>"""
 CTA = """<div class="wrap">
         <div class="news-cta">
-          <h2>Get Denver in your inbox — <span class="hl">free</span></h2>
+          <h2>Get Denver in your inbox: <span class="hl">free</span></h2>
           <p>One email a month: the free Denver guide, local events, new spots, and more best-of lists like this one.</p>
           <a class="btn" href="/join/">Sign up free</a>
           <div class="fine">Free · Monthly · No spam · Unsubscribe anytime</div>

@@ -1,4 +1,4 @@
-# DSPS Senior Downsizing Hub — Weekly Rhythm
+# DSPS Senior Downsizing Hub: Weekly Rhythm
 Approved by Patrick Dec 24, 2026. Preview only until Hello Denver launches.
 
 - Hub: /senior-downsizing/ under Hello Denver real estate. Denver is DSPS home base.

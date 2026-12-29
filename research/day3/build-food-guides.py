@@ -10,19 +10,19 @@ ROOT = Path(__file__).resolve().parents[2]
 CHECKED = "Dec 25, 2026"
 GUIDES = {
     "best-restaurants": ("Best Restaurants", "restaurants", "Restaurant",
-        "Ten Denver restaurants, ranked by the numbers — not by fame. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, so a room with 3,900 reviews counts for more than one with 30."),
+        "Ten Denver restaurants, ranked by the numbers, not by fame. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, so a room with 3,900 reviews counts for more than one with 30."),
     "best-pizza": ("Best Pizza", "pizzerias", "Restaurant",
-        "Nine Denver pizzerias where pizza is the core business, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings — and the top of this list is a photo finish, not a runaway."),
+        "Nine Denver pizzerias where pizza is the core business, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, and the top of this list is a photo finish, not a runaway."),
     "best-coffee": ("Best Coffee", "coffee shops", "CafeOrCoffeeShop",
-        "Ten Denver coffee shops, ranked by the numbers — not by vibes. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, so a shop with 2,300 reviews counts for more than one with 70."),
+        "Ten Denver coffee shops, ranked by the numbers, not by vibes. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, so a shop with 2,300 reviews counts for more than one with 70."),
     "best-breakfast": ("Best Breakfast", "breakfast spots", "Restaurant",
-        "Ten Denver breakfast and brunch spots, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings. Morning plates, diners, and weekend waits — scored, not hyped."),
+        "Ten Denver breakfast and brunch spots, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings. Morning plates, diners, and weekend waits, scored, not hyped."),
     "best-burgers": ("Best Burgers", "burger spots", "Restaurant",
-        "Eight Denver burger spots cleared our two-platform bar — so this is an honest eight, not a padded Top 10. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings; where a place is a bar or diner, the score covers its whole menu, not just the burger."),
+        "Eight Denver burger spots cleared our two-platform bar, so this is an honest eight, not a padded Top 10. Each score is a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings; where a place is a bar or diner, the score covers its whole menu, not just the burger."),
     "best-tacos": ("Best Tacos", "taco spots", "Restaurant",
         "Ten Denver taco spots, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings. Birria, al pastor, street tacos, and the cantinas that do them right."),
     "best-mexican-food": ("Best Mexican Food", "Mexican restaurants", "Restaurant",
-        "Ten Denver Mexican restaurants, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings — from Michelin-starred LoHi dining rooms to a Highland tamale counter."),
+        "Ten Denver Mexican restaurants, ranked by a <strong>review-count-weighted composite</strong> of Google, Yelp, and TripAdvisor ratings, from Michelin-starred LoHi dining rooms to a Highland tamale counter."),
 }
 PLAT = [("google", "Google"), ("yelp", "Yelp"), ("tripadvisor", "TripAdvisor")]
 
@@ -109,7 +109,7 @@ for slug, (title, noun, schema_type, hero_sub) in GUIDES.items():
 
       <section class="block wrap" id="ranking">
         <div class="sec-head"><span class="no">No. 01</span><h2>{title} in Denver: the ranking</h2></div>
-        <p class="sec-sub">{n} {noun}, Denver city-proper locations only, one location per business. Composite = review-count-weighted average across the platforms with verified data. A place needed verified ratings on <strong>at least 2 platforms</strong> to rank — no invented Top 10.</p>
+        <p class="sec-sub">{n} {noun}, Denver city-proper locations only, one location per business. Composite = review-count-weighted average across the platforms with verified data. A place needed verified ratings on <strong>at least 2 platforms</strong> to rank, no invented Top 10.</p>
 
         <div class="race-box">{race}</div>
 
@@ -169,13 +169,13 @@ def by_guide(slug): return sorted([r for r in all_rows if r["guide"]==slug], key
 pizza, rest_ = by_guide("best-pizza"), by_guide("best-restaurants")
 brk, cof = by_guide("best-breakfast"), by_guide("best-coffee")
 home = re.sub(r'(<a class="guide" href="/best-pizza/"><h3>Best pizza in Denver</h3><p>).*?(</p>)',
-    rf"\g<1>{esc(pizza[0]['business'])} and {esc(pizza[1]['business'])} are in a photo finish at {pizza[0]['composite']} — nine pizzerias ranked by composite reviews.\g<2>", home)
+    rf"\g<1>{esc(pizza[0]['business'])} and {esc(pizza[1]['business'])} are in a photo finish at {pizza[0]['composite']}, nine pizzerias ranked by composite reviews.\g<2>", home)
 home = re.sub(r'(<a class="guide" href="/best-restaurants/"><h3>Best restaurants</h3><p>).*?(</p>)',
-    rf"\g<1>The Top 10, ranked by the numbers — {esc(rest_[0]['business'])} leads at {rest_[0]['composite']}, {esc(rest_[1]['business'])} close behind at {rest_[1]['composite']}.\g<2>", home)
+    rf"\g<1>The Top 10, ranked by the numbers, {esc(rest_[0]['business'])} leads at {rest_[0]['composite']}, {esc(rest_[1]['business'])} close behind at {rest_[1]['composite']}.\g<2>", home)
 home = re.sub(r'(<a class="guide" href="/best-breakfast/"><h3>Best breakfast</h3><p>).*?(</p>)',
-    rf"\g<1>{esc(brk[0]['business'])} leads at {brk[0]['composite']} — the morning plates, the diners, and the weekend waits.\g<2>", home)
+    rf"\g<1>{esc(brk[0]['business'])} leads at {brk[0]['composite']}, the morning plates, the diners, and the weekend waits.\g<2>", home)
 home = re.sub(r'(<a class="guide" href="/best-coffee/"><h3>Best coffee</h3><p>).*?(</p>)',
-    rf"\g<1>{esc(cof[0]['business'])} leads at {cof[0]['composite']} — the pours, the rooms, and the roasts.\g<2>", home)
+    rf"\g<1>{esc(cof[0]['business'])} leads at {cof[0]['composite']}, the pours, the rooms, and the roasts.\g<2>", home)
 home = home.replace("Restaurants, delis, and bakeries all count. Ratings checked late Nov 2026.",
                     f"Independent Denver restaurants only. Ratings checked {CHECKED}.")
 top5 = "\n".join(
