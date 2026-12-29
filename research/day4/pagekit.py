@@ -68,7 +68,7 @@ def cards(items):
 
 def faq(pairs):
     items = "\n".join(
-        f'<div class="faq"><h3 class="faq-title">{esc(q)}</h3><div class="faq-body"><p>{a}</p></div></div>'
+        f'<details><summary>{esc(q)}</summary><p>{a}</p></details>'
         for q, a in pairs)
     return section("FAQ", "Quick answers", "", items, sid="faq")
 
