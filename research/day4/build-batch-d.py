@@ -39,7 +39,7 @@ def things():
         ("Denver Museum of Nature & Science", "City Park · 2001 Colorado Blvd",
          "Open daily 9 a.m.–5 p.m. and most Fridays until 9 p.m.; last entry 60 minutes before close; closed Dec 25. Ages 0–2 need no ticket and members are free. Prices: secondary sources citing the museum pricing page in Dec 2026 reported adult $27.95, youth 3–18 $20.95, senior 65+ $23.95 — confirm before buying."),
         ("Downtown Aquarium Denver", "700 Water Street, near the South Platte River",
-         "Exhibits Mon–Thu 10 a.m.–8 p.m., Fri–Sat 10 a.m.–9 p.m., Sun 10 a.m.–8 p.m.; the restaurant opens at 11 a.m. The aquarium's own pages we checked do not print admission; a secondary source checked Dec 4, 2026 said CityPASS listed box-office adult $29.99 and child $23.99, age 2 and under free — treat that as a listing, not an official price."),
+         "Exhibits Mon–Thu 10 a.m.–8 p.m., Fri–Sat 10 a.m.–9 p.m., Sun 10 a.m.–8 p.m.; the restaurant opens at 11 a.m. The aquarium's own pages we checked do not print admission; a secondary source said CityPASS listed box-office adult $29.99 and child $23.99, age 2 and under free — treat that as a listing, not an official price."),
         ("Molly Brown House Museum", "Capitol Hill · 1340 Pennsylvania Street",
          "A Victorian home built in 1889 telling Margaret “Molly” Brown's story. Ticket and plan pages list hours Wed–Sun 10 a.m.–5 p.m., Thu until 7 p.m., last entry one hour before closing (one FAQ snippet said Tue–Sun, so check the day you plan). Guided tours including taxes/fees: Colorado resident adult 19–69 $19.84, CO senior 70+ $17.63, CO junior 6–18 $13.23, non-resident adult $22.04, non-resident senior $19.84, age 5 and under free. Advance purchase is encouraged; tours often sell out."),
         ("Meow Wolf Denver — Convergence Station", "1338 1st Street",
@@ -83,14 +83,14 @@ def things():
     ]
     main = "\n".join([
         hero("Guide · Things to do", ["Things to do", "in Denver"],
-             "Fifteen evergreen Denver attractions — museums, the zoo and gardens, free downtown strolls, and one famous neighbor in Morrison, labeled as nearby. Hours and prices checked Dec 26, 2026; secondary prices are labeled as secondary.",
+             "Fifteen evergreen Denver attractions — museums, the zoo and gardens, free downtown strolls, and one famous neighbor in Morrison, labeled as nearby. Hours and prices; secondary prices are labeled as secondary.",
              ["Denver Art Museum", "Botanic Gardens", "Union Station", "16th Street FreeRide", "RiNo murals", "Red Rocks (nearby)", "Cherry Creek"]),
         section("01", "Museums and indoor days", "Five indoor picks, from the Golden Triangle to Convergence Station.", museums),
         section("02", "Gardens, zoo, ballparks — and Red Rocks", "City Park anchors plus the Morrison amphitheatre everyone asks about.", outdoors, sid="outdoors"),
         section("03", "Downtown, mostly free", "The stroll-and-look list: station, square, murals, Capitol, Cherry Creek.", downtown, sid="downtown"),
         faq(faqs),
         '<section class="block wrap">' + sources_note(
-            "Sources checked Dec 26, 2026: denverartmuseum.org, dmns.org, botanicgardens.org, denverzoo.org, downtownaquariumdenver.com, rtd-denver.com, visitdenver.com, redrocksonline.com, ballarena.com, content.leg.colorado.gov, mollybrown.org, and meowwolf.com. Where an official page did not print a price or hours, the card says so and labels the figure as a secondary listing (Denver Art Museum and Museum of Nature &amp; Science adult prices, zoo daytime hours/prices, aquarium admission via a CityPASS listing, Coors Field tour prices, the RiNo mural count, and Union Station details). Molly Brown House hours conflict between its ticket pages (Wed–Sun) and one FAQ snippet (Tue–Sun); we follow the ticket pages and say so. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
+            "Sources: denverartmuseum.org, dmns.org, botanicgardens.org, denverzoo.org, downtownaquariumdenver.com, rtd-denver.com, visitdenver.com, redrocksonline.com, ballarena.com, content.leg.colorado.gov, mollybrown.org, and meowwolf.com. Where an official page did not print a price or hours, the card says so and labels the figure as a secondary listing (Denver Art Museum and Museum of Nature &amp; Science adult prices, zoo daytime hours/prices, aquarium admission via a CityPASS listing, Coors Field tour prices, the RiNo mural count, and Union Station details). Molly Brown House hours conflict between its ticket pages (Wed–Sun) and one FAQ snippet (Tue–Sun); we follow the ticket pages and say so. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
         CTA,
     ])
     names = ["Denver Art Museum", "Denver Museum of Nature & Science", "Downtown Aquarium Denver",
@@ -100,9 +100,9 @@ def things():
              "Larimer Square", "RiNo Art District", "Colorado State Capitol", "Cherry Creek"]
     preclean("things-to-do-in-denver")
     build("things-to-do-in-denver", main,
-          "15 evergreen things to do in Denver, CO, checked Dec 26, 2026: Denver Art Museum, Museum of Nature & Science, Botanic Gardens, zoo, Union Station, 16th Street FreeRide, RiNo murals, Capitol tours, Cherry Creek, and Red Rocks nearby in Morrison. Secondary prices labeled.",
+          "15 evergreen things to do in Denver, CO: Denver Art Museum, Museum of Nature & Science, Botanic Gardens, zoo, Union Station, 16th Street FreeRide, RiNo murals, Capitol tours, Cherry Creek, and Red Rocks nearby in Morrison. Secondary prices labeled.",
           title="Things to Do in Denver, CO — Museums, Zoo, Gardens & Free Downtown | Hello Denver",
-          jsonld=itemlist("Things to do in Denver", "15 evergreen Denver attractions checked Dec 26, 2026.", names))
+          jsonld=itemlist("Things to do in Denver", "15 evergreen Denver attractions.", names))
 
 # ---------------------------------------------------------------- weekend
 def weekend():
@@ -167,7 +167,7 @@ def weekend():
                 ]), sid="not-this-weekend"),
         faq(faqs),
         '<section class="block wrap">' + sources_note(
-            "Dated page: every listing was verified for Sat Dec 26, 2026–Sun Dec 27, 2026 and checked Dec 26, 2026; treat it as expired after Dec 27, 2026. Sources: denverzoo.org, botanicgardens.org (including its Nov 3, 2026 holiday press release), visitdenver.com, denvergov.org events, coloradoballet.org, denvercenter.org, mcgregorsquare.com, dmns.org, and a Ticketmaster listing for the Nuggets game time. Flagged in the cards: Zoo Lights peak pricing (secondary sources citing the zoo calendar, conflicting with earlier standard-price lists), A Christmas Carol times/prices and Magical Winter Nights prices (secondary), McGregor Skate admission-only price ($7 vs $6 on the same official page), and the Nuggets time (Ticketmaster, not a team page; no price listed). Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
+            "Dated page: every listing was verified for Sat Dec 26, 2026–Sun Dec 27, 2026 and; treat it as expired after Dec 27, 2026. Sources: denverzoo.org, botanicgardens.org (including its Nov 3, 2026 holiday press release), visitdenver.com, denvergov.org events, coloradoballet.org, denvercenter.org, mcgregorsquare.com, dmns.org, and a Ticketmaster listing for the Nuggets game time. Flagged in the cards: Zoo Lights peak pricing (secondary sources citing the zoo calendar, conflicting with earlier standard-price lists), A Christmas Carol times/prices and Magical Winter Nights prices (secondary), McGregor Skate admission-only price ($7 vs $6 on the same official page), and the Nuggets time (Ticketmaster, not a team page; no price listed). Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
         CTA,
     ])
     names = ["Zoo Lights", "Blossoms of Light", "Trail of Lights at Chatfield Farms",
@@ -230,7 +230,7 @@ def moving():
     ]
     main = "\n".join([
         hero("Guide · Moving to Denver", ["Moving to", "Denver"],
-             "The honest newcomer briefing: Census population, NOAA climate normals, Nov 2026 metro housing numbers with their geography labeled, RTD fares, and altitude advice from Colorado health officials. Checked Dec 26, 2026.",
+             "The honest newcomer briefing: Census population, NOAA climate normals, Nov 2026 metro housing numbers with their geography labeled, RTD fares, and altitude advice from Colorado health officials.",
              ["740,613 people (Jul 1, 2025)", "Metro median $560,000 (Nov 2026)", "RTD Day Pass $5.50", "Altitude: ease in 48 hours"]),
         section("01", "Denver at a glance", "City population, elevation with its caveat, and where to read next.", glance),
         section("02", "Climate, without the slogan", "1991–2020 NOAA/NWS normals — and why the sunshine line stays off this page unqualified.", climate, sid="climate"),
@@ -243,12 +243,12 @@ def moving():
                      '<a href="/things-to-do-in-denver/">Things to do in Denver</a>.'), sid="next"),
         faq(faqs),
         '<section class="block wrap">' + sources_note(
-            "Sources checked Dec 26, 2026: U.S. Census Bureau QuickFacts (population estimate Jul 1, 2025), NOAA/NWS 1991–2020 climate normals and the NWS 2025 summary issued Jan 1, 2026, DMAR November 2026 Market Trends as reported Dec 3, 2026, Apartment Association of Metro Denver Q3 2026 average listed rent, rtd-denver.com fares, and Colorado Department of Public Health and Environment altitude guidance. Flagged in the cards: the 5,280-foot benchmark figure (secondary source), the A Line airport timing (secondary, unverified against RTD's schedule), and housing/rent figures, which are metro-wide and method-dependent — other datasets differ and are not averaged in. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
+            "Sources: U.S. Census Bureau QuickFacts (population estimate Jul 1, 2025), NOAA/NWS 1991–2020 climate normals and the NWS 2025 summary issued Jan 1, 2026, DMAR November 2026 Market Trends as reported Dec 3, 2026, Apartment Association of Metro Denver Q3 2026 average listed rent, rtd-denver.com fares, and Colorado Department of Public Health and Environment altitude guidance. Flagged in the cards: the 5,280-foot benchmark figure (secondary source), the A Line airport timing (secondary, unverified against RTD's schedule), and housing/rent figures, which are metro-wide and method-dependent — other datasets differ and are not averaged in. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
         CTA,
     ])
     preclean("moving-to-denver")
     build("moving-to-denver", main,
-          "Moving to Denver, CO, checked Dec 26, 2026: Census population 740,613 (Jul 1, 2025), NOAA climate normals, Nov 2026 metro median close price $560,000, Q3 2026 average listed rent $1,788, RTD fares, and altitude tips. No unqualified sunshine slogan.",
+          "Moving to Denver, CO: Census population 740,613 (Jul 1, 2025), NOAA climate normals, Nov 2026 metro median close price $560,000, Q3 2026 average listed rent $1,788, RTD fares, and altitude tips. No unqualified sunshine slogan.",
           title="Moving to Denver, CO — Climate, Housing, RTD Fares & Altitude | Hello Denver",
           jsonld=faq_jsonld(faqs))
 
@@ -258,7 +258,7 @@ def new_resident():
         ("Electricity, gas, and water — verify before you rely", "Secondary guides citing Xcel/city pages, Nov 2026",
          "Secondary guides checked in Nov 2026 said electricity and natural gas in Denver are primarily Xcel Energy (start/transfer online or 800-895-4999) and water is Denver Water (Customer Care 303-893-2444, Mon–Fri 7:30 a.m.–5:30 p.m.; have your service address, billing address, phone, and start date ready; title companies can submit transfers online allowing two business days; sewer is billed on the Denver Water bill; Wastewater Management 303-446-3500). We have not yet verified these steps on the official start-service pages, so confirm there before treating this as instructions."),
         ("Trash, recycling, and compost", "Denver Solid Waste (official)",
-         "Trash is collected weekly in 35-, 65-, or 95-gallon carts, and you are billed directly by cart size — smaller cart, lower fee. Recycling and compost are included at no additional cost. Large Item Pickup and by-appointment appliance collection exist; call 311 or 720-913-1311. On fees, honestly: the $9 / $13 / $21 per month by cart size figures still floating around are 2023 pricing from a Nov 2022 audit, not confirmed Dec 2026 prices — check the city's billing page for current amounts. Time-sensitive note checked Dec 26, 2026: compost collection was paused the weeks of Dec 21 and Dec 28, 2026, resuming the week of Jan 4, 2027; trash, recycling, and large-item pickup ran as usual."),
+         "Trash is collected weekly in 35-, 65-, or 95-gallon carts, and you are billed directly by cart size — smaller cart, lower fee. Recycling and compost are included at no additional cost. Large Item Pickup and by-appointment appliance collection exist; call 311 or 720-913-1311. On fees, honestly: the $9 / $13 / $21 per month by cart size figures still floating around are 2023 pricing from a Nov 2022 audit, not confirmed Dec 2026 prices — check the city's billing page for current amounts. Time-sensitive note: compost collection was paused the weeks of Dec 21 and Dec 28, 2026, resuming the week of Jan 4, 2027; trash, recycling, and large-item pickup ran as usual."),
     ])
     paperwork = cards([
         ("Driver license and vehicle — the deadlines", "Colorado DMV (official)",
@@ -292,7 +292,7 @@ def new_resident():
     ]
     main = "\n".join([
         hero("Guide · New Resident 101", ["New resident", "101 Denver"],
-             "First weeks in Denver, sorted: utilities (with an honesty flag), trash and compost, driver license and vehicle deadlines, voting, a free library card, parking permits, and the snow rules that can cost you $150. Checked Dec 26, 2026.",
+             "First weeks in Denver, sorted: utilities (with an honesty flag), trash and compost, driver license and vehicle deadlines, voting, a free library card, parking permits, and the snow rules that can cost you $150.",
              ["License in 30 days", "Vehicle in 90 days", "Free library card", "Shovel within 24 hours", "311 for city services"]),
         section("01", "Utilities, trash, recycling, compost",
                 "What the city confirms, what is still secondary, and which fee figures are stale.", utilities),
@@ -306,12 +306,12 @@ def new_resident():
                      '<a href="/things-to-do-in-denver/">Things to do in Denver</a>.'), sid="next"),
         faq(faqs),
         '<section class="block wrap">' + sources_note(
-            "Sources checked Dec 26, 2026: Denver Solid Waste / denvergov.org (trash, parking permits, snow rules, Snow Angels), Colorado DMV (dmv.colorado.gov), Colorado Secretary of State voter FAQ, Denver Public Library card policy amended Oct 16, 2025, and rtd-denver.com fares. Flagged in the cards: utility start-service steps for Xcel Energy and Denver Water come from secondary guides citing official pages and still need verification on the official pages; trash cart dollar fees ($9/$13/$21) are 2023 pricing from a Nov 2022 audit and are labeled stale rather than current. The compost holiday pause was a time-sensitive note checked Dec 26, 2026. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
+            "Sources: Denver Solid Waste / denvergov.org (trash, parking permits, snow rules, Snow Angels), Colorado DMV (dmv.colorado.gov), Colorado Secretary of State voter FAQ, Denver Public Library card policy amended Oct 16, 2025, and rtd-denver.com fares. Flagged in the cards: utility start-service steps for Xcel Energy and Denver Water come from secondary guides citing official pages and still need verification on the official pages; trash cart dollar fees ($9/$13/$21) are 2023 pricing from a Nov 2022 audit and are labeled stale rather than current. The compost holiday pause was a time-sensitive note. Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
         CTA,
     ])
     preclean("new-resident-101")
     build("new-resident-101", main,
-          "New Resident 101 Denver, checked Dec 26, 2026: Xcel and Denver Water setup (flagged for official verification), trash/recycling/compost with stale 2023 fees labeled, Colorado driver license in 30 days and vehicle in 90, voting, free DPL card, parking permits, and snow rules.",
+          "New Resident 101 Denver: Xcel and Denver Water setup (flagged for official verification), trash/recycling/compost with stale 2023 fees labeled, Colorado driver license in 30 days and vehicle in 90, voting, free DPL card, parking permits, and snow rules.",
           title="New Resident 101 Denver — Utilities, Trash, DMV, Voting, Parking & Snow | Hello Denver",
           jsonld=faq_jsonld(faqs))
 
@@ -319,7 +319,7 @@ def new_resident():
 def seniors():
     who = cards([
         ("Denver Office on Aging", "Denver Human Rights & Community Partnerships (Aging & Financial Wellbeing)",
-         "The city's own aging office, working with the Denver Commission on Aging. Its Aging Well page listed free monthly workshops for older adults on health, housing, financial help, and wellness, with interpretation and transportation on request — and no workshops currently scheduled when we checked Dec 26, 2026. Contact shown: Susana Ramirez, aging@denvergov.org. (A phone number appeared in search snippets with ambiguous formatting, so we are not printing it until verified.)"),
+         "The city's own aging office, working with the Denver Commission on Aging. Its Aging Well page listed free monthly workshops for older adults on health, housing, financial help, and wellness, with interpretation and transportation on request — and no workshops currently scheduled. Contact shown: Susana Ramirez, aging@denvergov.org. (A phone number appeared in search snippets with ambiguous formatting, so we are not printing it until verified.)"),
         ("Department of Housing Stability (HOST) — a different office", "City of Denver",
          "HOST is separate from the Office on Aging: it handles housing and homelessness services, rent and utility help, eviction and foreclosure help, affordable housing, and a pointer to property-tax relief. If the problem is keeping the home, HOST is the door; if it is aging programs and workshops, that is the Office on Aging."),
         ("DRCOG Area Agency on Aging", "Regional · 303-480-6700",
@@ -355,7 +355,7 @@ def seniors():
     ]
     main = "\n".join([
         hero("Guide · Denver for seniors", ["Denver for", "seniors"],
-             "The right doors, named correctly: Denver Office on Aging vs HOST vs DRCOG, RTD senior and Access-a-Ride fares, free rec centers at 60+ through MY Denver PRIME, and the senior property-tax exemption with its fine print. Checked Dec 26, 2026.",
+             "The right doors, named correctly: Denver Office on Aging vs HOST vs DRCOG, RTD senior and Access-a-Ride fares, free rec centers at 60+ through MY Denver PRIME, and the senior property-tax exemption with its fine print.",
              ["DRCOG 303-480-6700", "RTD Day Pass $2.70 at 65+", "Free rec centers 60+", "Homestead exemption by Jul 15"]),
         section("01", "Who does what — three different doors",
                 "These names get confused constantly. They are three separate organizations with three separate jobs.", who),
@@ -369,12 +369,12 @@ def seniors():
                      'No business is endorsed by the research behind this page.') + BROKER, sid="downsizing"),
         faq(faqs),
         '<section class="block wrap">' + sources_note(
-            "Sources checked Dec 26, 2026: denvergov.org (Office on Aging / Aging Well, HOST resident resources, MY Denver PRIME), drcog.org Area Agency on Aging, rtd-denver.com (fares, Access-a-Ride, LiVE), Colorado Division of Property Taxation (dpt.colorado.gov), and denverlibrary.org. Flagged in the cards: the Aging Well contact phone (ambiguous formatting in snippets, withheld), the temporary 2025–2026 Qualified Senior Primary Residence Classification and its conflicting Mar 15 / Mar 16, 2026 deadline snippets, Denver's Property Tax Relief Program dates/eligibility (needs current HOST verification), and library passes/programs (verify the current program; no senior-specific program list was fully researched). Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
+            "Sources: denvergov.org (Office on Aging / Aging Well, HOST resident resources, MY Denver PRIME), drcog.org Area Agency on Aging, rtd-denver.com (fares, Access-a-Ride, LiVE), Colorado Division of Property Taxation (dpt.colorado.gov), and denverlibrary.org. Flagged in the cards: the Aging Well contact phone (ambiguous formatting in snippets, withheld), the temporary 2025–2026 Qualified Senior Primary Residence Classification and its conflicting Mar 15 / Mar 16, 2026 deadline snippets, Denver's Property Tax Relief Program dates/eligibility (needs current HOST verification), and library passes/programs (verify the current program; no senior-specific program list was fully researched). Full source log: research/day4/batch-d-sources.csv in the preview repo.") + "</section>",
         CTA,
     ])
     preclean("denver-for-seniors")
     build("denver-for-seniors", main,
-          "Denver for seniors, checked Dec 26, 2026: Denver Office on Aging vs HOST vs DRCOG Area Agency on Aging (303-480-6700), RTD senior fares, Access-a-Ride, LiVE, free MY Denver PRIME rec centers at 60+, and the Colorado senior homestead exemption.",
+          "Denver for seniors: Denver Office on Aging vs HOST vs DRCOG Area Agency on Aging (303-480-6700), RTD senior fares, Access-a-Ride, LiVE, free MY Denver PRIME rec centers at 60+, and the Colorado senior homestead exemption.",
           title="Denver for Seniors — Office on Aging, DRCOG, RTD Discounts & Free Rec Centers | Hello Denver",
           jsonld=faq_jsonld(faqs))
 

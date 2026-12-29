@@ -381,7 +381,6 @@
           <div class="hero-meta">
             <span class="dateline">Denver, Colorado</span>
             <span class="edition">Weekend of Jan 2, 2027–Jan 3, 2027</span>
-            <span class="edition">Checked Dec 26, 2026</span>
           </div>
           <h1>
             <span class="row">Things to do</span>
@@ -421,7 +420,7 @@
 <li class="rank-card"><div class="rank-body">
               <div class="rank-name">McGregor Skate — McGregor Square</div>
               <div class="rank-addr">Sat Jan 2, 11 a.m.–9 p.m. · Sun Jan 3, 12–6 p.m. · 1901 Wazee Street, LoDo</div>
-              <p class="rank-note">Open through Jan 31, 2027. Saturday Jan 2 is Pajamas on Ice theme night. Pricing flag: sources checked Dec 26, 2026 disagree — $15–$16 adult rental + admission, $6–$7 admission only, senior 65+ free. Confirm at booking on mcgregorsquare.com; reservations encouraged.</p>
+              <p class="rank-note">Open through Jan 31, 2027. Saturday Jan 2 is Pajamas on Ice theme night. Pricing flag: sources disagree — $15–$16 adult rental + admission, $6–$7 admission only, senior 65+ free. Confirm at booking on mcgregorsquare.com; reservations encouraged.</p>
             </div></li>
 </ol>
       </section>
@@ -448,12 +447,12 @@
 <li class="rank-card"><div class="rank-body">
               <div class="rank-name">Denver Nuggets vs New York Knicks — Ball Arena</div>
               <div class="rank-addr">Sat Jan 2, 3 p.m. MT · 1000 Chopper Circle</div>
-              <p class="rank-note">Saturday matinee. Time and venue from Ball Arena / Ticketmaster listings checked Dec 26, 2026; we are not listing a price, since prices found were resale.</p>
+              <p class="rank-note">Saturday matinee. Time and venue from Ball Arena / Ticketmaster listings; we are not listing a price, since prices found were resale.</p>
             </div></li>
 <li class="rank-card"><div class="rank-body">
               <div class="rank-name">Denver Nuggets vs Detroit Pistons — Ball Arena</div>
               <div class="rank-addr">Sun Jan 3, 3 p.m. MT · 1000 Chopper Circle</div>
-              <p class="rank-note">Sunday matinee, back-to-back home weekend. Time and venue from Ball Arena / Ticketmaster listings checked Dec 26, 2026; no price listed for the same resale reason.</p>
+              <p class="rank-note">Sunday matinee, back-to-back home weekend. Time and venue from Ball Arena / Ticketmaster listings; no price listed for the same resale reason.</p>
             </div></li>
 </ol>
       </section>
@@ -487,7 +486,7 @@
       </section>
 <section class="block wrap"><div class="full-method" id="sources">
           <h3>Sources</h3>
-          <p>Every listing verified for Jan 2 to Jan 3, 2027 and checked Dec 26, 2026. Treat this page as expired after Jan 3, 2027. Price disagreements are flagged on the cards. These things change, ya know.</p>
+          <p>Every listing verified for Jan 2 to Jan 3, 2027. Treat this page as expired after Jan 3, 2027. Price disagreements are flagged on the cards. These things change, ya know.</p>
         </div></section>
 <div class="wrap"><div class="hub-back">More Denver guides: <a href="/things-to-do-in-denver/">Things to do</a> · <a href="/best-day-trips/">Best day trips</a> · <a href="/best-hikes/">Best hikes</a> · <a href="/parks-trails/">Parks & trails</a> · <a href="/farmers-markets/">Farmers markets</a></div></div>
 <div class="wrap">
@@ -514,7 +513,7 @@
 </footer>
 
 <script>
-(function(){
+(function{
   var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
   var events = Array.prototype.slice.call(document.querySelectorAll('.event'));
   var note = document.getElementById('filter-note');
@@ -532,15 +531,15 @@
       ev.hidden = !show;
       if(show) visible++;
     });
-    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === filter ? 'true' : 'false'); });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === filter ? 'true': 'false'); });
     if(note){
-      note.textContent = (labels[filter] || labels.all) + (filter !== 'all' ? ' (' + visible + ' shown)' : '');
+      note.textContent = (labels[filter] || labels.all) + (filter !== 'all' ? ' (' + visible + ' shown)': '');
     }
   }
   chips.forEach(function(chip){
-    chip.addEventListener('click', function(){ apply(chip.getAttribute('data-filter')); });
+    chip.addEventListener('click', function{ apply(chip.getAttribute('data-filter')); });
   });
-})();
+});
 </script>
 <script src="/assets/outbound-tracking.js?v=20261222" defer></script></body>
 </html>

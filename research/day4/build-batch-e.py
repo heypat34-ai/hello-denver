@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Hello Denver Day 4 Batch E: real-estate pages. Facts only from
-research/day4/batch-e-realestate.md + batch-e-sources.csv (checked Dec 26, 2026).
+research/day4/batch-e-realestate.md + batch-e-sources.csv.
 Scope labels on every figure; secondary DMAR figures attributed; estimates labeled."""
 import sys
 from pathlib import Path
@@ -50,7 +50,7 @@ page(
  ["Denver", "real estate", "plainly explained"],
  "The November 2026 numbers, what selling actually costs, how long it takes, property taxes, and downsizing — every figure labeled by whether it covers the City of Denver or the wider metro, and dated.",
  ["Metro median $560,000 · Nov 2026", "City median $575,000 · Redfin, Nov 2026", "No Denver transfer tax", "Checked Dec 26, 2026"],
- [section("01", "Start with the numbers", "Latest complete month checked Dec 26, 2026: November 2026. “Denver” means different geographies in different reports, so each figure on these pages says which one it is.",
+ [section("01", "Start with the numbers", "Latest complete month: November 2026. “Denver” means different geographies in different reports, so each figure on these pages says which one it is.",
    cards([
      ("Denver housing market", "Nov 2026 · DMAR metro + City of Denver figures",
       "The 11-county Denver metro median close price was <strong>$560,000 in Nov 2026</strong>, down 3.45% from a year earlier (DMAR, released Dec 3, 2026). Redfin put the <strong>City of Denver</strong> median at <strong>$575,000</strong> in Nov 2026. Why those differ, and what Zillow’s $509,559 city value index actually measures: <a href=\"/denver-housing-market/\">Denver housing market, Nov 2026</a>."),
@@ -79,7 +79,7 @@ page(
  [("Is the $560,000 median the City of Denver or the metro?",
    "The metro. $560,000 is the Nov 2026 median close price for DMAR’s 11-county Denver metro (detached and attached homes together), released Dec 3, 2026. Redfin’s City of Denver median for Nov 2026 was $575,000. Different geography, different number — we label which is which everywhere."),
   ("How current are these pages?",
-   "Checked Dec 26, 2026. November 2026 is the latest complete month in the sources used. We update the market page when DMAR publishes its next monthly report."),
+   " November 2026 is the latest complete month in the sources used. We update the market page when DMAR publishes its next monthly report."),
   ("Does Denver have a transfer tax?",
    "No. Colorado has no state transfer tax and Denver has no local transfer tax. There is a small state documentary fee — $0.01 per $100 of price over $500, which is $56 on a $560,000 sale — plus a $43 Denver recording fee per document.")],
  "Market figures: DMAR Market Trends Report, Nov 2026 (released Dec 3, 2026), 11-county Denver metro; Redfin City of Denver median, Nov 2026; Zillow ZHVI typical home value, City of Denver, Nov 2026 (a value index, not a sale price). Documentary fee and recording fee as detailed on the cost-to-sell page. Full source log: research/day4/batch-e-sources.csv in our working files.",
@@ -133,7 +133,7 @@ page(
  [("What is the median home price in Denver right now?",
    "It depends which Denver you mean. For the 11-county metro, DMAR’s median close price was $560,000 in Nov 2026. For the City of Denver only, Redfin’s median was $575,000 in Nov 2026. Zillow’s $509,559 city figure is a typical home value index, not a sale price."),
   ("Are Denver home prices falling?",
-   "In the sources checked Dec 26, 2026, yes on a year-over-year basis: DMAR metro median down 3.45% in Nov 2026, REcolorado metro down 4%, Colorado Association of REALTORS 7-county median down 2.8%, and Zillow city ZHVI down 2.6%. Those are different geographies and measures that happen to agree on direction."),
+   "In the sources, yes on a year-over-year basis: DMAR metro median down 3.45% in Nov 2026, REcolorado metro down 4%, Colorado Association of REALTORS 7-county median down 2.8%, and Zillow city ZHVI down 2.6%. Those are different geographies and measures that happen to agree on direction."),
   ("When will this page be updated?",
    "When DMAR publishes its next monthly Market Trends Report. November 2026, released Dec 3, 2026, was the latest complete month as of Dec 26, 2026.")],
  "DMAR Market Trends Report, Nov 2026 (released Dec 3, 2026) for 11-county metro closed sales; DMAR Oct 2026 report (released Nov 4, 2026) for concessions; Redfin City of Denver median and days to pending, Nov 2026; Zillow ZHVI City of Denver (updated Nov 30, 2026) and metro ZHVI, Nov 2026; Realtor.com Denver-Aurora-Centennial metro list-price data, Nov 2026 (published Dec 4, 2026); REcolorado and Colorado Association of REALTORS cross-checks as noted. Median days, months of inventory, and close-to-list are secondary reporting of DMAR’s full report and are labeled as such. Conflicting secondary City of Denver closed-sale medians were found and are not published here because neither could be verified against a primary source.",
@@ -239,7 +239,7 @@ page(
    "No. Since Aug 17, 2024, buyer-broker compensation is negotiated separately and stated in the buyer’s written agreement. A seller may offer some, none, or decide offer by offer. Many Denver sellers still offer roughly 2–2.7% toward the buyer’s broker, per secondary reporting — that is a choice, not a requirement."),
   ("Is commission fixed in Colorado?",
    "No. There is no fixed or legally required rate, and no official Denver average. Survey averages (for example 5.46% total in Clever’s Aug 2026 survey of 434 agents) describe what others reported, not what you must pay.")],
- "Compensation: Clever Real Estate survey, Aug 2026 (published Oct 1, 2026); Paperless Pipeline closed-sale sample, Oct 2026; Redfin buyer-side average, Q3 2025 — all survey/sample figures, labeled, none Denver-specific closed data. Title/closing: Colorado Division of Insurance range. Documentary fee C.R.S. 39-13-102 and Denver recording fee, checked Oct 13, 2026. Concessions: DMAR Oct 2026 (11-county metro), latest published as of Dec 26, 2026. Prep, staging, HOA, and all-in ranges: secondary Denver guides, 2026, presented as estimates.",
+ "Compensation: Clever Real Estate survey, Aug 2026 (published Oct 1, 2026); Paperless Pipeline closed-sale sample, Oct 2026; Redfin buyer-side average, Q3 2025 — all survey/sample figures, labeled, none Denver-specific closed data. Title/closing: Colorado Division of Insurance range. Documentary fee C.R.S. 39-13-102 and Denver recording fee. Concessions: DMAR Oct 2026 (11-county metro), latest published as of Dec 26, 2026. Prep, staging, HOA, and all-in ranges: secondary Denver guides, 2026, presented as estimates.",
  "Cost to sell a house in Denver, with estimates labeled: negotiable compensation (5.46% survey average), title, $56 documentary fee, proration, prep, concessions, and a $560,000 worked example.",
  "Cost to Sell a House in Denver — Estimates & Worked Example | Hello Denver")
 
@@ -318,7 +318,7 @@ page(
    "Not automatically. The Nov 2026 metro attached median ($350,000, DMAR) is well below the detached median ($615,000), but HOA dues, insurance, and financing terms vary by building and can narrow the monthly gap. Run the full monthly math for the specific building."),
   ("Where do I start?",
    "With the destination and a floor plan, then sorting against it — months ahead if you can. The sale itself follows the normal Denver timeline; sorting is usually what takes longest.")],
- "Price gap: DMAR Nov 2026, 11-county metro medians (released Dec 3, 2026). Senior homestead exemption and Qualified Senior Primary Residence classification: Colorado Division of Property Taxation, checked Dec 26, 2026; dollar worth is an estimate at tax year 2025 Denver rates/levy. Senior move managers: NASMM. No Denver rent figure is used on this page because none was sourced with a date in this research batch. No firm named or linked here is a Hello Denver partner.",
+ "Price gap: DMAR Nov 2026, 11-county metro medians (released Dec 3, 2026). Senior homestead exemption and Qualified Senior Primary Residence classification: Colorado Division of Property Taxation; dollar worth is an estimate at tax year 2025 Denver rates/levy. Senior move managers: NASMM. No Denver rent figure is used on this page because none was sourced with a date in this research batch. No firm named or linked here is a Hello Denver partner.",
  "Downsizing in Denver: buy smaller (metro attached median $350,000, Nov 2026), rent, or age in place — plus the senior homestead exemption consequence of moving.",
  "Downsizing in Denver — Options, Exemption & Move Help | Hello Denver")
 
@@ -333,7 +333,7 @@ page(
      ("The formula", "Three numbers, multiplied",
       "<strong>Actual (market) value × residential assessment rate = assessed value; assessed value × mill levy = tax.</strong> One mill is $1 of tax per $1,000 of assessed value."),
      ("Mill levy", "Tax year 2025, the most recent finalized · City and County of Denver",
-      "The combined general levy for tax year 2025 is <strong>79.602 mills</strong>: Denver Public Schools 52.274 mills, and city/other non-school 27.328 mills (including Urban Drainage at 1.000). Metro district and special district levies add on top at some addresses, so two homes at the same value can owe different amounts. The tax year 2026 levy, for bills paid in 2027, was not finalized in sources checked Dec 26, 2026."),
+      "The combined general levy for tax year 2025 is <strong>79.602 mills</strong>: Denver Public Schools 52.274 mills, and city/other non-school 27.328 mills (including Urban Drainage at 1.000). Metro district and special district levies add on top at some addresses, so two homes at the same value can owe different amounts. The tax year 2026 levy, for bills paid in 2027, was not finalized in sources."),
      ("Assessment rates", "Colorado residential · two rates since 2025",
       "Tax year <strong>2025</strong> (bill paid in 2026): <strong>7.05%</strong> for school levies and <strong>6.25%</strong> for local-government levies. Tax year <strong>2026</strong> (bill paid in 2027): 7.05% for schools; 6.8% for local government, applied after reducing actual value by 10% of the first $700,000 (a maximum $70,000 reduction), per the Colorado Division of Property Taxation."),
      ("Reappraisal cycle and due dates", "Every two years, odd-numbered years",
@@ -344,7 +344,7 @@ page(
      ("Tax year 2025 bill (paid in 2026)", "Estimate · baseline 79.602-mill levy",
       "School: $560,000 × 7.05% = $39,480 assessed, × 52.274 mills ÷ 1,000 = <strong>$2,064</strong>. Non-school: $560,000 × 6.25% = $35,000 assessed, × 27.328 mills ÷ 1,000 = <strong>$956</strong>. <strong>Total about $3,020 a year</strong> — roughly $252 a month in escrow, and about <strong>0.54% of actual value</strong>. That 0.54% is arithmetic on the stated inputs, not an official rate."),
      ("Tax year 2026, same levy held constant", "Illustration only · the 2026 levy will differ",
-      "Holding the 2025 levy constant just to show the rate change: non-school becomes ($560,000 − $56,000) × 6.8% = $34,272 assessed, × 27.328 ÷ 1,000 = <strong>$937</strong>; school stays $2,064; total about <strong>$3,000</strong>. The actual tax year 2026 levy had not been finalized in sources checked Dec 26, 2026, so do not budget from this illustration."),
+      "Holding the 2025 levy constant just to show the rate change: non-school becomes ($560,000 − $56,000) × 6.8% = $34,272 assessed, × 27.328 ÷ 1,000 = <strong>$937</strong>; school stays $2,064; total about <strong>$3,000</strong>. The actual tax year 2026 levy had not been finalized in sources, so do not budget from this illustration."),
    ]), sid="example"),
   section("03", "Senior homestead exemption", "Worth real money, with a 10-year string attached.",
    cards([
@@ -364,7 +364,7 @@ page(
    "Colorado reappraises every two years in odd-numbered years, based on a two-year sales window. Tax year 2025 values use sales from Jul 1, 2022 to Jun 30, 2024 and carry through tax year 2026; the next reappraisal is 2027."),
   ("When do I apply for the senior homestead exemption?",
    "By Jul 15 with the county assessor (late through Aug 15 without appeal rights), once you are 65 or older on Jan 1 and have owned and occupied the home as your primary residence for 10 consecutive years. Once approved, you do not reapply each year.")],
- "Denver Treasury and Assessor (denvergov.org) and Colorado Division of Property Taxation (dpt.colorado.gov), checked Dec 26, 2026: formula, tax year 2025 levy of 79.602 mills from the sample tax statement, assessment rates for tax years 2025–2026, reappraisal cycle, senior homestead exemption, and the temporary Qualified Senior Primary Residence classification. Worked examples are estimates on the stated inputs. The tax year 2026 Denver mill levy was not finalized in sources checked, and no figure for it is published here.",
+ "Denver Treasury and Assessor (denvergov.org) and Colorado Division of Property Taxation (dpt.colorado.gov): formula, tax year 2025 levy of 79.602 mills from the sample tax statement, assessment rates for tax years 2025–2026, reappraisal cycle, senior homestead exemption, and the temporary Qualified Senior Primary Residence classification. Worked examples are estimates on the stated inputs. The tax year 2026 Denver mill levy was not finalized in sources checked, and no figure for it is published here.",
  "Denver property taxes explained: 79.602-mill levy (tax year 2025), assessment rates, a $560,000 worked example at about $3,020 a year, and the senior homestead exemption.",
  "Denver Property Taxes — Levy, Rates, Senior Exemption | Hello Denver")
 

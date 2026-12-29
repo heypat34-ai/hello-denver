@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build guide/hello-denver-guide.pdf from verified Hello Denver guide content.
-Content compiled Dec 26, 2026 from repo guides (food ratings checked Dec 25, 2026;
+Content compiled Dec 26, 2026 from repo guides (food ratings;
 neighborhoods/things/directory Dec 26, 2026; oldest legends verified Dec 26, 2026).
 Run: python3 guide/build_guide.py  (needs reportlab)
 """
@@ -73,8 +73,8 @@ story += [Spacer(1, 1.2*inch),
           Spacer(1, 0.3*inch),
           Paragraph('Free guide · Compiled Dec 26, 2026 · hellodenver.co', card_a),
           Paragraph('Food rankings are review-count-weighted composites of Google, Yelp, and TripAdvisor '
-                    'ratings checked Dec 25, 2026, Denver city-proper, one location per business. '
-                    'Neighborhoods, things to do, and directory counts checked Dec 26, 2026. '
+                    'ratings, Denver city-proper, one location per business. '
+                    'Neighborhoods, things to do, and directory counts. '
                     'Restaurant legends verified still open Dec 26, 2026. Prices, hours, and ratings '
                     'move, so check before you go. Full guides with scores and sources live at hellodenver.co/guides/.', small),
           PageBreak()]
@@ -87,7 +87,7 @@ story += section('Best restaurants in Denver',
      ('Wildflower', '3638 Navajo St · LoHi', 'Seasonal, plant-forward shared plates at Gravity Haus; Michelin-recommended. Composite 4.673.'),
      ('Beckon', '2843 Larimer St · RiNo', 'Michelin-starred tasting-menu restaurant. Composite 4.643.'),
      ('Tavernetta', '1889 16th St · Union Station', 'Regional Italian from Frasca Hospitality Group; Michelin Bib Gourmand. Composite 4.568.')],
-    'Source: hellodenver.co/best-restaurants/, ratings checked Dec 25, 2026. Full Top 10 on the site.')
+    'Source: hellodenver.co/best-restaurants/, ratings. Full Top 10 on the site.')
 story += [PageBreak()]
 
 story += section('Best pizza in Denver',
@@ -97,7 +97,7 @@ story += section('Best pizza in Denver',
      ('Hops &amp; Pie', '3920 Tennyson St', 'NY and Detroit-style sourdough pies with a craft-beer bar.'),
      ('Joy Hill', '1229 S Broadway', 'Wood-fired, naturally leavened sourdough, neo-Neapolitan.'),
      ('Kaos Pizzeria', '1439 S Pearl St', 'Wood-fired, Naples artisan-style.')],
-    'Source: hellodenver.co/best-pizza/, ratings checked Dec 25, 2026.')
+    'Source: hellodenver.co/best-pizza/, ratings.')
 story += [Spacer(1, 0.15*inch)]
 story += section('Best coffee in Denver',
     'Roasters first. Denver takes coffee seriously, and most of the top of this list roasts its own.',
@@ -106,7 +106,7 @@ story += section('Best coffee in Denver',
      ('Corvus Coffee Roasters', '1740 S Broadway', 'South Broadway roastery and cafe.'),
      ('Blue Sparrow Coffee', '3070 Blake St · RiNo', 'RiNo cafe from a local roaster.'),
      ('Huckleberry Roasters', '4301 Pecos St', 'Denver roaster and cafe in Sunnyside.')],
-    'Source: hellodenver.co/best-coffee/, ratings checked Dec 25, 2026.')
+    'Source: hellodenver.co/best-coffee/, ratings.')
 
 
 story += section('Best breakfast in Denver',
@@ -116,7 +116,7 @@ story += section('Best breakfast in Denver',
      ('The Universal', '2911 W 38th Ave · Sunnyside', 'Known for cornbread rancheros and custard toast.'),
      ('Sassafras American Eatery', '3927 W 32nd Ave · Highlands', 'Southern-style brunch in a historic home.'),
      ('Denver Biscuit Company', '3237 E Colfax Ave', 'Mile-high biscuit sandwiches and biscuits and gravy.')],
-    'Source: hellodenver.co/best-breakfast/, ratings checked Dec 25, 2026.')
+    'Source: hellodenver.co/best-breakfast/, ratings.')
 story += [Spacer(1, 0.15*inch)]
 story += section('Tacos, Mexican, and burgers',
     'The top pick from each of three more composite guides. Full Top 10s, and the honest fine print on each score, live on the site.',
@@ -126,7 +126,7 @@ story += section('Tacos, Mexican, and burgers',
      ('Ni Tuyo, best Mexican #3', '730 S University Blvd', 'Near Wash Park, known for molcajetes and a deep mezcal and tequila list.'),
      ('Gaia Masala &amp; Burger, best burgers #1', '609 N Grant St · Capitol Hill', 'Indian-fusion tikka masala burgers. Honest note: its score covers the whole fusion menu, not burgers only. Composite 4.893.'),
      ('Atomic Cowboy, best burgers #2', '3237 E Colfax Ave', 'East Colfax bar housing Denver Biscuit Co. and Fat Sully\'s; smash burgers praised in reviews.')],
-    'Sources: hellodenver.co/best-tacos/, /best-mexican-food/, /best-burgers/, ratings checked Dec 25, 2026.')
+    'Sources: hellodenver.co/best-tacos/, /best-mexican-food/, /best-burgers/, ratings.')
 story += [Spacer(1, 0.15*inch)]
 story += section('Neighborhoods worth knowing',
     'Ten neighborhoods, ten different lives. This is the short version; the full guide compares prices, character, and who each one suits.',
@@ -136,7 +136,7 @@ story += section('Neighborhoods worth knowing',
      ('RiNo (River North)', 'Art, food, nightlife', 'Former warehouse district along Larimer and Brighton: lofts, murals, breweries, restaurants.'),
      ('Capitol Hill', 'Urban living, lower entry price', 'Dense, historic, condo-heavy, near Cheesman Park and downtown. Walkability over space.'),
      ('Park Hill', 'Space, trees, history', 'Mature trees and larger lots near City Park, the Zoo, and the Museum of Nature &amp; Science.')],
-    'Source: hellodenver.co/best-neighborhoods/, checked Dec 26, 2026. Unranked shortlist, medians labeled on the site.')
+    'Source: hellodenver.co/best-neighborhoods/. Unranked shortlist, medians labeled on the site.')
 
 
 story += section('Things to do in Denver',
@@ -147,7 +147,7 @@ story += section('Things to do in Denver',
      ('Denver Botanic Gardens, York Street', '1007 York St', 'Timed entry, reserve in advance. Adults $16.25 at last check.'),
      ('Molly Brown House Museum', '1340 Pennsylvania St · Capitol Hill', 'Victorian home built in 1889 telling Margaret "Molly" Brown\'s story.'),
      ('Downtown Aquarium Denver', '700 Water St', 'Exhibits daily, restaurant opens at 11 a.m.')],
-    'Source: hellodenver.co/things-to-do-in-denver/, checked Dec 26, 2026. Hours and prices change; confirm before going.')
+    'Source: hellodenver.co/things-to-do-in-denver/. Hours and prices change; confirm before going.')
 story += [Spacer(1, 0.15*inch)]
 story += section('Restaurant legends, oldest first',
     'Denver-area spots with roots before 1975, verified still open Dec 26, 2026. Suburbs labeled honestly. '
@@ -184,7 +184,7 @@ t.setStyle(TableStyle([('BOX', (0,0), (-1,-1), 0.75, BRICK),
                        ('TOPPADDING', (0,0), (-1,-1), 7), ('BOTTOMPADDING', (0,0), (-1,-1), 7),
                        ('LEFTPADDING', (0,0), (-1,-1), 9)]))
 story += [t, Spacer(1, 8),
-          Paragraph('Counts checked Dec 26, 2026. Do your own due diligence before hiring; the directory says how each pro was checked.', small),
+          Paragraph('Counts. Do your own due diligence before hiring; the directory says how each pro was checked.', small),
           Spacer(1, 0.2*inch),
           Paragraph('One email a month', h2),
           Paragraph('That is the deal: this guide, plus one free email a month with Denver events, new spots, '
@@ -195,7 +195,7 @@ story += [t, Spacer(1, 8),
           Spacer(1, 0.15*inch),
           HRFlowable(width='100%', color=BRICK, thickness=1.2),
           Paragraph('Hello Denver is part of Hello Directories. Guide compiled Dec 26, 2026 from hellodenver.co guides; '
-                    'ratings checked Dec 25, 2026, other details Dec 26, 2026. Found something closed or changed? '
+                    'ratings, other details Dec 26, 2026. Found something closed or changed? '
                     'Email hello@hellodenver.co and we will fix it.', small)]
 
 doc = SimpleDocTemplate(OUT, pagesize=LETTER, leftMargin=0.75*inch, rightMargin=0.75*inch,

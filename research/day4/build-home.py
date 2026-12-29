@@ -27,7 +27,7 @@ h = sub(r'<section id="top-stories">.*?</section>', """<section id="top-stories"
     <div class="tldr-head"><h3>TL;DR</h3><span class="tldr-note">Too long; didn't read</span></div>
     <ul>
       <li>Post-Christmas weekend, sorted: Zoo Lights, Blossoms of Light, the Mile High Tree, and the Nutcracker all run Sat Dec 26 – Sun Dec 27, 2026.</li>
-      <li>Sunny and mild for late December: 46&deg; Saturday, 53&deg; Sunday (weather.com, checked Dec 26, 2026).</li>
+      <li>Sunny and mild for late December: 46&deg; Saturday, 53&deg; Sunday (weather.com).</li>
       <li>Denver home prices cooled in Nov 2026: metro median $560,000, down 3.45% from a year ago (DMAR).</li>
       <li>Nuggets host the Pacers Sunday, Dec 27 at 6:00 PM MT.</li>
     </ul>
@@ -59,7 +59,7 @@ h = sub(r'<section>\n  <div class="sec-head"><span class="sec-num">No\. 02</span
     <div class="day warm"><div class="dow">Thu</div><div class="hi">59&deg;</div><div class="lo">Low 37&deg;</div><div class="cond">Mostly cloudy</div></div>
     <div class="day warm"><div class="dow">Fri</div><div class="hi">58&deg;</div><div class="lo">Low 37&deg;</div><div class="cond">Mostly sunny</div></div>
   </div>
-  <p class="fineprint">Saturday sunset 4:41 PM. Warmest day: Thursday, Dec 31 at 59&deg;. Forecast: weather.com, checked Dec 26, 2026 — refresh before relying on it.</p>
+  <p class="fineprint">Saturday sunset 4:41 PM. Warmest day: Thursday, Dec 31 at 59&deg;. Forecast: weather.com — refresh before relying on it.</p>
 </section>""", h, "this week")
 
 h = sub(r'<section>\n  <div class="sec-head"><span class="sec-num">No\. 03</span>.*?</section>', """<section>

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Batch C: best-hikes, best-day-trips, parks-trails, farmers-markets.
-Facts only from batch-c-outdoors.md / batch-c-sources.csv (checked Dec 26, 2026).
+Facts only from batch-c-outdoors.md / batch-c-sources.csv.
 UNVERIFIED items omitted: Belleview Station market (secondary only), Jeffco fees,
 Green Mountain hours/leash, Castlewood/Staunton/Green Mountain exact drives,
 Confluence Park acreage, Ruby Hill features, Central Park market exact location."""
@@ -60,9 +60,9 @@ main += faq([
 main += sources_note("Distances, gains, fees, and closures come from the sources logged in our research file: AllTrails route listings, Jefferson County park and alerts pages, Outdoor Boulder / OSMP figures for Royal Arch, Colorado Parks and Wildlife summaries for Castlewood Canyon and Staunton, and trail guides for St. Mary's and Maxwell Falls. Where sources disagreed (Matthews/Winters, North Table Mountain, Royal Arch, Green Mountain summit), we published a range instead of picking one number. Items we could not verify — Jeffco park fees, Green Mountain hours and leash rule, and exact drive times for Castlewood, Staunton, and Green Mountain — are flagged in the text rather than guessed.")
 main += CTA
 build("best-hikes", main,
-  "Best hikes near Denver: Matthews/Winters, Mount Falcon, Apex, North Table Mountain, Green Mountain, Royal Arch, St. Mary's Lake, Maxwell Falls, Castlewood Canyon and Staunton — distances, gains, passes and closures, checked Dec 26, 2026.",
+  "Best hikes near Denver: Matthews/Winters, Mount Falcon, Apex, North Table Mountain, Green Mountain, Royal Arch, St. Mary's Lake, Maxwell Falls, Castlewood Canyon and Staunton — distances, gains, passes and closures.",
   title="Best Hikes Near Denver, CO — 10 Trails Within About an Hour | Hello Denver",
-  jsonld=itemlist("Best hikes near Denver", "Ten hikes within about an hour of Denver, checked Dec 26, 2026.", [h[0] for h in hikes]))
+  jsonld=itemlist("Best hikes near Denver", "Ten hikes within about an hour of Denver.", [h[0] for h in hikes]))
 
 # ---------------- best-day-trips ----------------
 trips = [
@@ -105,9 +105,9 @@ main += faq([
 main += sources_note("Drive times, hours, and caveats come from the sources logged in our research file, including the National Park Service timed-entry pages (2026 pattern; 2027 not published as of Dec 2026), Garden of the Gods park information, and Denver-area day-trip guides. Where guides disagreed on drive time (Idaho Springs, Fort Collins), we published the range. Red Rocks hours summarize the official redrocksonline.com information — check the official site or the 720-865-2494 recording on event days.")
 main += CTA
 build("best-day-trips", main,
-  "Best day trips from Denver: Golden, Red Rocks, Idaho Springs, Evergreen, Boulder, Georgetown, Garden of the Gods, Fort Collins, Rocky Mountain National Park and Breckenridge — drive times and caveats, checked Dec 26, 2026.",
+  "Best day trips from Denver: Golden, Red Rocks, Idaho Springs, Evergreen, Boulder, Georgetown, Garden of the Gods, Fort Collins, Rocky Mountain National Park and Breckenridge — drive times and caveats.",
   title="Best Day Trips from Denver, CO — Red Rocks, Golden, Boulder & More | Hello Denver",
-  jsonld=itemlist("Best day trips from Denver", "Ten day trips from Denver, checked Dec 26, 2026.", [t[0] for t in trips]))
+  jsonld=itemlist("Best day trips from Denver", "Ten day trips from Denver.", [t[0] for t in trips]))
 
 # ---------------- parks-trails ----------------
 parks = [
@@ -154,9 +154,9 @@ main += faq([
 main += sources_note("Acreages and features come from Denver Parks and Recreation pages, the city's park designation list and master plans, and a May 19, 2026 city document for Sloan's Lake; trail lengths from the Sand Creek Greenway partnership, COTREX and TrailLink summaries, and Denver trail-map analysis. Where we could not verify a fact — Confluence Park's acreage and Ruby Hill Park's features — we said so in the card instead of filling the gap. Cheesman Park construction (fall 2026–winter 2027) is from the city's project page; re-check impacts before you go.")
 main += CTA
 build("parks-trails", main,
-  "Denver parks and trails: City Park, Sloan's Lake, Washington Park, Cheesman, Central Park, Ruby Hill and Confluence Park, plus the Cherry Creek, South Platte, High Line Canal and Sand Creek trails — checked Dec 26, 2026.",
+  "Denver parks and trails: City Park, Sloan's Lake, Washington Park, Cheesman, Central Park, Ruby Hill and Confluence Park, plus the Cherry Creek, South Platte, High Line Canal and Sand Creek trails.",
   title="Denver Parks & Trails — City Park, Sloan's Lake, Cherry Creek Trail & More | Hello Denver",
-  jsonld=itemlist("Denver parks and trails", "Seven Denver parks and four regional trails, checked Dec 26, 2026.", [p[0] for p in parks + trails]))
+  jsonld=itemlist("Denver parks and trails", "Seven Denver parks and four regional trails.", [p[0] for p in parks + trails]))
 
 # ---------------- farmers-markets ----------------
 markets = [
@@ -188,10 +188,10 @@ main += faq([
  ("Which market runs longest into fall?",
   "South Pearl Street, which ran Sundays through Nov 8, 2026 — the latest end date on this list."),
 ])
-main += sources_note("Seasons, days, and locations come from Visit Denver's farmers-market listings, organizer pages (Colorado Fresh Markets, South Pearl Street), and Denver's 2026 market guide for the Union Station status note, all checked Dec 26, 2026. One market from our research — a Sunday market at Belleview Station — is deliberately not listed: it appeared only in a secondary guide and we could not confirm it with the organizer. Central Park's exact location likewise was not verified, so no address is given. Cherry Creek's May 1, 2027 opening is secondary reporting from the organizer's homepage with the 2027 location unconfirmed; every other 2027 date here was unpublished when checked.")
+main += sources_note("Seasons, days, and locations come from Visit Denver's farmers-market listings, organizer pages (Colorado Fresh Markets, South Pearl Street), and Denver's 2026 market guide for the Union Station status note, all. One market from our research — a Sunday market at Belleview Station — is deliberately not listed: it appeared only in a secondary guide and we could not confirm it with the organizer. Central Park's exact location likewise was not verified, so no address is given. Cherry Creek's May 1, 2027 opening is secondary reporting from the organizer's homepage with the 2027 location unconfirmed; every other 2027 date here was unpublished when checked.")
 main += CTA
 build("farmers-markets", main,
-  "Denver farmers markets, honestly seasonal: Cherry Creek, City Park, South Pearl Street, Highlands and Central Park — usual seasons, 2026 dates, and 2027 status checked Dec 26, 2026. All 2026 seasons have ended.",
+  "Denver farmers markets, honestly seasonal: Cherry Creek, City Park, South Pearl Street, Highlands and Central Park — usual seasons, 2026 dates, and 2027 status. All 2026 seasons have ended.",
   title="Denver Farmers Markets — Seasons, Days & 2027 Status | Hello Denver",
-  jsonld=itemlist("Denver farmers markets", "Seasonal Denver farmers markets and 2027 status, checked Dec 26, 2026.", [m[0] for m in markets[:5]]))
+  jsonld=itemlist("Denver farmers markets", "Seasonal Denver farmers markets and 2027 status.", [m[0] for m in markets[:5]]))
 print("done: hikes 10, day-trips 10, parks/trails 11, markets 5 + Union Station status")

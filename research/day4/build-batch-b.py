@@ -2,7 +2,7 @@
 """Hello Denver Day 4, Batch B: best-neighborhoods, best-schools, cherry-creek.
 
 Source of truth: research/day4/batch-b-neighborhoods-schools-cherrycreek.md
-+ batch-b-sources.csv (checked Dec 26, 2026). Only facts from that file are
++ batch-b-sources.csv. Only facts from that file are
 used. Every UNVERIFIED flag is honored: unverified ratings/grades are omitted
 or explicitly labeled not verified, conflicting figures (Northfield Niche
 grade, Cherry Creek Trail length) are not published as settled fact, and
@@ -54,7 +54,7 @@ def clean_jsonld(slug, item_list, faq_pairs, crumb_name):
 # ---------------------------------------------------------------- neighborhoods
 NEIGHBORHOODS = [
     ("Cherry Creek", "Polished, walkable luxury",
-     "Denver's upscale shopping-and-dining neighborhood southeast of downtown. Suits buyers who want lock-and-leave condos or townhomes, or high-end single-family streets near retail: Cherry Creek North is a 16-block open-air district of boutiques, galleries, and restaurants, with the enclosed Cherry Creek Shopping Center across 1st Avenue. Highly walkable in the Cherry Creek North core; RTD service is by bus rather than rail. <strong>Price:</strong> median sale price about $1,649,537 across all home types for the three months ending Sep 2026, up 35.2% year over year, with 42 sales in September and a median 67 days on market (Redfin, checked Oct 13, 2026). <strong>Caveat:</strong> that median blends two markets — entry condos roughly $500,000–$900,000 and detached homes roughly $1.5 million–$4 million+ — so one number misleads, and small sales volume makes it swing. See our <a href=\"/cherry-creek/\">Cherry Creek spotlight</a>."),
+     "Denver's upscale shopping-and-dining neighborhood southeast of downtown. Suits buyers who want lock-and-leave condos or townhomes, or high-end single-family streets near retail: Cherry Creek North is a 16-block open-air district of boutiques, galleries, and restaurants, with the enclosed Cherry Creek Shopping Center across 1st Avenue. Highly walkable in the Cherry Creek North core; RTD service is by bus rather than rail. <strong>Price:</strong> median sale price about $1,649,537 across all home types for the three months ending Sep 2026, up 35.2% year over year, with 42 sales in September and a median 67 days on market (Redfin). <strong>Caveat:</strong> that median blends two markets — entry condos roughly $500,000–$900,000 and detached homes roughly $1.5 million–$4 million+ — so one number misleads, and small sales volume makes it swing. See our <a href=\"/cherry-creek/\">Cherry Creek spotlight</a>."),
     ("Washington Park (Wash Park)", "Classic park-side Denver",
      "Historic bungalows, Denver Squares, and Tudors ringing Washington Park. Suits families and park-first buyers who can pay a premium. Redfin-reported Walk Score 76, Transit Score 58, Bike Score 88 (April–May 2026 data). <strong>Price:</strong> median sale price $1,786,645, all home types, three months ending Oct 2026, down 18.8% year over year (Redfin). <strong>Caveat:</strong> east-side Wash Park and Washington Park West are different price worlds — the Washington Park West median was about $881,000 over the three months through Jul 2026 (Redfin)."),
     ("Highlands / LoHi", "Walkable dining, close to downtown",
@@ -93,7 +93,7 @@ nb_main = (
          ["Cherry Creek", "Washington Park", "Highlands / LoHi", "RiNo", "Capitol Hill",
           "Park Hill", "Central Park"])
     + section("01", "The shortlist — no ranking, on purpose",
-              "There is no single \"best\" Denver neighborhood. Read these as matches for a budget and a lifestyle, in no ranked order. Prices were checked Dec 26, 2026, and each keeps its source, window, and scope because medians swing hard with boundary definitions and the mix of condos versus detached homes that happened to close.",
+              "There is no single \"best\" Denver neighborhood. Read these as matches for a budget and a lifestyle, in no ranked order. Each keeps its source, window, and scope because medians swing hard with boundary definitions and the mix of condos versus detached homes that happened to close.",
               cards(NEIGHBORHOODS))
     + faq(NB_FAQ)
     + '<div class="wrap">' + sources_note(
@@ -102,7 +102,7 @@ nb_main = (
 
 nb_desc = ("Ten Denver neighborhoods as an unranked guided shortlist — Cherry Creek, Washington Park, "
            "Highlands/LoHi, RiNo, Capitol Hill, Park Hill, University Park, Central Park, Baker, and "
-           "Platt Park — with sourced prices, who each suits, and honest caveats. Checked Dec 26, 2026.")
+           "Platt Park — with sourced prices, who each suits, and honest caveats.")
 nb_list = itemlist("Best neighborhoods in Denver — guided shortlist", nb_desc,
                    [n for n, _, _ in NEIGHBORHOODS], schema_type="Place")
 build("best-neighborhoods", nb_main, nb_desc,
@@ -113,47 +113,47 @@ clean_jsonld("best-neighborhoods", nb_list, NB_FAQ, "Best Neighborhoods in Denve
 # ---------------------------------------------------------------- schools
 ELEMENTARY = [
     ("Polaris Elementary", "Grades 1–5 · Five Points · magnet",
-     "<strong>GreatSchools 10/10</strong> (checked Dec 26, 2026). A magnet school solely for highly gifted and talented (HGT) students: enrollment requires a Magnet Eligible designation or formal HGT identification, and there is no kindergarten. Its Niche grade was not verified in this check, so none is published."),
+     "<strong>GreatSchools 10/10</strong>. A magnet school solely for highly gifted and talented (HGT) students: enrollment requires a Magnet Eligible designation or formal HGT identification, and there is no kindergarten. Its Niche grade was not verified in this check, so none is published."),
     ("Park Hill Elementary", "Pre-K–5 · 5050 E 19th Ave",
-     "<strong>Niche A− · GreatSchools 10/10</strong> (via Homes.com's republication, checked Dec 26, 2026). Reading proficiency 77% and math 75% as republished."),
+     "<strong>Niche A− · GreatSchools 10/10</strong> (via Homes.com's republication). Reading proficiency 77% and math 75% as republished."),
     ("Steele Elementary", "K–5 · 320 S Marion Parkway · Wash Park area",
-     "<strong>Niche A−</strong> (via Homes.com's republication, checked Dec 26, 2026); reading proficiency 75% and math 79% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A−</strong> (via Homes.com's republication); reading proficiency 75% and math 79% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
     ("Bromwell Elementary", "Pre-K–5 · 2500 E 4th Ave · Cherry Creek",
-     "<strong>Niche A−</strong> (via Homes.com's republication, checked Dec 26, 2026); reading proficiency 68% and math 60% as republished. Its GreatSchools rating was not verified from a direct source in this check, so none is published."),
+     "<strong>Niche A−</strong> (via Homes.com's republication); reading proficiency 68% and math 60% as republished. Its GreatSchools rating was not verified from a direct source in this check, so none is published."),
     ("Slavens K-8", "K–8 · 3000 S Clayton St",
-     "<strong>Niche A− overall (Academics A)</strong>, checked Dec 26, 2026; state test proficiency 87% reading and 86% math (Colorado 2024–25 testing via Niche). Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A− overall (Academics A)</strong>; state test proficiency 87% reading and 86% math (Colorado 2024–25 testing via Niche). Its GreatSchools rating was not verified in this check, so none is published."),
     ("Willow Elementary", "Pre-K–5 · 8499 Stoll Plz · Central Park",
-     "<strong>Niche A− · GreatSchools 9/10</strong> (via Homes.com's republication, checked Dec 26, 2026). Reading proficiency 65% and math 61% as republished."),
+     "<strong>Niche A− · GreatSchools 9/10</strong> (via Homes.com's republication). Reading proficiency 65% and math 61% as republished."),
 ]
 
 MIDDLE = [
     ("Morey Middle School", "Grades 6–8 · 840 E 14th Ave · Capitol Hill area",
-     "<strong>Niche A · GreatSchools 10/10</strong> (checked Dec 26, 2026). Reading proficiency 86% and math 77% as republished."),
+     "<strong>Niche A · GreatSchools 10/10</strong>. Reading proficiency 86% and math 77% as republished."),
     ("McAuliffe International School", "Grades 6–8 · 2540 Holly St · Park Hill",
-     "<strong>Niche A · GreatSchools 10/10</strong> (via Homes.com's republication, checked Dec 26, 2026); reading proficiency 74% and math 73% as republished. It received a 2020 Exemplary High Performing National Blue Ribbon Award."),
+     "<strong>Niche A · GreatSchools 10/10</strong> (via Homes.com's republication); reading proficiency 74% and math 73% as republished. It received a 2020 Exemplary High Performing National Blue Ribbon Award."),
     ("Denver School of the Arts (middle grades)", "Grades 6–12 · 7111 Montview Blvd · audition admission",
-     "<strong>Niche A</strong> (checked Dec 26, 2026). Admission is by audition into an arts major plus DPS SchoolChoice; it is a choice school with no boundary. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong>. Admission is by audition into an arts major plus DPS SchoolChoice; it is a choice school with no boundary. Its GreatSchools rating was not verified in this check, so none is published."),
     ("Skinner Middle School", "Grades 6–8 · 3435 W 40th Ave · Highlands area",
-     "<strong>Niche A−</strong> (via Homes.com's republication, checked Dec 26, 2026); reading proficiency 64% and math 51% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A−</strong> (via Homes.com's republication); reading proficiency 64% and math 51% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
     ("DSST: Cedar Middle School", "Charter · grades 6–8 · 150 S Pearl St",
      "Rated <strong>A overall by Local School Directory</strong> (a third-party directory using 2025–26 public data; 65% English and 58% math proficiency) — that is that directory's grade, not a Niche or GreatSchools rating. Its Niche grade and GreatSchools rating were not verified in this check, so neither is published."),
     ("Denver Green School Northfield", "Grades 6–8 · Central Park",
-     "<strong>Niche A</strong> as republished by Homes.com (checked Dec 26, 2026). Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong> as republished by Homes.com. Its GreatSchools rating was not verified in this check, so none is published."),
 ]
 
 HIGH = [
     ("East High School", "Grades 9–12 · 1600 City Park Esplanade",
-     "<strong>Niche A</strong> (via Homes.com's republication, checked Dec 26, 2026); average SAT 1240 and graduation rate 96% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong> (via Homes.com's republication); average SAT 1240 and graduation rate 96% as republished. Its GreatSchools rating was not verified in this check, so none is published."),
     ("Northfield High School", "Grades 9–12 · 5500 Central Park Blvd · Central Park · IB",
-     "An International Baccalaureate school. <strong>GreatSchools 9/10</strong> as republished by Homes.com (checked Dec 26, 2026). Its Niche grade is reported inconsistently — A in Homes.com's republication versus A+ in a list using Niche's 2027 rankings — so no Niche grade is published here until that conflict is resolved."),
+     "An International Baccalaureate school. <strong>GreatSchools 9/10</strong> as republished by Homes.com. Its Niche grade is reported inconsistently — A in Homes.com's republication versus A+ in a list using Niche's 2027 rankings — so no Niche grade is published here until that conflict is resolved."),
     ("Denver School of the Arts (high grades)", "Grades 6–12 · 7111 Montview Blvd · audition admission",
-     "<strong>Niche A</strong> (checked Dec 26, 2026); average SAT 1270 and graduation rate 95% as republished. Admission is by audition. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong>; average SAT 1270 and graduation rate 95% as republished. Admission is by audition. Its GreatSchools rating was not verified in this check, so none is published."),
     ("DSST: Conservatory Green High School", "Charter · grades 9–12 · Central Park",
-     "<strong>Niche A overall (Academics A−, Teachers A+)</strong>, checked Dec 26, 2026. Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A overall (Academics A−, Teachers A+)</strong>. Its GreatSchools rating was not verified in this check, so none is published."),
     ("DSST: Cedar High School", "Charter · grades 9–12",
-     "<strong>Niche A</strong> per Stacker's list using Niche's 2027 rankings (checked Dec 26, 2026). Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong> per Stacker's list using Niche's 2027 rankings. Its GreatSchools rating was not verified in this check, so none is published."),
     ("DSST: Montview High School", "Charter · grades 9–12",
-     "<strong>Niche A</strong> per Stacker's list using Niche's 2027 rankings (checked Dec 26, 2026). Its GreatSchools rating was not verified in this check, so none is published."),
+     "<strong>Niche A</strong> per Stacker's list using Niche's 2027 rankings. Its GreatSchools rating was not verified in this check, so none is published."),
 ]
 
 SCHOOL_FAQ = [
@@ -162,7 +162,7 @@ SCHOOL_FAQ = [
     ("Does my Denver address guarantee a specific school?",
      "It guarantees a seat at a Denver Public Schools school, but the form depends on the address: a boundary school assigned to your home, an enrollment zone (a guaranteed spot at one of several schools in the zone), or a choice-only school with no boundary where everyone applies through SchoolChoice. Verify your assignment by exact address and grade in the DPS School Finder before buying or renting for a school."),
     ("How does DPS SchoolChoice work, and when is Round 1?",
-     "SchoolChoice lets families apply to any DPS school in the district, not just their boundary or zone school. For 2027–28, Round 1 opened Dec 1, 2026 at 10 a.m. and closes Jan 19, 2027 at 4 p.m.; applications submitted any time in Round 1 are treated identically, with no early-submission priority (Denver Public Schools, checked Dec 26, 2026)."),
+     "SchoolChoice lets families apply to any DPS school in the district, not just their boundary or zone school. For 2027–28, Round 1 opened Dec 1, 2026 at 10 a.m. and closes Jan 19, 2027 at 4 p.m.; applications submitted any time in Round 1 are treated identically, with no early-submission priority (Denver Public Schools)."),
     ("Why isn't Challenge School on this list?",
      "Challenge School has a Denver mailing address and is frequently ranked among Colorado's top elementary/middle schools, but it belongs to Cherry Creek School District, not Denver Public Schools — so it is excluded from this DPS list."),
 ]
@@ -174,7 +174,7 @@ schools_main = (
          ["Polaris Elementary", "Park Hill Elementary", "Morey Middle School",
           "McAuliffe International", "East High School", "Northfield High School"])
     + section("01", "Elementary schools",
-              "Niche grades and GreatSchools ratings are third-party composites, not official state ratings. Ratings were checked Dec 26, 2026 via Homes.com school pages (which republish Niche grades and GreatSchools ratings), Niche, GreatSchools, or Zillow's GreatSchools display, as noted on each card.",
+              "Niche grades and GreatSchools ratings are third-party composites, not official state ratings. Ratings via Homes.com school pages (which republish Niche grades and GreatSchools ratings), Niche, GreatSchools, or Zillow's GreatSchools display, as noted on each card.",
               cards(ELEMENTARY))
     + section("02", "Middle schools", "", cards(MIDDLE), sid="middle")
     + section("03", "High schools", "", cards(HIGH), sid="high")
@@ -186,12 +186,12 @@ schools_main = (
               sid="enrollment")
     + faq(SCHOOL_FAQ)
     + '<div class="wrap">' + sources_note(
-        "Ratings checked Dec 26, 2026 via Homes.com (republishing Niche grades and GreatSchools ratings), Niche, GreatSchools, and Zillow's GreatSchools display, as labeled per school; DSST: Cedar Middle School's A is from Local School Directory (2025–26 public data), not Niche or GreatSchools. Enrollment and SchoolChoice details are from Denver Public Schools. Where a rating was not verified — including Northfield High School's conflicting Niche grade (A versus A+) — it is omitted rather than guessed. Full source log: research/day4/batch-b-sources.csv in our working files.")
+        "Ratings via Homes.com (republishing Niche grades and GreatSchools ratings), Niche, GreatSchools, and Zillow's GreatSchools display, as labeled per school; DSST: Cedar Middle School's A is from Local School Directory (2025–26 public data), not Niche or GreatSchools. Enrollment and SchoolChoice details are from Denver Public Schools. Where a rating was not verified — including Northfield High School's conflicting Niche grade (A versus A+) — it is omitted rather than guessed. Full source log: research/day4/batch-b-sources.csv in our working files.")
     + "</div>" + CTA)
 
 sc_desc = ("Top-rated Denver Public Schools: six elementary, six middle, and six high schools with "
            "source-labeled Niche grades and GreatSchools ratings, plus how DPS boundary, enrollment-zone, "
-           "and SchoolChoice enrollment works. Checked Dec 26, 2026.")
+           "and SchoolChoice enrollment works.")
 sc_names = [n for n, _, _ in ELEMENTARY + MIDDLE + HIGH]
 sc_list = itemlist("Best schools in Denver (Denver Public Schools)", sc_desc, sc_names,
                    schema_type="School")
@@ -207,11 +207,11 @@ CC_CARDS = [
     ("Cherry Creek Shopping Center", "The enclosed mall, across 1st Avenue",
      "Across 1st Avenue from Cherry Creek North sits the Cherry Creek Shopping Center, the enclosed mall anchored by Nordstrom, Neiman Marcus, and Macy's, with luxury brands such as Louis Vuitton, Tiffany &amp; Co., and Burberry. On scale, treat counts as guide estimates, not official totals: one guide puts Cherry Creek North plus the shopping center at over 400 shops, galleries, and restaurants combined; another counts 300+ in Cherry Creek North alone and 160+ stores in the mall."),
     ("Homes and prices", "Two markets under one median",
-     "Upscale condos and townhomes concentrate near the retail core, with detached single-family homes on residential streets south and east of the core. <strong>Median sale price about $1,649,537, all home types, three months ending Sep 2026</strong>, up 35.2% year over year, with 42 sales in September and a median 67 days on market (Redfin, checked Oct 13, 2026). The 2026 price bands tell the real story: entry-level Cherry Creek North condos roughly $500,000–$900,000, move-up condos/townhomes $900,000–$2 million, and detached single-family $1.5 million–$4 million+ for renovated pre-war homes and new custom builds. Small sales volume means the median swings with the condo/house mix each quarter, and Redfin draws its own Cherry Creek boundary. Compare with the wider <a href=\"/denver-housing-market/\">Denver housing market</a> and our <a href=\"/real-estate/\">Denver real estate section</a>."),
+     "Upscale condos and townhomes concentrate near the retail core, with detached single-family homes on residential streets south and east of the core. <strong>Median sale price about $1,649,537, all home types, three months ending Sep 2026</strong>, up 35.2% year over year, with 42 sales in September and a median 67 days on market (Redfin). The 2026 price bands tell the real story: entry-level Cherry Creek North condos roughly $500,000–$900,000, move-up condos/townhomes $900,000–$2 million, and detached single-family $1.5 million–$4 million+ for renovated pre-war homes and new custom builds. Small sales volume means the median swings with the condo/house mix each quarter, and Redfin draws its own Cherry Creek boundary. Compare with the wider <a href=\"/denver-housing-market/\">Denver housing market</a> and our <a href=\"/real-estate/\">Denver real estate section</a>."),
     ("Cherry Creek Trail", "Paved path along the southern edge",
      "The Cherry Creek Trail is a paved multi-use path following the creek along the neighborhood's southern edge, connecting to Confluence Park downtown (about 3 miles) in one direction and southeast toward Cherry Creek State Park in the other, and it doubles as a bike commute option to downtown. Guides disagree on the trail's total length because they measure different segments, so no single total is stated here. Downtown is about 10–15 minutes by car without traffic; RTD serves the area by bus rather than rail."),
     ("Schools", "Denver Public Schools — verify by address",
-     "The neighborhood is in <strong>Denver Public Schools</strong> — not Cherry Creek School District. Bromwell Elementary (2500 E 4th Ave, Niche A−, checked Dec 26, 2026) sits inside the neighborhood. Middle and high school assignments follow DPS boundaries and enrollment zones and vary by exact address; guides name different schools as relevant, which is exactly why you should <strong>verify by exact address in the DPS School Finder</strong> rather than rely on one promised feeder path. See our <a href=\"/best-schools/\">Denver schools guide</a>."),
+     "The neighborhood is in <strong>Denver Public Schools</strong> — not Cherry Creek School District. Bromwell Elementary (2500 E 4th Ave, Niche A−) sits inside the neighborhood. Middle and high school assignments follow DPS boundaries and enrollment zones and vary by exact address; guides name different schools as relevant, which is exactly why you should <strong>verify by exact address in the DPS School Finder</strong> rather than rely on one promised feeder path. See our <a href=\"/best-schools/\">Denver schools guide</a>."),
     ("The honest caveats", "Price, parking, construction, name confusion",
      "Price first: this is among Denver's most expensive neighborhoods. Expect traffic and parking pressure around the retail core and mall (a general caveat — no sourced traffic count was verified for this guide), ongoing infill construction in Cherry Creek North since 2020 with more in review as of Apr 2026, and the three-way name confusion explained below."),
 ]
@@ -231,7 +231,7 @@ CC_FAQ = [
     ("What is the difference between Cherry Creek North and the Cherry Creek mall?",
      "Cherry Creek North is the 16-block open-air district of boutiques, galleries, and restaurants roughly bounded by University Boulevard, Steele Street, 1st Avenue, and 3rd Avenue. Across 1st Avenue is the Cherry Creek Shopping Center, the enclosed mall anchored by Nordstrom, Neiman Marcus, and Macy's."),
     ("How much do homes cost in Cherry Creek?",
-     "The median sale price was about $1,649,537 across all home types for the three months ending Sep 2026 (Redfin, checked Oct 13, 2026), but that blends entry condos at roughly $500,000–$900,000 with detached homes at roughly $1.5 million–$4 million+. Small sales volume makes the median swing, so shop by segment, not by the headline number."),
+     "The median sale price was about $1,649,537 across all home types for the three months ending Sep 2026 (Redfin), but that blends entry condos at roughly $500,000–$900,000 with detached homes at roughly $1.5 million–$4 million+. Small sales volume makes the median swing, so shop by segment, not by the headline number."),
     ("Is Cherry Creek State Park in the Cherry Creek neighborhood?",
      "No. Cherry Creek State Park is a 4,200-acre park at 4201 South Parker Road in Aurora, southeast of the neighborhood and reached via the Cherry Creek Trail. It shares the creek's name, not the neighborhood's location."),
 ]
@@ -243,20 +243,20 @@ cc_main = (
          ["Cherry Creek North", "Cherry Creek Shopping Center", "Cherry Creek Trail",
           "Bromwell Elementary", "Denver Public Schools"])
     + section("01", "Cherry Creek, up close",
-              "Generally bounded by East 6th Avenue (north), Colorado Boulevard (east), the Cherry Creek channel (south), and University Boulevard (west). Prices checked Dec 26, 2026, with source, window, and scope kept on every number.",
+              "Generally bounded by East 6th Avenue (north), Colorado Boulevard (east), the Cherry Creek channel (south), and University Boulevard (west). Prices, with source, window, and scope kept on every number.",
               cards(CC_CARDS))
     + section("02", "Do not confuse: three different \"Cherry Creeks\"",
               "The name does triple duty around Denver, and mixing them up leads to wrong assumptions — especially about schools.",
               cards(CC_DISTINCTION), sid="distinction")
     + faq(CC_FAQ)
     + '<div class="wrap">' + sources_note(
-        "Boundaries, retail, trail, and transit details are from Denver neighborhood guides checked Dec 26, 2026, as logged in research/day4/batch-b-sources.csv; retail counts are guide estimates, presented as approximate and attributed, not official totals. The median is Redfin's (all home types, three months ending Sep 2026, checked Oct 13, 2026); price bands are 2026 reporting. Trail total-length figures conflict by segment definition, so no single total is published. State park facts are from Colorado Parks and Wildlife; Bromwell Elementary's Niche A− was checked Dec 26, 2026.")
+        "Boundaries, retail, trail, and transit details are from Denver neighborhood guides, as logged in research/day4/batch-b-sources.csv; retail counts are guide estimates, presented as approximate and attributed, not official totals. The median is Redfin's (all home types, three months ending Sep 2026); price bands are 2026 reporting. Trail total-length figures conflict by segment definition, so no single total is published. State park facts are from Colorado Parks and Wildlife; Bromwell Elementary's Niche A− was.")
     + "</div>" + CTA)
 
 cc_desc = ("Cherry Creek, Denver: Cherry Creek North vs. the Cherry Creek Shopping Center, sourced home "
            "prices and housing types, the Cherry Creek Trail, Denver Public Schools (Bromwell Elementary), "
            "and how the neighborhood differs from Cherry Creek State Park and Cherry Creek School District. "
-           "Checked Dec 26, 2026.")
+           "")
 cc_list = itemlist("Cherry Creek, Denver — neighborhood spotlight", cc_desc,
                    ["Cherry Creek North", "Cherry Creek Shopping Center", "Cherry Creek Trail",
                     "Bromwell Elementary"], schema_type="Place")
