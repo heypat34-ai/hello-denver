@@ -112,48 +112,63 @@
 }</script>
 
 <style>
-/* Caples AI Snapshot page */
-body.ai-snapshot-page { background:#ffffff; }
-.caples { max-width:680px; margin:0 auto; padding:48px 22px 64px; font-family:Georgia,'Times New Roman',serif; font-size:19px; line-height:1.65; color:#1a1a1a; }
-.caples .kicker { font-family:Arial,Helvetica,sans-serif; font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#b34a00; margin:0 0 18px; }
-.caples h1 { font-family:Arial,Helvetica,sans-serif; font-size:46px; line-height:1.12; font-weight:800; letter-spacing:-.01em; margin:0 0 16px; color:#111111; }
-.caples .subhead { font-size:24px; line-height:1.35; margin:0 0 34px; color:#333333; }
-.caples p { margin:0 0 22px; }
-.caples .question { font-size:22px; font-style:italic; margin:0 0 22px; }
-.caples .scorecard { background:#f7f5f2; border:1px solid #ddd6cc; border-radius:10px; padding:30px 26px 24px; margin:36px 0; text-align:center; }
-.caples .scorecard .who { font-family:Arial,Helvetica,sans-serif; font-size:16px; font-weight:700; margin:0 0 8px; color:#222222; }
-.caples .score { font-family:Arial,Helvetica,sans-serif; font-size:104px; line-height:1; font-weight:800; margin:0; color:#111111; }
-.caples .score .zero { color:#bf4a00; }
-.caples .score-label { font-family:Arial,Helvetica,sans-serif; font-size:15px; letter-spacing:.08em; text-transform:uppercase; color:#444444; margin:8px 0 24px; }
-.caples .stats { display:flex; gap:0; border-top:1px solid #ddd6cc; padding-top:18px; }
-.caples .stat { flex:1; padding:0 8px; }
-.caples .stat + .stat { border-left:1px solid #ddd6cc; }
-.caples .stat b { display:block; font-family:Arial,Helvetica,sans-serif; font-size:30px; line-height:1.1; color:#111111; }
-.caples .stat span { font-family:Arial,Helvetica,sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:#444444; }
-.caples .named { font-size:21px; margin:22px 0 6px; }
-.caples .named b { color:#bf4a00; }
-.caples .scope { font-size:15px; color:#555555; margin:0; }
-.caples h2 { font-family:Arial,Helvetica,sans-serif; font-size:28px; line-height:1.25; font-weight:800; margin:40px 0 16px; color:#111111; }
-.caples ul.mistakes { margin:0 0 8px; padding-left:24px; }
-.caples ul.mistakes li { margin:0 0 12px; }
-.caples .coupon { border:2px dashed #b34a00; border-radius:10px; padding:30px 28px 26px; margin:40px 0 34px; background:#fffaf5; }
-.caples .coupon h2 { margin-top:0; }
-.caples .coupon p { margin-bottom:18px; }
-.caples .snapshot-form .field, .caples .snapshot-form p { margin:0 0 16px; }
-.caples .snapshot-form label { display:block; font-family:Arial,Helvetica,sans-serif; font-size:15px; font-weight:700; color:#222222; margin-bottom:6px; }
-.caples .snapshot-form input[type="text"], .caples .snapshot-form input[type="email"], .caples .snapshot-form input[type="tel"], .caples .snapshot-form input[type="url"] { width:100%; box-sizing:border-box; font-size:17px; padding:12px 14px; border:1px solid #999999; border-radius:6px; background:#ffffff; color:#111111; font-family:Arial,Helvetica,sans-serif; }
-.caples .snapshot-form .hint { font-size:14px; color:#555555; margin:6px 0 0; font-family:Arial,Helvetica,sans-serif; }
-.caples .snapshot-form button.btn { display:block; width:100%; font-family:Arial,Helvetica,sans-serif; font-size:19px; font-weight:800; padding:16px 20px; border:0; border-radius:8px; background:#c24e00; color:#ffffff; cursor:pointer; margin-top:6px; }
-.caples .snapshot-form button.btn:hover { background:#a84300; }
-.caples .footnote { font-size:17px; color:#333333; border-top:1px solid #e3ddd3; padding-top:26px; }
-.caples .footnote p { margin-bottom:14px; }
+/* Caples AI Snapshot page: caples-crisp-v2, tuned to preview */
+body.scher-page.ai-snapshot-page { background:#ffffff !important; color:#171412; }
+body.ai-snapshot-page .topbar { border-bottom:1px solid #e7e0d4; background:#ffffff; }
+body.ai-snapshot-page .topbar .wrap { max-width:680px; margin:0 auto; padding:18px 20px; display:block; }
+body.ai-snapshot-page .topbar .logo { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:23px; font-weight:900; letter-spacing:-.03em; color:#171412; text-decoration:none; text-transform:none; }
+body.ai-snapshot-page .topbar .logo .dot { color:#e85d04; }
+body.ai-snapshot-page .topbar .topnav { display:none !important; }
+body.ai-snapshot-page main { background:#ffffff; }
+body.ai-snapshot-page .caples { box-sizing:border-box; width:min(680px,100%); max-width:680px; margin:0 auto; padding:58px 20px 72px; font-family:Georgia,"Times New Roman",serif; font-size:19px; line-height:1.68; color:#211d19; }
+body.ai-snapshot-page .caples .kicker { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:12.5px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:#b83a00; margin:0 0 20px; }
+body.ai-snapshot-page .caples h1 { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:clamp(42px,7vw,58px); line-height:1.04; font-weight:900; letter-spacing:-.035em; text-transform:none; margin:0 0 18px; color:#111111; }
+body.ai-snapshot-page .caples .subhead { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:24px; line-height:1.35; font-weight:650; margin:0 0 38px; color:#3d3833; }
+body.ai-snapshot-page .caples p { margin:0 0 22px; }
+body.ai-snapshot-page .caples .question { font-size:23px; line-height:1.4; font-style:italic; font-weight:700; color:#111111; margin:0 0 22px; }
+body.ai-snapshot-page .caples .scorecard { background:#f8f6f2; border:1px solid #ded5c7; border-radius:14px; padding:34px 28px 26px; margin:40px 0 42px; text-align:center; box-shadow:0 10px 28px rgba(60,45,25,.07); }
+body.ai-snapshot-page .caples .scorecard .who { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:16.5px; line-height:1.4; font-weight:800; letter-spacing:-.01em; margin:0 0 10px; color:#211d19; }
+body.ai-snapshot-page .caples .score { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:clamp(92px,17vw,128px); line-height:.95; font-weight:900; letter-spacing:-.045em; margin:0; color:#111111; }
+body.ai-snapshot-page .caples .score .zero { color:#d94800; }
+body.ai-snapshot-page .caples .score-label { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#4a443d; margin:12px 0 26px; }
+body.ai-snapshot-page .caples .stats { display:flex; border-top:1px solid #ded5c7; padding-top:20px; }
+body.ai-snapshot-page .caples .stat { flex:1; padding:0 10px; }
+body.ai-snapshot-page .caples .stat + .stat { border-left:1px solid #ded5c7; }
+body.ai-snapshot-page .caples .stat b { display:block; font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:32px; line-height:1.05; font-weight:900; letter-spacing:-.03em; color:#111111; }
+body.ai-snapshot-page .caples .stat span { display:block; margin-top:5px; font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:12px; font-weight:750; letter-spacing:.09em; text-transform:uppercase; color:#4a443d; }
+body.ai-snapshot-page .caples .named { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:21px; line-height:1.4; margin:24px 0 7px; color:#211d19; }
+body.ai-snapshot-page .caples .named b { color:#b83a00; }
+body.ai-snapshot-page .caples .scope { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:15px; line-height:1.5; color:#5a534b; margin:0; }
+body.ai-snapshot-page .caples h2 { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:30px; line-height:1.18; font-weight:900; letter-spacing:-.025em; text-transform:none; margin:44px 0 18px; color:#111111; }
+body.ai-snapshot-page .caples ul.mistakes { margin:0 0 10px; padding-left:25px; }
+body.ai-snapshot-page .caples ul.mistakes li { margin:0 0 13px; padding-left:2px; }
+body.ai-snapshot-page .caples ul.mistakes li::marker { color:#d94800; font-weight:900; }
+body.ai-snapshot-page .caples .coupon { border:2px dashed #c2410c; border-radius:14px; padding:34px 30px 30px; margin:44px 0 36px; background:#ffffff; box-shadow:0 12px 32px rgba(60,45,25,.08); }
+body.ai-snapshot-page .caples .coupon h2 { margin-top:0; }
+body.ai-snapshot-page .caples .coupon > p { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:17.5px; line-height:1.58; margin-bottom:22px; color:#332e29; }
+body.ai-snapshot-page .caples .snapshot-form .field, body.ai-snapshot-page .caples .snapshot-form p { margin:0 0 17px; }
+body.ai-snapshot-page .caples .snapshot-form label { display:block; font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.35; font-weight:800; letter-spacing:.01em; color:#211d19; margin-bottom:7px; }
+body.ai-snapshot-page .caples .snapshot-form input[type="text"], body.ai-snapshot-page .caples .snapshot-form input[type="email"], body.ai-snapshot-page .caples .snapshot-form input[type="tel"], body.ai-snapshot-page .caples .snapshot-form input[type="url"] { display:block; width:100%; box-sizing:border-box; font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:17.5px; line-height:1.35; padding:14px 15px; border:1.5px solid #8d857a; border-radius:8px; background:#ffffff; color:#111111; margin-top:6px; }
+body.ai-snapshot-page .caples .snapshot-form input:focus { outline:3px solid rgba(217,72,0,.28); outline-offset:1px; border-color:#b83a00; }
+body.ai-snapshot-page .caples .snapshot-form .hint { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:14px; line-height:1.45; color:#5a534b; margin:7px 0 0; }
+body.ai-snapshot-page .caples .snapshot-form button.btn { display:block; width:100%; font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:19px; line-height:1.25; font-weight:900; letter-spacing:-.01em; text-transform:none; padding:17px 20px; border:0; border-radius:9px; background:#c2410c; color:#ffffff; cursor:pointer; margin-top:8px; box-shadow:0 8px 18px rgba(194,65,12,.22); }
+body.ai-snapshot-page .caples .snapshot-form button.btn:hover { background:#a83a0a; }
+body.ai-snapshot-page .caples .footnote { font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:16.5px; line-height:1.62; color:#3d3833; border-top:1px solid #e7e0d4; padding-top:28px; }
+body.ai-snapshot-page .caples .footnote p { margin-bottom:14px; }
+body.ai-snapshot-page footer { border-top:1px solid #e7e0d4; background:#ffffff; margin-top:0; padding:28px 0 44px; font-family:"Public Sans",Arial,Helvetica,sans-serif; font-size:14.5px; line-height:1.55; color:#5a534b; }
+body.ai-snapshot-page footer .wrap { max-width:680px; margin:0 auto; padding:0 20px; display:flex; flex-direction:column; gap:7px; align-items:flex-start; }
+body.ai-snapshot-page footer .f-brand { font-family:"Archivo",Arial,Helvetica,sans-serif; font-size:17px; font-weight:900; letter-spacing:-.02em; color:#171412; }
+body.ai-snapshot-page footer a { color:#a83a0a; font-weight:750; }
 @media (max-width:560px) {
-  .caples { padding:34px 18px 52px; font-size:18px; }
-  .caples h1 { font-size:36px; }
-  .caples .score { font-size:80px; }
-  .caples .stats { flex-direction:column; gap:14px; }
-  .caples .stat + .stat { border-left:0; border-top:1px solid #ddd6cc; padding-top:14px; }
-  .caples .coupon { padding:24px 18px 20px; }
+  body.ai-snapshot-page .caples { padding:40px 18px 56px; font-size:18px; line-height:1.64; }
+  body.ai-snapshot-page .caples h1 { font-size:40px; }
+  body.ai-snapshot-page .caples .subhead { font-size:21.5px; margin-bottom:32px; }
+  body.ai-snapshot-page .caples .scorecard { padding:28px 18px 22px; }
+  body.ai-snapshot-page .caples .score { font-size:88px; }
+  body.ai-snapshot-page .caples .stats { flex-direction:column; gap:15px; }
+  body.ai-snapshot-page .caples .stat + .stat { border-left:0; border-top:1px solid #ded5c7; padding-top:15px; }
+  body.ai-snapshot-page .caples .coupon { padding:26px 19px 22px; }
+  body.ai-snapshot-page .caples h2 { font-size:27px; }
 }
 </style>
 </head>
