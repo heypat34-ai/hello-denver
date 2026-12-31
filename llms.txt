@@ -4,7 +4,7 @@
 
 How rankings work: best-of lists use a review-count-weighted composite of verified Google, Yelp, and TripAdvisor ratings (a place needs verified ratings on at least two platforms to rank; med spas use Google and Yelp). Unranked "ones to watch" are labeled as such. Directory pros are picked from customer reviews; no featured or referral partners in Denver at launch, and any future featured spots will be labeled. Nothing on this site guarantees a ranking or an AI mention.
 
-Updated Dec 26, 2026. Figures are checked and dated on each page; review counts and prices change, so check the page date before relying on a number.
+Updated Dec 30, 2026. Figures are checked and dated on each page; review counts and prices change, so check the page date before relying on a number.
 
 ## Start here
 - [Hello Denver, Colorado: Local Guides, Events and Trusted Pros](https://hellodenver.co/): Hello Denver is a Denver, Colorado community hub: local news, weekend events, neighborhood guides, and a directory of review-checked home pros.
@@ -40,6 +40,7 @@ Updated Dec 26, 2026. Figures are checked and dated on each page; review counts 
 - [Best Schools in Denver, Colorado: Elementary, Middle and High](https://hellodenver.co/best-schools/): Top-rated Denver Public Schools: six elementary, six middle, and six high schools with source-labeled Niche and GreatSchools ratings, plus DPS SchoolChoice explained.
 - [Moving to Denver, Colorado: Climate, Housing, RTD and Altitude](https://hellodenver.co/moving-to-denver/): Moving to Denver, Colorado: Census population 740,613, NOAA climate normals, Nov 2026 metro median $560,000, average listed rent $1,788, RTD fares, and altitude tips.
 - [Moving to Denver, Colorado: New Resident Guide](https://hellodenver.co/new-resident-101/): New to Denver, Colorado? Utilities, trash and compost, Colorado driver license in 30 days, vehicle in 90, voting, free library card, parking, and snow rules.
+- [Moving to Denver, Colorado in Your 20s: Jobs, Friends, Altitude and Costs](https://hellodenver.co/moving-to-denver-in-your-20s/): Moving to Denver, Colorado in your 20s from Texas: admin and healthcare jobs, how to meet people, running clubs, hiking groups, gyms, altitude, winter, and surprise expenses.
 
 ## Real estate and downsizing
 - [Denver, Colorado Real Estate: Market, Selling Costs and Taxes](https://hellodenver.co/real-estate/): Denver, Colorado real estate plainly explained: Nov 2026 metro median $560,000 (DMAR) and City of Denver median $575,000 (Redfin), selling costs, timelines, property taxes, and downsizing.
