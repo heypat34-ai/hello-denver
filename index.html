@@ -177,7 +177,7 @@ section{padding:52px 0 8px}
 .close .big .o{color:var(--orange-deep)}.close .big .t{color:var(--teal)}
 .close p{font-size:19px;max-width:600px;margin:18px 0 24px}
 footer{border-top:3px solid var(--ink);margin-top:44px;padding:26px 0 54px;font-size:15px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer .wrap{display:flex;flex-direction:column;gap:7px;align-items:flex-start;line-height:1.5}footer .f-network,footer .f-legal{margin-top:10px}
 footer a{font-weight:700}
 
 @media (max-width:860px){
@@ -491,13 +491,11 @@ footer a{font-weight:700}
 
 <footer>
   <div class="wrap">
-    <span><strong>hello. denver</strong> &middot; Denver, Colorado</span>
-    <span><a href="/">hellodenver.co</a> &middot; <a href="https://hellodenver.co/join/">Get the free guide</a></span>
-    <span>Local news, guides, and who to call.</span>
-    <span>Hello Denver is part of Hello Directories.</span>
-    <span>More Hello towns: <a href="https://hellolakewood.co/">Hello Lakewood</a> &middot; <a href="https://hellodenver.co/">Hello Denver</a> &middot; <a href="https://helloarvada.co/">Hello Arvada</a></span>
+    <span class="f-brand">hello. denver</span>
+    <span>Local news, guides, and who to call in Denver, Colorado.</span>
+    <span class="f-network">More Hello towns: <a href="https://hellolakewood.co/">Hello Lakewood</a> &middot; <a href="https://helloarvada.co/">Hello Arvada</a></span>
     <span>Also from Hello Directories: <a href="https://sweatplunge.com/">Sweat Plunge</a></span>
-    <span><a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></span>
+    <span class="f-legal"><a href="/join/">Get the free guide</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></span>
   </div>
 </footer>
 

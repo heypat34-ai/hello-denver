@@ -42,9 +42,11 @@ padding:14px 0;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline}
 .wordmap .c{font-size:28px;color:var(--blue)} .wordmap .d{font-size:19px;color:var(--orange-deep)}
 .wordmap .e{font-size:26px;color:var(--ink)}
 footer{border-top:3px solid var(--ink);margin-top:44px;padding:26px 0 54px;font-size:15px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+footer .wrap{display:flex;flex-direction:column;gap:7px;align-items:flex-start;line-height:1.5}
 footer a{font-weight:700}
-.f-brand{font-family:"Archivo",sans-serif;font-weight:900;color:var(--ink)}
+.f-brand{font-family:"Archivo",sans-serif;font-weight:900;font-size:20px;color:var(--ink)}
+footer .f-network{margin-top:10px}
+footer .f-legal{margin-top:10px}
 
 /* ===== Poster type ===== */
 h1,h2{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.96;letter-spacing:.005em;color:var(--ink)}
